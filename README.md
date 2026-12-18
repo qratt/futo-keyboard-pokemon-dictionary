@@ -68,9 +68,13 @@ vocabulary.
    import this file for a **secondary** locale (e.g. add a second English
    keyboard/subtype with a different locale code) rather than overwriting your
    primary `en_US`.
-3. **Accents/symbols:** entries with `é`, `’`, `:` etc. are stored verbatim;
-   FUTO's matcher lowercases and strips accents for matching, so typing the
-   ASCII form (`flabebe`, `farfetchd`) still finds the entry.
+3. **Matching behavior:** FUTO's trie matcher folds case and accents (typing
+   `flabebe` finds `Flabébé`) and treats ASCII `'` and `-` as omittable
+   (typing `farfetchd` or `jangmoo` finds `Farfetch'd` / `Jangmo-o`). It does
+   NOT fold `.`/`:` or spaces, so `Mr. Mime` / `Type: Null` only match with
+   their punctuation typed. Curly apostrophes (U+2019) match nothing, so all
+   entries are normalized to the straight `'` — the same convention as the
+   bundled en_US dictionary.
 
 ## How to load it into FUTO Keyboard
 

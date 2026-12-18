@@ -1,7 +1,7 @@
 # FUTO Keyboard - Pokemon dictionary (AOSP combined wordlist format)
 # Canonical English names from PokeAPI (pokeapi.co), national dex #1-1025 + curated terms.
 # Rebuild with build_dict.py; binary artifact: pokemon_en.dict (AOSP v202 binary).
-dictionary=pokemon_en:en,locale=en_US,description=Pokemon dictionary,date=1797592595,version=1
+dictionary=pokemon_en:en,locale=en_US,description=Pokemon dictionary,date=1797593451,version=1
  word=Ability Capsule,f=160,originalFreq=160
  word=Ability Patch,f=160,originalFreq=160
  word=Ability Shield,f=160,originalFreq=160
@@ -145,7 +145,7 @@ dictionary=pokemon_en:en,locale=en_US,description=Pokemon dictionary,date=179759
  word=B&W Grass Tablecloth,f=160,originalFreq=160
  word=Babiri Berry,f=160,originalFreq=160
  word=Baby-Doll Eyes,f=180,originalFreq=180
- word=Bach’s Food Tin,f=160,originalFreq=160
+ word=Bach's Food Tin,f=160,originalFreq=160
  word=Bad Dreams,f=170,originalFreq=170
  word=Baddy Bad,f=180,originalFreq=180
  word=Bagon,f=210,originalFreq=210
@@ -265,7 +265,7 @@ dictionary=pokemon_en:en,locale=en_US,description=Pokemon dictionary,date=179759
  word=Blue-Sky Flower Pick,f=160,originalFreq=160
  word=Bluk Berry,f=160,originalFreq=160
  word=Blunder Policy,f=160,originalFreq=160
- word=Bob’s Food Tin,f=160,originalFreq=160
+ word=Bob's Food Tin,f=160,originalFreq=160
  word=Body Press,f=180,originalFreq=180
  word=Body Slam,f=180,originalFreq=180
  word=Boiled Egg,f=160,originalFreq=160
@@ -715,12 +715,12 @@ dictionary=pokemon_en:en,locale=en_US,description=Pokemon dictionary,date=179759
  word=Dragon Skull,f=160,originalFreq=160
  word=Dragon Tail,f=180,originalFreq=180
  word=Dragon Tera Shard,f=160,originalFreq=160
+ word=Dragon's Maw,f=170,originalFreq=170
  word=Dragonair,f=210,originalFreq=210
  word=Dragoninite,f=160,originalFreq=160
  word=Dragonite,f=210,originalFreq=210
  word=Dragonium Z,f=160,originalFreq=160
  word=Dragonize,f=170,originalFreq=170
- word=Dragon’s Maw,f=170,originalFreq=170
  word=Drain Punch,f=180,originalFreq=180
  word=Draining Kiss,f=180,originalFreq=180
  word=Drakloak,f=210,originalFreq=210
@@ -896,8 +896,8 @@ dictionary=pokemon_en:en,locale=en_US,description=Pokemon dictionary,date=179759
  word=False Swipe,f=180,originalFreq=180
  word=Fame Checker,f=160,originalFreq=160
  word=Fancy Apple,f=160,originalFreq=160
- word=Farfetch’d,f=210,originalFreq=210
- word=Farfetch’d Candy,f=160,originalFreq=160
+ word=Farfetch'd,f=210,originalFreq=210
+ word=Farfetch'd Candy,f=160,originalFreq=160
  word=Farigiraf,f=210,originalFreq=210
  word=Fashion Case,f=160,originalFreq=160
  word=Favored Mail,f=160,originalFreq=160
@@ -1007,7 +1007,7 @@ dictionary=pokemon_en:en,locale=en_US,description=Pokemon dictionary,date=179759
  word=Foongus Spores,f=160,originalFreq=160
  word=Forage Bag,f=160,originalFreq=160
  word=Force Palm,f=180,originalFreq=180
- word=Forest’s Curse,f=180,originalFreq=180
+ word=Forest's Curse,f=180,originalFreq=180
  word=Forretress,f=210,originalFreq=210
  word=Fossilized Bird,f=160,originalFreq=160
  word=Fossilized Dino,f=160,originalFreq=160
@@ -1488,11 +1488,11 @@ dictionary=pokemon_en:en,locale=en_US,description=Pokemon dictionary,date=179759
  word=Key to Room 6,f=160,originalFreq=160
  word=Kilowattrel,f=210,originalFreq=210
  word=Kinesis,f=180,originalFreq=180
+ word=King's Rock,f=160,originalFreq=160
+ word=King's Shield,f=180,originalFreq=180
  word=Kingambit,f=210,originalFreq=210
  word=Kingdra,f=210,originalFreq=210
  word=Kingler,f=210,originalFreq=210
- word=King’s Rock,f=160,originalFreq=160
- word=King’s Shield,f=180,originalFreq=180
  word=Kirlia,f=210,originalFreq=210
  word=Klang,f=210,originalFreq=210
  word=Klawf,f=210,originalFreq=210
@@ -1506,13 +1506,13 @@ dictionary=pokemon_en:en,locale=en_US,description=Pokemon dictionary,date=179759
  word=Koffing,f=210,originalFreq=210
  word=Koffing Candy,f=160,originalFreq=160
  word=Koffing Gas,f=160,originalFreq=160
- word=Kofu’s Wallet,f=160,originalFreq=160
+ word=Kofu's Wallet,f=160,originalFreq=160
  word=Komala,f=210,originalFreq=210
  word=Komala Claw,f=160,originalFreq=160
  word=Kommo-o,f=210,originalFreq=210
  word=Kommonium Z,f=160,originalFreq=160
  word=Koraidon,f=210,originalFreq=210
- word=Koraidon’s Poké Ball,f=160,originalFreq=160
+ word=Koraidon's Poké Ball,f=160,originalFreq=160
  word=Kowtow Cleave,f=180,originalFreq=180
  word=Krabby,f=210,originalFreq=210
  word=Krabby Candy,f=160,originalFreq=160
@@ -1527,8 +1527,8 @@ dictionary=pokemon_en:en,locale=en_US,description=Pokemon dictionary,date=179759
  word=Lagging Tail,f=160,originalFreq=160
  word=Lairon,f=210,originalFreq=210
  word=Lampent,f=210,originalFreq=210
+ word=Land's Wrath,f=180,originalFreq=180
  word=Landorus,f=210,originalFreq=210
- word=Land’s Wrath,f=180,originalFreq=180
  word=Lansat Berry,f=160,originalFreq=160
  word=Lanturn,f=210,originalFreq=210
  word=Lapras,f=210,originalFreq=210
@@ -1552,7 +1552,7 @@ dictionary=pokemon_en:en,locale=en_US,description=Pokemon dictionary,date=179759
  word=Lax Incense,f=160,originalFreq=160
  word=Lax Mint,f=160,originalFreq=160
  word=Leaden Ball,f=160,originalFreq=160
- word=Leader’s Crest,f=160,originalFreq=160
+ word=Leader's Crest,f=160,originalFreq=160
  word=Leaf Blade,f=180,originalFreq=180
  word=Leaf Guard,f=170,originalFreq=170
  word=Leaf Letter,f=160,originalFreq=160
@@ -1576,7 +1576,7 @@ dictionary=pokemon_en:en,locale=en_US,description=Pokemon dictionary,date=179759
  word=Legendary Clue?,f=160,originalFreq=160
  word=Lens Case,f=160,originalFreq=160
  word=Leppa Berry,f=160,originalFreq=160
- word=Let’s Snuggle Forever,f=180,originalFreq=180
+ word=Let's Snuggle Forever,f=180,originalFreq=180
  word=Level Ball,f=160,originalFreq=160
  word=Libero,f=170,originalFreq=170
  word=Liberty Pass,f=160,originalFreq=160
@@ -1870,14 +1870,14 @@ dictionary=pokemon_en:en,locale=en_US,description=Pokemon dictionary,date=179759
  word=Mind Blown,f=180,originalFreq=180
  word=Mind Plate,f=160,originalFreq=160
  word=Mind Reader,f=180,originalFreq=180
- word=Mind’s Eye,f=170,originalFreq=170
+ word=Mind's Eye,f=170,originalFreq=170
  word=Minior,f=210,originalFreq=210
  word=Mint Tablecloth,f=160,originalFreq=160
  word=Minun,f=210,originalFreq=210
  word=Miracle Eye,f=180,originalFreq=180
  word=Miracle Seed,f=160,originalFreq=160
  word=Miraidon,f=210,originalFreq=210
- word=Miraidon’s Poké Ball,f=160,originalFreq=160
+ word=Miraidon's Poké Ball,f=160,originalFreq=160
  word=Mirror Armor,f=170,originalFreq=170
  word=Mirror Coat,f=180,originalFreq=180
  word=Mirror Herb,f=160,originalFreq=160
@@ -1961,7 +1961,7 @@ dictionary=pokemon_en:en,locale=en_US,description=Pokemon dictionary,date=179759
  word=Natural Cure,f=170,originalFreq=170
  word=Natural Gift,f=180,originalFreq=180
  word=Nature Power,f=180,originalFreq=180
- word=Nature’s Madness,f=180,originalFreq=180
+ word=Nature's Madness,f=180,originalFreq=180
  word=Naughty Mint,f=160,originalFreq=160
  word=Necrozma,f=210,originalFreq=210
  word=Needle Arm,f=180,originalFreq=180
@@ -2008,8 +2008,8 @@ dictionary=pokemon_en:en,locale=en_US,description=Pokemon dictionary,date=179759
  word=Nuzleaf,f=210,originalFreq=210
  word=Nymble,f=210,originalFreq=210
  word=Nymble Claw,f=160,originalFreq=160
- word=Oak’s Letter,f=160,originalFreq=160
- word=Oak’s Parcel,f=160,originalFreq=160
+ word=Oak's Letter,f=160,originalFreq=160
+ word=Oak's Parcel,f=160,originalFreq=160
  word=Oblivion Wing,f=180,originalFreq=180
  word=Obstagoon,f=210,originalFreq=210
  word=Occa Berry,f=160,originalFreq=160
@@ -2275,8 +2275,8 @@ dictionary=pokemon_en:en,locale=en_US,description=Pokemon dictionary,date=179759
  word=Prismatic Laser,f=180,originalFreq=180
  word=Prison Bottle,f=160,originalFreq=160
  word=Probopass,f=210,originalFreq=210
- word=Professor’s Mask,f=160,originalFreq=160
- word=Prof’s Letter,f=160,originalFreq=160
+ word=Prof's Letter,f=160,originalFreq=160
+ word=Professor's Mask,f=160,originalFreq=160
  word=Prop Case,f=160,originalFreq=160
  word=Propeller Tail,f=170,originalFreq=170
  word=Protective Pads,f=160,originalFreq=160
@@ -2719,7 +2719,7 @@ dictionary=pokemon_en:en,locale=en_US,description=Pokemon dictionary,date=179759
  word=Sinistea Chip,f=160,originalFreq=160
  word=Sinister Arrow Raid,f=180,originalFreq=180
  word=Sinnoh,f=150,originalFreq=150
- word=Sirfetch’d,f=210,originalFreq=210
+ word=Sirfetch'd,f=210,originalFreq=210
  word=Sitrus Berry,f=160,originalFreq=160
  word=Sizzlipede,f=210,originalFreq=210
  word=Sizzly Slide,f=180,originalFreq=180
@@ -2816,7 +2816,7 @@ dictionary=pokemon_en:en,locale=en_US,description=Pokemon dictionary,date=179759
  word=Solid Rock,f=170,originalFreq=170
  word=Solosis,f=210,originalFreq=210
  word=Solrock,f=210,originalFreq=210
- word=Sonia’s Book,f=160,originalFreq=160
+ word=Sonia's Book,f=160,originalFreq=160
  word=Sonic Boom,f=180,originalFreq=180
  word=Soot Sack,f=160,originalFreq=160
  word=Soothe Bell,f=160,originalFreq=160

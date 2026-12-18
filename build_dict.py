@@ -147,6 +147,10 @@ def build_words() -> dict[str, tuple[int, str, str]]:
 
     def add(word: str, freq: int, cat: str) -> None:
         w = word.strip()
+        # FUTO's matcher folds accents/case and omits only ASCII ' and -; the
+        # curly apostrophe (U+2019) matches nothing, so normalize to the
+        # straight form (the bundled en_US dictionary uses it exclusively).
+        w = w.replace("\u2019", "'")
         if not w or len(w) > 47 or any(c in w for c in ",=\n\r"):
             return
         out.setdefault(w.lower(), (freq, cat, w))

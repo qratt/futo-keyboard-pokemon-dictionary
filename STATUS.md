@@ -29,7 +29,10 @@
 
 - Entries stored with canonical capitalized spellings; FUTO lowercases + strips
   accents when matching and re-capitalizes suggestions, so `flabebe`→`Flabébé`
-  etc. work. ASCII fallbacks `Nidoran-F`/`Nidoran-M` added (♂/♀ untypeable).
+  etc. work. ASCII `'` and `-` are omittable (`farfetchd`→`Farfetch'd`), but
+  `.`/`:`/space are not. ASCII fallbacks `Nidoran-F`/`Nidoran-M` added (♂/♀
+  untypeable). Curly apostrophes (U+2019) match nothing, so `build_dict.py`
+  normalizes all entries to the straight `'` (bundled en_US convention).
 - Multi-word names (`Iron Valiant`, `Master Ball`) included for completeness but
   **cannot match while typing** — AOSP commits the word on space. Documented.
 - Importing a custom dictionary **replaces** the bundled main dictionary for the
