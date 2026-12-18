@@ -1,0 +1,3771 @@
+# FUTO Keyboard - Pokemon dictionary (AOSP combined wordlist format)
+# Canonical English names from PokeAPI (pokeapi.co), national dex #1-1025 + curated terms.
+# Rebuild with build_dict.py; binary artifact: pokemon_en.dict (AOSP v202 binary).
+dictionary=pokemon_en:en,locale=en_US,description=Pokemon dictionary,date=1797592595,version=1
+ word=Ability Capsule,f=160,originalFreq=160
+ word=Ability Patch,f=160,originalFreq=160
+ word=Ability Shield,f=160,originalFreq=160
+ word=Ability Urge,f=160,originalFreq=160
+ word=Abomasite,f=160,originalFreq=160
+ word=Abomasnow,f=210,originalFreq=210
+ word=Abra,f=210,originalFreq=210
+ word=Abra Candy,f=160,originalFreq=160
+ word=Absol,f=210,originalFreq=210
+ word=Absolite,f=160,originalFreq=160
+ word=Absolite Z,f=160,originalFreq=160
+ word=Absorb Bulb,f=160,originalFreq=160
+ word=Academy Ball,f=160,originalFreq=160
+ word=Academy Bottle,f=160,originalFreq=160
+ word=Academy Cup,f=160,originalFreq=160
+ word=Academy Tablecloth,f=160,originalFreq=160
+ word=Accelerock,f=180,originalFreq=180
+ word=Accelgor,f=210,originalFreq=210
+ word=Acid Armor,f=180,originalFreq=180
+ word=Acid Downpour,f=180,originalFreq=180
+ word=Acid Spray,f=180,originalFreq=180
+ word=Acro Bike,f=160,originalFreq=160
+ word=Adamant Crystal,f=160,originalFreq=160
+ word=Adamant Mint,f=160,originalFreq=160
+ word=Adamant Orb,f=160,originalFreq=160
+ word=Adrenaline Orb,f=160,originalFreq=160
+ word=Adventure Guide,f=160,originalFreq=160
+ word=Aegislash,f=210,originalFreq=210
+ word=Aerial Ace,f=180,originalFreq=180
+ word=Aerilate,f=170,originalFreq=170
+ word=Aeroblast,f=180,originalFreq=180
+ word=Aerodactyl,f=210,originalFreq=210
+ word=Aerodactyl Candy,f=160,originalFreq=160
+ word=Aerodactylite,f=160,originalFreq=160
+ word=Aether Paradise,f=150,originalFreq=150
+ word=After You,f=180,originalFreq=180
+ word=Aggron,f=210,originalFreq=210
+ word=Aggronite,f=160,originalFreq=160
+ word=Aguav Berry,f=160,originalFreq=160
+ word=Aipom,f=210,originalFreq=210
+ word=Aipom Hair,f=160,originalFreq=160
+ word=Air Balloon,f=160,originalFreq=160
+ word=Air Cutter,f=180,originalFreq=180
+ word=Air Slash,f=180,originalFreq=180
+ word=Alakazam,f=210,originalFreq=210
+ word=Alakazite,f=160,originalFreq=160
+ word=Alcremie,f=210,originalFreq=210
+ word=All-Out Pummeling,f=180,originalFreq=180
+ word=Alluring Voice,f=180,originalFreq=180
+ word=Ally Switch,f=180,originalFreq=180
+ word=Alola,f=150,originalFreq=150
+ word=Alomomola,f=210,originalFreq=210
+ word=Alomomola Mucus,f=160,originalFreq=160
+ word=Aloraichium Z,f=160,originalFreq=160
+ word=Alpha Pokémon,f=150,originalFreq=150
+ word=Altar of the Moone,f=150,originalFreq=150
+ word=Altar of the Sunne,f=150,originalFreq=150
+ word=Altaria,f=210,originalFreq=210
+ word=Altarianite,f=160,originalFreq=160
+ word=Amaura,f=210,originalFreq=210
+ word=Amaze Mulch,f=160,originalFreq=160
+ word=Ambipom,f=210,originalFreq=210
+ word=Amoonguss,f=210,originalFreq=210
+ word=Ampharos,f=210,originalFreq=210
+ word=Ampharosite,f=160,originalFreq=160
+ word=Amulet Coin,f=160,originalFreq=160
+ word=Anchor Shot,f=180,originalFreq=180
+ word=Ancient Power,f=180,originalFreq=180
+ word=Anger Point,f=170,originalFreq=170
+ word=Anger Shell,f=170,originalFreq=170
+ word=Annihilape,f=210,originalFreq=210
+ word=Anorith,f=210,originalFreq=210
+ word=Apicot Berry,f=160,originalFreq=160
+ word=Apple Acid,f=180,originalFreq=180
+ word=Appletun,f=210,originalFreq=210
+ word=Applin,f=210,originalFreq=210
+ word=Applin Juice,f=160,originalFreq=160
+ word=Apricorn Box,f=160,originalFreq=160
+ word=Aqua Boost,f=170,originalFreq=170
+ word=Aqua Cutter,f=180,originalFreq=180
+ word=Aqua Jet,f=180,originalFreq=180
+ word=Aqua Ring,f=180,originalFreq=180
+ word=Aqua Step,f=180,originalFreq=180
+ word=Aqua Suit,f=160,originalFreq=160
+ word=Aqua Tail,f=180,originalFreq=180
+ word=Araquanid,f=210,originalFreq=210
+ word=Arbok,f=210,originalFreq=210
+ word=Arboliva,f=210,originalFreq=210
+ word=Arcanine,f=210,originalFreq=210
+ word=Arceus,f=210,originalFreq=210
+ word=Archaludon,f=210,originalFreq=210
+ word=Archen,f=210,originalFreq=210
+ word=Archeops,f=210,originalFreq=210
+ word=Arctibax,f=210,originalFreq=210
+ word=Arctovish,f=210,originalFreq=210
+ word=Arctozolt,f=210,originalFreq=210
+ word=Arena Trap,f=170,originalFreq=170
+ word=Ariados,f=210,originalFreq=210
+ word=Arm Thrust,f=180,originalFreq=180
+ word=Armaldo,f=210,originalFreq=210
+ word=Armarouge,f=210,originalFreq=210
+ word=Armor Cannon,f=180,originalFreq=180
+ word=Armor Fossil,f=160,originalFreq=160
+ word=Armor Pass,f=160,originalFreq=160
+ word=Armor Tail,f=170,originalFreq=170
+ word=Armorite Ore,f=160,originalFreq=160
+ word=Aroma Veil,f=170,originalFreq=170
+ word=Aromatic Mist,f=180,originalFreq=180
+ word=Aromatisse,f=210,originalFreq=210
+ word=Aron,f=210,originalFreq=210
+ word=Arrokuda,f=210,originalFreq=210
+ word=Arrokuda Scales,f=160,originalFreq=160
+ word=Articuno,f=210,originalFreq=210
+ word=Articuno Candy,f=160,originalFreq=160
+ word=As One,f=170,originalFreq=170
+ word=Ash Ketchum,f=150,originalFreq=150
+ word=Aspear Berry,f=160,originalFreq=160
+ word=Assault Vest,f=160,originalFreq=160
+ word=Astral Barrage,f=180,originalFreq=180
+ word=Attack Order,f=180,originalFreq=180
+ word=Audinite,f=160,originalFreq=160
+ word=Audino,f=210,originalFreq=210
+ word=Aura Break,f=170,originalFreq=170
+ word=Aura Guard,f=170,originalFreq=170
+ word=Aura Sphere,f=180,originalFreq=180
+ word=Aura Wheel,f=180,originalFreq=180
+ word=Aurora Beam,f=180,originalFreq=180
+ word=Aurora Veil,f=180,originalFreq=180
+ word=AuroraTicket,f=160,originalFreq=160
+ word=Aurorus,f=210,originalFreq=210
+ word=Auspicious Armor,f=160,originalFreq=160
+ word=Avalugg,f=210,originalFreq=210
+ word=Axe Kick,f=180,originalFreq=180
+ word=Axew,f=210,originalFreq=210
+ word=Axew Scales,f=160,originalFreq=160
+ word=Azelf,f=210,originalFreq=210
+ word=Azumarill,f=210,originalFreq=210
+ word=Azure Flute,f=160,originalFreq=160
+ word=Azurill,f=210,originalFreq=210
+ word=Azurill Fur,f=160,originalFreq=160
+ word=B&W Grass Tablecloth,f=160,originalFreq=160
+ word=Babiri Berry,f=160,originalFreq=160
+ word=Baby-Doll Eyes,f=180,originalFreq=180
+ word=Bach’s Food Tin,f=160,originalFreq=160
+ word=Bad Dreams,f=170,originalFreq=170
+ word=Baddy Bad,f=180,originalFreq=180
+ word=Bagon,f=210,originalFreq=210
+ word=Bagon Scales,f=160,originalFreq=160
+ word=Ball Fetch,f=170,originalFreq=170
+ word=Balm Mushroom,f=160,originalFreq=160
+ word=Baltoy,f=210,originalFreq=210
+ word=Band Autograph,f=160,originalFreq=160
+ word=Baneful Bunker,f=180,originalFreq=180
+ word=Banette,f=210,originalFreq=210
+ word=Banettite,f=160,originalFreq=160
+ word=Barb Barrage,f=180,originalFreq=180
+ word=Barbaracite,f=160,originalFreq=160
+ word=Barbaracle,f=210,originalFreq=210
+ word=Barboach,f=210,originalFreq=210
+ word=Barboach Slime,f=160,originalFreq=160
+ word=Barraskewda,f=210,originalFreq=210
+ word=Barred Cup,f=160,originalFreq=160
+ word=Basculegion,f=210,originalFreq=210
+ word=Basculin,f=210,originalFreq=210
+ word=Basculin Fang,f=160,originalFreq=160
+ word=Basement Key,f=160,originalFreq=160
+ word=Bastiodon,f=210,originalFreq=210
+ word=Baton Pass,f=180,originalFreq=180
+ word=Battle Armor,f=170,originalFreq=170
+ word=Battle Bond,f=170,originalFreq=170
+ word=Battle Frontier,f=150,originalFreq=150
+ word=Battle Pocket,f=160,originalFreq=160
+ word=Battle Tablecloth,f=160,originalFreq=160
+ word=Battle Tower,f=150,originalFreq=150
+ word=Baxcalibrite,f=160,originalFreq=160
+ word=Baxcalibur,f=210,originalFreq=210
+ word=Bayleef,f=210,originalFreq=210
+ word=Beach Glass,f=160,originalFreq=160
+ word=Bead Mail,f=160,originalFreq=160
+ word=Beads of Ruin,f=170,originalFreq=170
+ word=Beak Blast,f=180,originalFreq=180
+ word=Beartic,f=210,originalFreq=210
+ word=Beast Ball,f=160,originalFreq=160
+ word=Beast Boost,f=170,originalFreq=170
+ word=Beat Up,f=180,originalFreq=180
+ word=Beautifly,f=210,originalFreq=210
+ word=Beedrill,f=210,originalFreq=210
+ word=Beedrillite,f=160,originalFreq=160
+ word=Beheeyem,f=210,originalFreq=210
+ word=Behemoth Bash,f=180,originalFreq=180
+ word=Behemoth Blade,f=180,originalFreq=180
+ word=Beldum,f=210,originalFreq=210
+ word=Bellibolt,f=210,originalFreq=210
+ word=Bellossom,f=210,originalFreq=210
+ word=Bellsprout,f=210,originalFreq=210
+ word=Bellsprout Candy,f=160,originalFreq=160
+ word=Bellsprout Vine,f=160,originalFreq=160
+ word=Belly Drum,f=180,originalFreq=180
+ word=Belue Berry,f=160,originalFreq=160
+ word=Bergmite,f=210,originalFreq=210
+ word=Bergmite Ice,f=160,originalFreq=160
+ word=Berry Juice,f=160,originalFreq=160
+ word=Berry Pots,f=160,originalFreq=160
+ word=Berry Pouch,f=160,originalFreq=160
+ word=Berry Sweet,f=160,originalFreq=160
+ word=Bewear,f=210,originalFreq=210
+ word=Bibarel,f=210,originalFreq=210
+ word=Bidoof,f=210,originalFreq=210
+ word=Big Bamboo Shoot,f=160,originalFreq=160
+ word=Big Malasada,f=160,originalFreq=160
+ word=Big Mushroom,f=160,originalFreq=160
+ word=Big Nugget,f=160,originalFreq=160
+ word=Big Pearl,f=160,originalFreq=160
+ word=Big Pecks,f=170,originalFreq=170
+ word=Big Root,f=160,originalFreq=160
+ word=Bike Voucher,f=160,originalFreq=160
+ word=Binacle,f=210,originalFreq=210
+ word=Binding Band,f=160,originalFreq=160
+ word=Bisharp,f=210,originalFreq=210
+ word=Bitter Blade,f=180,originalFreq=180
+ word=Bitter Herba Mystica,f=160,originalFreq=160
+ word=Bitter Malice,f=180,originalFreq=180
+ word=Blacephalon,f=210,originalFreq=210
+ word=Black Apricorn,f=160,originalFreq=160
+ word=Black Augurite,f=160,originalFreq=160
+ word=Black Belt,f=160,originalFreq=160
+ word=Black Flute,f=160,originalFreq=160
+ word=Black Glasses,f=160,originalFreq=160
+ word=Black Hole,f=170,originalFreq=170
+ word=Black Hole Eclipse,f=180,originalFreq=180
+ word=Black Mane Hair,f=160,originalFreq=160
+ word=Black Sludge,f=160,originalFreq=160
+ word=Blank Plate,f=160,originalFreq=160
+ word=Blast Burn,f=180,originalFreq=180
+ word=Blastoise,f=210,originalFreq=210
+ word=Blastoisinite,f=160,originalFreq=160
+ word=Blaze Kick,f=180,originalFreq=180
+ word=Blaziken,f=210,originalFreq=210
+ word=Blazikenite,f=160,originalFreq=160
+ word=Blazing Torque,f=180,originalFreq=180
+ word=Bleakwind Storm,f=180,originalFreq=180
+ word=Blipbug,f=210,originalFreq=210
+ word=Blissey,f=210,originalFreq=210
+ word=Blitzle,f=210,originalFreq=210
+ word=Blood Moon,f=180,originalFreq=180
+ word=Bloom Doom,f=180,originalFreq=180
+ word=Bloom Mail,f=160,originalFreq=160
+ word=Blue Apricorn,f=160,originalFreq=160
+ word=Blue Card,f=160,originalFreq=160
+ word=Blue Cup,f=160,originalFreq=160
+ word=Blue Dish,f=160,originalFreq=160
+ word=Blue Flare,f=180,originalFreq=180
+ word=Blue Flute,f=160,originalFreq=160
+ word=Blue Orb,f=160,originalFreq=160
+ word=Blue Petal,f=160,originalFreq=160
+ word=Blue Poké Ball Pick,f=160,originalFreq=160
+ word=Blue Scarf,f=160,originalFreq=160
+ word=Blue Shard,f=160,originalFreq=160
+ word=Blue Tablecloth,f=160,originalFreq=160
+ word=Blue-Flag Pick,f=160,originalFreq=160
+ word=Blue-Sky Flower Pick,f=160,originalFreq=160
+ word=Bluk Berry,f=160,originalFreq=160
+ word=Blunder Policy,f=160,originalFreq=160
+ word=Bob’s Food Tin,f=160,originalFreq=160
+ word=Body Press,f=180,originalFreq=180
+ word=Body Slam,f=180,originalFreq=180
+ word=Boiled Egg,f=160,originalFreq=160
+ word=Bold Mint,f=160,originalFreq=160
+ word=Boldore,f=210,originalFreq=210
+ word=Bolt Beak,f=180,originalFreq=180
+ word=Bolt Strike,f=180,originalFreq=180
+ word=Boltund,f=210,originalFreq=210
+ word=Bombirdier,f=210,originalFreq=210
+ word=Bombirdier Feather,f=160,originalFreq=160
+ word=Bone Club,f=180,originalFreq=180
+ word=Bone Rush,f=180,originalFreq=180
+ word=Bonemerang,f=180,originalFreq=180
+ word=Bonsly,f=210,originalFreq=210
+ word=Bonsly Tears,f=160,originalFreq=160
+ word=Boomburst,f=180,originalFreq=180
+ word=Boost Mulch,f=160,originalFreq=160
+ word=Booster Energy,f=160,originalFreq=160
+ word=Bottle Cap,f=160,originalFreq=160
+ word=Bouffalant,f=210,originalFreq=210
+ word=Bouncy Bubble,f=180,originalFreq=180
+ word=Bounsweet,f=210,originalFreq=210
+ word=Bounsweet Sweat,f=160,originalFreq=160
+ word=Braixen,f=210,originalFreq=210
+ word=Brambleghast,f=210,originalFreq=210
+ word=Bramblin,f=210,originalFreq=210
+ word=Bramblin Twig,f=160,originalFreq=160
+ word=Branch Poke,f=180,originalFreq=180
+ word=Brave Bird,f=180,originalFreq=180
+ word=Brave Mint,f=160,originalFreq=160
+ word=Braviary,f=210,originalFreq=210
+ word=Breaking Swipe,f=180,originalFreq=180
+ word=Breakneck Blitz,f=180,originalFreq=180
+ word=Breloom,f=210,originalFreq=210
+ word=Brick Break,f=180,originalFreq=180
+ word=Brick Mail,f=160,originalFreq=160
+ word=Bridge Mail D,f=160,originalFreq=160
+ word=Bridge Mail M,f=160,originalFreq=160
+ word=Bridge Mail S,f=160,originalFreq=160
+ word=Bridge Mail T,f=160,originalFreq=160
+ word=Bridge Mail V,f=160,originalFreq=160
+ word=Bright Powder,f=160,originalFreq=160
+ word=Brionne,f=210,originalFreq=210
+ word=Brittle Bones,f=160,originalFreq=160
+ word=Bronze Bottle,f=160,originalFreq=160
+ word=Bronze Cup,f=160,originalFreq=160
+ word=Bronzong,f=210,originalFreq=210
+ word=Bronzor,f=210,originalFreq=210
+ word=Bronzor Fragment,f=160,originalFreq=160
+ word=Brutal Swing,f=180,originalFreq=180
+ word=Brute Bonnet,f=210,originalFreq=210
+ word=Bruxish,f=210,originalFreq=210
+ word=Bruxish Tooth,f=160,originalFreq=160
+ word=Bubble Beam,f=180,originalFreq=180
+ word=Bubble Mail,f=160,originalFreq=160
+ word=Budew,f=210,originalFreq=210
+ word=Bug Bite,f=180,originalFreq=180
+ word=Bug Buzz,f=180,originalFreq=180
+ word=Bug Gem,f=160,originalFreq=160
+ word=Bug Memory,f=160,originalFreq=160
+ word=Bug Tera Shard,f=160,originalFreq=160
+ word=Buginium Z,f=160,originalFreq=160
+ word=Buizel,f=210,originalFreq=210
+ word=Buizel Fur,f=160,originalFreq=160
+ word=Bulbasaur,f=210,originalFreq=210
+ word=Bulbasaur Candy,f=160,originalFreq=160
+ word=Bulk Up,f=180,originalFreq=180
+ word=Bullet Punch,f=180,originalFreq=180
+ word=Bullet Seed,f=180,originalFreq=180
+ word=Buneary,f=210,originalFreq=210
+ word=Bunnelby,f=210,originalFreq=210
+ word=Burmy,f=210,originalFreq=210
+ word=Burn Drive,f=160,originalFreq=160
+ word=Burn Heal,f=160,originalFreq=160
+ word=Burn Up,f=180,originalFreq=180
+ word=Burning Bulwark,f=180,originalFreq=180
+ word=Burning Jealousy,f=180,originalFreq=180
+ word=Butterfree,f=210,originalFreq=210
+ word=Buzzwole,f=210,originalFreq=210
+ word=Buzzy Buzz,f=180,originalFreq=180
+ word=Cacnea,f=210,originalFreq=210
+ word=Cacnea Needle,f=160,originalFreq=160
+ word=Cacturne,f=210,originalFreq=210
+ word=Calm Mind,f=180,originalFreq=180
+ word=Calm Mint,f=160,originalFreq=160
+ word=Calyrex,f=210,originalFreq=210
+ word=Camerupt,f=210,originalFreq=210
+ word=Cameruptite,f=160,originalFreq=160
+ word=Camping Gear,f=160,originalFreq=160
+ word=Candy Jar,f=160,originalFreq=160
+ word=Capsakid,f=210,originalFreq=210
+ word=Capsakid Seed,f=160,originalFreq=160
+ word=Carbink,f=210,originalFreq=210
+ word=Carbink Jewel,f=160,originalFreq=160
+ word=Card Key,f=160,originalFreq=160
+ word=Careful Mint,f=160,originalFreq=160
+ word=Carkol,f=210,originalFreq=210
+ word=Carnivine,f=210,originalFreq=210
+ word=Carracosta,f=210,originalFreq=210
+ word=Carrot Seeds,f=160,originalFreq=160
+ word=Carvanha,f=210,originalFreq=210
+ word=Cascoon,f=210,originalFreq=210
+ word=Casteliacone,f=160,originalFreq=160
+ word=Castform,f=210,originalFreq=210
+ word=Catastropika,f=180,originalFreq=180
+ word=Catching Charm,f=160,originalFreq=160
+ word=Catching Pocket,f=160,originalFreq=160
+ word=Caterpie,f=210,originalFreq=210
+ word=Caterpie Candy,f=160,originalFreq=160
+ word=Ceaseless Edge,f=180,originalFreq=180
+ word=Celebi,f=210,originalFreq=210
+ word=Celesteela,f=210,originalFreq=210
+ word=Cell Battery,f=160,originalFreq=160
+ word=Centiskorch,f=210,originalFreq=210
+ word=Ceruledge,f=210,originalFreq=210
+ word=Cetitan,f=210,originalFreq=210
+ word=Cetoddle,f=210,originalFreq=210
+ word=Cetoddle Grease,f=160,originalFreq=160
+ word=Chalky Stone,f=160,originalFreq=160
+ word=Chandelure,f=210,originalFreq=210
+ word=Chandelurite,f=160,originalFreq=160
+ word=Chansey,f=210,originalFreq=210
+ word=Chansey Candy,f=160,originalFreq=160
+ word=Charcadet,f=210,originalFreq=210
+ word=Charcadet Soot,f=160,originalFreq=160
+ word=Charge Beam,f=180,originalFreq=180
+ word=Charizard,f=210,originalFreq=210
+ word=Charizardite X,f=160,originalFreq=160
+ word=Charizardite Y,f=160,originalFreq=160
+ word=Charjabug,f=210,originalFreq=210
+ word=Charmander,f=210,originalFreq=210
+ word=Charmander Candy,f=160,originalFreq=160
+ word=Charmeleon,f=210,originalFreq=210
+ word=Charti Berry,f=160,originalFreq=160
+ word=Chatot,f=210,originalFreq=210
+ word=Cheek Pouch,f=170,originalFreq=170
+ word=Cheri Berry,f=160,originalFreq=160
+ word=Cherish Ball,f=160,originalFreq=160
+ word=Cherrim,f=210,originalFreq=210
+ word=Cherry Tomatoes,f=160,originalFreq=160
+ word=Cherubi,f=210,originalFreq=210
+ word=Chesnaught,f=210,originalFreq=210
+ word=Chesnaughtite,f=160,originalFreq=160
+ word=Chespin,f=210,originalFreq=210
+ word=Chesto Berry,f=160,originalFreq=160
+ word=Chewtle,f=210,originalFreq=210
+ word=Chewtle Claw,f=160,originalFreq=160
+ word=Chi-Yu,f=210,originalFreq=210
+ word=Chien-Pao,f=210,originalFreq=210
+ word=Chikorita,f=210,originalFreq=210
+ word=Chilan Berry,f=160,originalFreq=160
+ word=Chili Sauce,f=160,originalFreq=160
+ word=Chill Drive,f=160,originalFreq=160
+ word=Chilling Neigh,f=170,originalFreq=170
+ word=Chilling Water,f=180,originalFreq=180
+ word=Chilly Reception,f=180,originalFreq=180
+ word=Chimchar,f=210,originalFreq=210
+ word=Chimechite,f=160,originalFreq=160
+ word=Chimecho,f=210,originalFreq=210
+ word=Chinchou,f=210,originalFreq=210
+ word=Chingling,f=210,originalFreq=210
+ word=Chingling Fragment,f=160,originalFreq=160
+ word=Chip Away,f=180,originalFreq=180
+ word=Chipped Pot,f=160,originalFreq=160
+ word=Chloroblast,f=180,originalFreq=180
+ word=Choice Band,f=160,originalFreq=160
+ word=Choice Scarf,f=160,originalFreq=160
+ word=Choice Specs,f=160,originalFreq=160
+ word=Chople Berry,f=160,originalFreq=160
+ word=Cinccino,f=210,originalFreq=210
+ word=Cinderace,f=210,originalFreq=210
+ word=Circle Throw,f=180,originalFreq=180
+ word=Clamperl,f=210,originalFreq=210
+ word=Clanging Scales,f=180,originalFreq=180
+ word=Clangorous Soul,f=180,originalFreq=180
+ word=Clangorous Soulblaze,f=180,originalFreq=180
+ word=Clauncher,f=210,originalFreq=210
+ word=Clauncher Claw,f=160,originalFreq=160
+ word=Claw Fossil,f=160,originalFreq=160
+ word=Clawitzer,f=210,originalFreq=210
+ word=Claydol,f=210,originalFreq=210
+ word=Cleanse Tag,f=160,originalFreq=160
+ word=Clear Amulet,f=160,originalFreq=160
+ word=Clear Bell,f=160,originalFreq=160
+ word=Clear Body,f=170,originalFreq=170
+ word=Clear Smog,f=180,originalFreq=180
+ word=Clefable,f=210,originalFreq=210
+ word=Clefablite,f=160,originalFreq=160
+ word=Clefairy,f=210,originalFreq=210
+ word=Clefairy Candy,f=160,originalFreq=160
+ word=Cleffa,f=210,originalFreq=210
+ word=Cleffa Fur,f=160,originalFreq=160
+ word=Clever Feather,f=160,originalFreq=160
+ word=Clever Mochi,f=160,originalFreq=160
+ word=Clobbopus,f=210,originalFreq=210
+ word=Clodsire,f=210,originalFreq=210
+ word=Close Combat,f=180,originalFreq=180
+ word=Clothing Trunk,f=160,originalFreq=160
+ word=Cloud Nine,f=170,originalFreq=170
+ word=Clover Sweet,f=160,originalFreq=160
+ word=Cloyster,f=210,originalFreq=210
+ word=Coalossal,f=210,originalFreq=210
+ word=Coba Berry,f=160,originalFreq=160
+ word=Cobalion,f=210,originalFreq=210
+ word=Coconut Milk,f=160,originalFreq=160
+ word=Cofagrigus,f=210,originalFreq=210
+ word=Coin Case,f=160,originalFreq=160
+ word=Colbur Berry,f=160,originalFreq=160
+ word=Collision Course,f=180,originalFreq=180
+ word=Color Change,f=170,originalFreq=170
+ word=Colress Machine,f=160,originalFreq=160
+ word=Combat Torque,f=180,originalFreq=180
+ word=Combee,f=210,originalFreq=210
+ word=Combee Honey,f=160,originalFreq=160
+ word=Combusken,f=210,originalFreq=210
+ word=Comet Punch,f=180,originalFreq=180
+ word=Comet Shard,f=160,originalFreq=160
+ word=Comfey,f=210,originalFreq=210
+ word=Common Stone,f=160,originalFreq=160
+ word=Compound Eyes,f=170,originalFreq=170
+ word=Confuse Ray,f=180,originalFreq=180
+ word=Conkeldurr,f=210,originalFreq=210
+ word=Contest Costume,f=160,originalFreq=160
+ word=Contest Pass,f=160,originalFreq=160
+ word=Continental Crush,f=180,originalFreq=180
+ word=Conversion 2,f=180,originalFreq=180
+ word=Copperajah,f=210,originalFreq=210
+ word=Core Enforcer,f=180,originalFreq=180
+ word=Corkscrew Crash,f=180,originalFreq=180
+ word=Cornerstone Mask,f=160,originalFreq=160
+ word=Cornn Berry,f=160,originalFreq=160
+ word=Corphish,f=210,originalFreq=210
+ word=Corphish Shell,f=160,originalFreq=160
+ word=Corrosive Gas,f=180,originalFreq=180
+ word=Corsola,f=210,originalFreq=210
+ word=Corviknight,f=210,originalFreq=210
+ word=Corvisquire,f=210,originalFreq=210
+ word=Cosmic Power,f=180,originalFreq=180
+ word=Cosmoem,f=210,originalFreq=210
+ word=Cosmog,f=210,originalFreq=210
+ word=Cotton Down,f=170,originalFreq=170
+ word=Cotton Guard,f=180,originalFreq=180
+ word=Cotton Spore,f=180,originalFreq=180
+ word=Cottonee,f=210,originalFreq=210
+ word=Coupon 1,f=160,originalFreq=160
+ word=Coupon 2,f=160,originalFreq=160
+ word=Coupon 3,f=160,originalFreq=160
+ word=Courage Candy,f=160,originalFreq=160
+ word=Courage Candy L,f=160,originalFreq=160
+ word=Courage Candy XL,f=160,originalFreq=160
+ word=Court Change,f=180,originalFreq=180
+ word=Cover Fossil,f=160,originalFreq=160
+ word=Covert Cloak,f=160,originalFreq=160
+ word=Crabhammer,f=180,originalFreq=180
+ word=Crabominable,f=210,originalFreq=210
+ word=Crabominite,f=160,originalFreq=160
+ word=Crabrawler,f=210,originalFreq=210
+ word=Crabrawler Shell,f=160,originalFreq=160
+ word=Cracked Pot,f=160,originalFreq=160
+ word=Cradily,f=210,originalFreq=210
+ word=Crafty Shield,f=180,originalFreq=180
+ word=Cramorant,f=210,originalFreq=210
+ word=Cramorant Down,f=160,originalFreq=160
+ word=Cranidos,f=210,originalFreq=210
+ word=Crawdaunt,f=210,originalFreq=210
+ word=Cream Cheese,f=160,originalFreq=160
+ word=Cresselia,f=210,originalFreq=210
+ word=Croagunk,f=210,originalFreq=210
+ word=Croagunk Poison,f=160,originalFreq=160
+ word=Crobat,f=210,originalFreq=210
+ word=Crocalor,f=210,originalFreq=210
+ word=Croconaw,f=210,originalFreq=210
+ word=Cross Chop,f=180,originalFreq=180
+ word=Cross Poison,f=180,originalFreq=180
+ word=Crown Pass,f=160,originalFreq=160
+ word=Crush Claw,f=180,originalFreq=180
+ word=Crush Grip,f=180,originalFreq=180
+ word=Crustle,f=210,originalFreq=210
+ word=Cryogonal,f=210,originalFreq=210
+ word=Cryogonal Ice,f=160,originalFreq=160
+ word=Crystal Cluster,f=160,originalFreq=160
+ word=Cubchoo,f=210,originalFreq=210
+ word=Cubchoo Fur,f=160,originalFreq=160
+ word=Cubone,f=210,originalFreq=210
+ word=Cubone Candy,f=160,originalFreq=160
+ word=Cud Chew,f=170,originalFreq=170
+ word=Cufant,f=210,originalFreq=210
+ word=Cufant Tarnish,f=160,originalFreq=160
+ word=Curious Medicine,f=170,originalFreq=170
+ word=Curry Powder,f=160,originalFreq=160
+ word=Cursed Body,f=170,originalFreq=170
+ word=Cursola,f=210,originalFreq=210
+ word=Custap Berry,f=160,originalFreq=160
+ word=Cute Charm,f=170,originalFreq=170
+ word=Cutiefly,f=210,originalFreq=210
+ word=Cutiefly Powder,f=160,originalFreq=160
+ word=Cyber Ball,f=160,originalFreq=160
+ word=Cyclizar,f=210,originalFreq=210
+ word=Cyclizar Scales,f=160,originalFreq=160
+ word=Cyndaquil,f=210,originalFreq=210
+ word=Dachsbun,f=210,originalFreq=210
+ word=Damp Mulch,f=160,originalFreq=160
+ word=Damp Rock,f=160,originalFreq=160
+ word=Dark Aura,f=170,originalFreq=170
+ word=Dark Gem,f=160,originalFreq=160
+ word=Dark Memory,f=160,originalFreq=160
+ word=Dark Pulse,f=180,originalFreq=180
+ word=Dark Stone,f=160,originalFreq=160
+ word=Dark Tera Shard,f=160,originalFreq=160
+ word=Dark Void,f=180,originalFreq=180
+ word=Darkest Lariat,f=180,originalFreq=180
+ word=Darkinium Z,f=160,originalFreq=160
+ word=Darkrai,f=210,originalFreq=210
+ word=Darkranite,f=160,originalFreq=160
+ word=Darmanitan,f=210,originalFreq=210
+ word=Dartrix,f=210,originalFreq=210
+ word=Darumaka,f=210,originalFreq=210
+ word=Data Card 01,f=160,originalFreq=160
+ word=Data Card 02,f=160,originalFreq=160
+ word=Data Card 03,f=160,originalFreq=160
+ word=Data Card 04,f=160,originalFreq=160
+ word=Data Card 05,f=160,originalFreq=160
+ word=Data Card 06,f=160,originalFreq=160
+ word=Data Card 07,f=160,originalFreq=160
+ word=Data Card 08,f=160,originalFreq=160
+ word=Data Card 09,f=160,originalFreq=160
+ word=Data Card 10,f=160,originalFreq=160
+ word=Data Card 11,f=160,originalFreq=160
+ word=Data Card 12,f=160,originalFreq=160
+ word=Data Card 13,f=160,originalFreq=160
+ word=Data Card 14,f=160,originalFreq=160
+ word=Data Card 15,f=160,originalFreq=160
+ word=Data Card 16,f=160,originalFreq=160
+ word=Data Card 17,f=160,originalFreq=160
+ word=Data Card 18,f=160,originalFreq=160
+ word=Data Card 19,f=160,originalFreq=160
+ word=Data Card 20,f=160,originalFreq=160
+ word=Data Card 21,f=160,originalFreq=160
+ word=Data Card 22,f=160,originalFreq=160
+ word=Data Card 23,f=160,originalFreq=160
+ word=Data Card 24,f=160,originalFreq=160
+ word=Data Card 25,f=160,originalFreq=160
+ word=Data Card 26,f=160,originalFreq=160
+ word=Data Card 27,f=160,originalFreq=160
+ word=Dauntless Shield,f=170,originalFreq=170
+ word=Dawn Stone,f=160,originalFreq=160
+ word=Dazzling Gleam,f=180,originalFreq=180
+ word=Decidium Z,f=160,originalFreq=160
+ word=Decidueye,f=210,originalFreq=210
+ word=Dedenne,f=210,originalFreq=210
+ word=Dedenne Fur,f=160,originalFreq=160
+ word=Deep Sea Scale,f=160,originalFreq=160
+ word=Deep Sea Tooth,f=160,originalFreq=160
+ word=Deep Sleep,f=170,originalFreq=170
+ word=Deerling,f=210,originalFreq=210
+ word=Deerling Hair,f=160,originalFreq=160
+ word=Defend Order,f=180,originalFreq=180
+ word=Defense Curl,f=180,originalFreq=180
+ word=Deino,f=210,originalFreq=210
+ word=Deino Scales,f=160,originalFreq=160
+ word=Delcatty,f=210,originalFreq=210
+ word=Delibird,f=210,originalFreq=210
+ word=Delibird Parcel,f=160,originalFreq=160
+ word=Delphox,f=210,originalFreq=210
+ word=Delphoxite,f=160,originalFreq=160
+ word=Delta Stream,f=170,originalFreq=170
+ word=Deoxys,f=210,originalFreq=210
+ word=Desolate Land,f=170,originalFreq=170
+ word=Destiny Bond,f=180,originalFreq=180
+ word=Destiny Knot,f=160,originalFreq=160
+ word=Devastating Drake,f=180,originalFreq=180
+ word=Devon Corporation,f=150,originalFreq=150
+ word=Devon Goods,f=160,originalFreq=160
+ word=Devon Parts,f=160,originalFreq=160
+ word=Devon Scope,f=160,originalFreq=160
+ word=Devon Scuba Gear,f=160,originalFreq=160
+ word=Dewgong,f=210,originalFreq=210
+ word=Dewott,f=210,originalFreq=210
+ word=Dewpider,f=210,originalFreq=210
+ word=Dhelmise,f=210,originalFreq=210
+ word=Dialga,f=210,originalFreq=210
+ word=Diamond Bottle,f=160,originalFreq=160
+ word=Diamond Pattern Cup,f=160,originalFreq=160
+ word=Diamond Storm,f=180,originalFreq=180
+ word=Diamond Tablecloth,f=160,originalFreq=160
+ word=Diancie,f=210,originalFreq=210
+ word=Diancite,f=160,originalFreq=160
+ word=Diggersby,f=210,originalFreq=210
+ word=Diglett,f=210,originalFreq=210
+ word=Diglett Candy,f=160,originalFreq=160
+ word=Diglett Dirt,f=160,originalFreq=160
+ word=Dipplin,f=210,originalFreq=210
+ word=Dire Claw,f=180,originalFreq=180
+ word=Dire Hit,f=160,originalFreq=160
+ word=Dire Hit 2,f=160,originalFreq=160
+ word=Dire Hit 3,f=160,originalFreq=160
+ word=Disarming Voice,f=180,originalFreq=180
+ word=Discount Coupon,f=160,originalFreq=160
+ word=Ditto,f=210,originalFreq=210
+ word=Ditto Candy,f=160,originalFreq=160
+ word=Ditto Goo,f=160,originalFreq=160
+ word=Dive Ball,f=160,originalFreq=160
+ word=Dizzy Punch,f=180,originalFreq=180
+ word=DNA Splicers,f=160,originalFreq=160
+ word=Dodrio,f=210,originalFreq=210
+ word=Doduo,f=210,originalFreq=210
+ word=Doduo Candy,f=160,originalFreq=160
+ word=Dolliv,f=210,originalFreq=210
+ word=Dome Fossil,f=160,originalFreq=160
+ word=Dondozo,f=210,originalFreq=210
+ word=Dondozo Whisker,f=160,originalFreq=160
+ word=Donphan,f=210,originalFreq=210
+ word=Doom Desire,f=180,originalFreq=180
+ word=Dottler,f=210,originalFreq=210
+ word=Doublade,f=210,originalFreq=210
+ word=Double Hit,f=180,originalFreq=180
+ word=Double Iron Bash,f=180,originalFreq=180
+ word=Double Kick,f=180,originalFreq=180
+ word=Double Shock,f=180,originalFreq=180
+ word=Double Slap,f=180,originalFreq=180
+ word=Double Team,f=180,originalFreq=180
+ word=Double-Edge,f=180,originalFreq=180
+ word=Douse Drive,f=160,originalFreq=160
+ word=Dowsing Machine,f=160,originalFreq=160
+ word=Draco Meteor,f=180,originalFreq=180
+ word=Draco Plate,f=160,originalFreq=160
+ word=Dracovish,f=210,originalFreq=210
+ word=Dracozolt,f=210,originalFreq=210
+ word=Dragalge,f=210,originalFreq=210
+ word=Dragalgite,f=160,originalFreq=160
+ word=Dragapult,f=210,originalFreq=210
+ word=Dragon Ascent,f=180,originalFreq=180
+ word=Dragon Breath,f=180,originalFreq=180
+ word=Dragon Cheer,f=180,originalFreq=180
+ word=Dragon Claw,f=180,originalFreq=180
+ word=Dragon Dance,f=180,originalFreq=180
+ word=Dragon Darts,f=180,originalFreq=180
+ word=Dragon Energy,f=180,originalFreq=180
+ word=Dragon Fang,f=160,originalFreq=160
+ word=Dragon Gem,f=160,originalFreq=160
+ word=Dragon Hammer,f=180,originalFreq=180
+ word=Dragon Memory,f=160,originalFreq=160
+ word=Dragon Pulse,f=180,originalFreq=180
+ word=Dragon Rage,f=180,originalFreq=180
+ word=Dragon Rush,f=180,originalFreq=180
+ word=Dragon Scale,f=160,originalFreq=160
+ word=Dragon Skull,f=160,originalFreq=160
+ word=Dragon Tail,f=180,originalFreq=180
+ word=Dragon Tera Shard,f=160,originalFreq=160
+ word=Dragonair,f=210,originalFreq=210
+ word=Dragoninite,f=160,originalFreq=160
+ word=Dragonite,f=210,originalFreq=210
+ word=Dragonium Z,f=160,originalFreq=160
+ word=Dragonize,f=170,originalFreq=170
+ word=Dragon’s Maw,f=170,originalFreq=170
+ word=Drain Punch,f=180,originalFreq=180
+ word=Draining Kiss,f=180,originalFreq=180
+ word=Drakloak,f=210,originalFreq=210
+ word=Drampa,f=210,originalFreq=210
+ word=Drampanite,f=160,originalFreq=160
+ word=Drapion,f=210,originalFreq=210
+ word=Dratini,f=210,originalFreq=210
+ word=Dratini Candy,f=160,originalFreq=160
+ word=Dratini Scales,f=160,originalFreq=160
+ word=Dread Plate,f=160,originalFreq=160
+ word=Dream Ball,f=160,originalFreq=160
+ word=Dream Eater,f=180,originalFreq=180
+ word=Dream Mail,f=160,originalFreq=160
+ word=Drednaw,f=210,originalFreq=210
+ word=Dreepy,f=210,originalFreq=210
+ word=Dreepy Powder,f=160,originalFreq=160
+ word=Drifblim,f=210,originalFreq=210
+ word=Drifloon,f=210,originalFreq=210
+ word=Drifloon Gas,f=160,originalFreq=160
+ word=Drilbur,f=210,originalFreq=210
+ word=Drill Peck,f=180,originalFreq=180
+ word=Drill Run,f=180,originalFreq=180
+ word=Drizzile,f=210,originalFreq=210
+ word=Dropped Item,f=160,originalFreq=160
+ word=Drowzee,f=210,originalFreq=210
+ word=Drowzee Candy,f=160,originalFreq=160
+ word=Drowzee Fur,f=160,originalFreq=160
+ word=Druddigon,f=210,originalFreq=210
+ word=Drum Beating,f=180,originalFreq=180
+ word=Dry Skin,f=170,originalFreq=170
+ word=Dual Chop,f=180,originalFreq=180
+ word=Dual Wingbeat,f=180,originalFreq=180
+ word=Dubious Disc,f=160,originalFreq=160
+ word=Dubwool,f=210,originalFreq=210
+ word=Ducklett,f=210,originalFreq=210
+ word=Ducklett Feather,f=160,originalFreq=160
+ word=Dudunsparce,f=210,originalFreq=210
+ word=Dugtrio,f=210,originalFreq=210
+ word=Dunsparce,f=210,originalFreq=210
+ word=Dunsparce Scales,f=160,originalFreq=160
+ word=Duosion,f=210,originalFreq=210
+ word=Duraludon,f=210,originalFreq=210
+ word=Durant,f=210,originalFreq=210
+ word=Durin Berry,f=160,originalFreq=160
+ word=Dusclops,f=210,originalFreq=210
+ word=Dusk Ball,f=160,originalFreq=160
+ word=Dusk Stone,f=160,originalFreq=160
+ word=Dusknoir,f=210,originalFreq=210
+ word=Duskull,f=210,originalFreq=210
+ word=Duskull Fragment,f=160,originalFreq=160
+ word=Dustox,f=210,originalFreq=210
+ word=Dwebble,f=210,originalFreq=210
+ word=Dynamax,f=150,originalFreq=150
+ word=Dynamax Band,f=160,originalFreq=160
+ word=Dynamax Candy,f=160,originalFreq=160
+ word=Dynamax Cannon,f=180,originalFreq=180
+ word=Dynamic Punch,f=180,originalFreq=180
+ word=Dynite Ore,f=160,originalFreq=160
+ word=Early Bird,f=170,originalFreq=170
+ word=Earth Eater,f=170,originalFreq=170
+ word=Earth Plate,f=160,originalFreq=160
+ word=Earth Power,f=180,originalFreq=180
+ word=Echoed Voice,f=180,originalFreq=180
+ word=Eelektrik,f=210,originalFreq=210
+ word=Eelektross,f=210,originalFreq=210
+ word=Eelektrossite,f=160,originalFreq=160
+ word=Eelevate,f=170,originalFreq=170
+ word=Eerie Impulse,f=180,originalFreq=180
+ word=Eerie Spell,f=180,originalFreq=180
+ word=Eevee,f=210,originalFreq=210
+ word=Eevee Candy,f=160,originalFreq=160
+ word=Eevee Cup,f=160,originalFreq=160
+ word=Eevee Fur,f=160,originalFreq=160
+ word=Eevium Z,f=160,originalFreq=160
+ word=Effect Spore,f=170,originalFreq=170
+ word=Effort Value,f=150,originalFreq=150
+ word=Effort Values,f=150,originalFreq=150
+ word=Egg Bomb,f=180,originalFreq=180
+ word=Egg Group,f=150,originalFreq=150
+ word=Egg Moves,f=150,originalFreq=150
+ word=Eiscue,f=210,originalFreq=210
+ word=Eiscue Down,f=160,originalFreq=160
+ word=Eject Button,f=160,originalFreq=160
+ word=Eject Pack,f=160,originalFreq=160
+ word=Ekans,f=210,originalFreq=210
+ word=Ekans Candy,f=160,originalFreq=160
+ word=Ekans Fang,f=160,originalFreq=160
+ word=Eldegoss,f=210,originalFreq=210
+ word=Electabuzz,f=210,originalFreq=210
+ word=Electabuzz Candy,f=160,originalFreq=160
+ word=Electirizer,f=160,originalFreq=160
+ word=Electivire,f=210,originalFreq=210
+ word=Electric Gem,f=160,originalFreq=160
+ word=Electric Memory,f=160,originalFreq=160
+ word=Electric Seed,f=160,originalFreq=160
+ word=Electric Surge,f=170,originalFreq=170
+ word=Electric Tera Shard,f=160,originalFreq=160
+ word=Electric Terrain,f=180,originalFreq=180
+ word=Electrike,f=210,originalFreq=210
+ word=Electrium Z,f=160,originalFreq=160
+ word=Electro Ball,f=180,originalFreq=180
+ word=Electro Drift,f=180,originalFreq=180
+ word=Electro Shot,f=180,originalFreq=180
+ word=Electrode,f=210,originalFreq=210
+ word=Electromorphosis,f=170,originalFreq=170
+ word=Electroweb,f=180,originalFreq=180
+ word=Elekid,f=210,originalFreq=210
+ word=Elevator Key,f=160,originalFreq=160
+ word=Elgyem,f=210,originalFreq=210
+ word=Elite Four,f=150,originalFreq=150
+ word=Emboar,f=210,originalFreq=210
+ word=Emboarite,f=160,originalFreq=160
+ word=Embody Aspect,f=170,originalFreq=170
+ word=Emergency Exit,f=170,originalFreq=170
+ word=Emolga,f=210,originalFreq=210
+ word=Empoleon,f=210,originalFreq=210
+ word=Enamorus,f=210,originalFreq=210
+ word=Energy Ball,f=180,originalFreq=180
+ word=Energy Powder,f=160,originalFreq=160
+ word=Energy Root,f=160,originalFreq=160
+ word=Enigma Berry,f=160,originalFreq=160
+ word=Enigma Stone,f=160,originalFreq=160
+ word=Enigmatic Card,f=160,originalFreq=160
+ word=Entei,f=210,originalFreq=210
+ word=Eon Flute,f=160,originalFreq=160
+ word=Eon Ticket,f=160,originalFreq=160
+ word=Escape Rope,f=160,originalFreq=160
+ word=Escavalier,f=210,originalFreq=210
+ word=Espathra,f=210,originalFreq=210
+ word=Espeon,f=210,originalFreq=210
+ word=Esper Wing,f=180,originalFreq=180
+ word=Espurr,f=210,originalFreq=210
+ word=Eternabeam,f=180,originalFreq=180
+ word=Eternamax,f=150,originalFreq=150
+ word=Eternatus,f=210,originalFreq=210
+ word=EV,f=150,originalFreq=150
+ word=Everstone,f=160,originalFreq=160
+ word=Eviolite,f=160,originalFreq=160
+ word=Excadrill,f=210,originalFreq=210
+ word=Excadrite,f=160,originalFreq=160
+ word=Exeggcute,f=210,originalFreq=210
+ word=Exeggcute Candy,f=160,originalFreq=160
+ word=Exeggutor,f=210,originalFreq=210
+ word=Exercise Ball,f=160,originalFreq=160
+ word=Exp. Candy L,f=160,originalFreq=160
+ word=Exp. Candy M,f=160,originalFreq=160
+ word=Exp. Candy S,f=160,originalFreq=160
+ word=Exp. Candy XL,f=160,originalFreq=160
+ word=Exp. Candy XS,f=160,originalFreq=160
+ word=Exp. Charm,f=160,originalFreq=160
+ word=Exp. Share,f=160,originalFreq=160
+ word=Expanding Force,f=180,originalFreq=180
+ word=Expert Belt,f=160,originalFreq=160
+ word=Explorer Kit,f=160,originalFreq=160
+ word=Exploud,f=210,originalFreq=210
+ word=Extreme Evoboost,f=180,originalFreq=180
+ word=Extreme Speed,f=180,originalFreq=180
+ word=Fab Mail,f=160,originalFreq=160
+ word=Fairium Z,f=160,originalFreq=160
+ word=Fairy Aura,f=170,originalFreq=170
+ word=Fairy Feather,f=160,originalFreq=160
+ word=Fairy Gem,f=160,originalFreq=160
+ word=Fairy Lock,f=180,originalFreq=180
+ word=Fairy Memory,f=160,originalFreq=160
+ word=Fairy Tera Shard,f=160,originalFreq=160
+ word=Fairy Wind,f=180,originalFreq=180
+ word=Fake Out,f=180,originalFreq=180
+ word=Fake Tears,f=180,originalFreq=180
+ word=Falinks,f=210,originalFreq=210
+ word=Falinks Sweat,f=160,originalFreq=160
+ word=Falinksite,f=160,originalFreq=160
+ word=False Surrender,f=180,originalFreq=180
+ word=False Swipe,f=180,originalFreq=180
+ word=Fame Checker,f=160,originalFreq=160
+ word=Fancy Apple,f=160,originalFreq=160
+ word=Farfetch’d,f=210,originalFreq=210
+ word=Farfetch’d Candy,f=160,originalFreq=160
+ word=Farigiraf,f=210,originalFreq=210
+ word=Fashion Case,f=160,originalFreq=160
+ word=Favored Mail,f=160,originalFreq=160
+ word=Fearow,f=210,originalFreq=210
+ word=Feather Ball,f=160,originalFreq=160
+ word=Feather Dance,f=180,originalFreq=180
+ word=Feebas,f=210,originalFreq=210
+ word=Feebas Scales,f=160,originalFreq=160
+ word=Feint Attack,f=180,originalFreq=180
+ word=Fell Stinger,f=180,originalFreq=180
+ word=Fennekin,f=210,originalFreq=210
+ word=Feraligatr,f=210,originalFreq=210
+ word=Feraligite,f=160,originalFreq=160
+ word=Ferroseed,f=210,originalFreq=210
+ word=Ferrothorn,f=210,originalFreq=210
+ word=Festival Ticket,f=160,originalFreq=160
+ word=Fezandipiti,f=210,originalFreq=210
+ word=Fickle Beam,f=180,originalFreq=180
+ word=Fidough,f=210,originalFreq=210
+ word=Fidough Fur,f=160,originalFreq=160
+ word=Fiery Dance,f=180,originalFreq=180
+ word=Fiery Wrath,f=180,originalFreq=180
+ word=Fighting Gem,f=160,originalFreq=160
+ word=Fighting Memory,f=160,originalFreq=160
+ word=Fighting Tera Shard,f=160,originalFreq=160
+ word=Fightinium Z,f=160,originalFreq=160
+ word=Figy Berry,f=160,originalFreq=160
+ word=Fillet Away,f=180,originalFreq=180
+ word=Final Gambit,f=180,originalFreq=180
+ word=Finizen,f=210,originalFreq=210
+ word=Finizen Mucus,f=160,originalFreq=160
+ word=Finneon,f=210,originalFreq=210
+ word=Finneon Scales,f=160,originalFreq=160
+ word=Fire Blast,f=180,originalFreq=180
+ word=Fire Fang,f=180,originalFreq=180
+ word=Fire Gem,f=160,originalFreq=160
+ word=Fire Lash,f=180,originalFreq=180
+ word=Fire Mane,f=170,originalFreq=170
+ word=Fire Memory,f=160,originalFreq=160
+ word=Fire Pattern Cup,f=160,originalFreq=160
+ word=Fire Pledge,f=180,originalFreq=180
+ word=Fire Punch,f=180,originalFreq=180
+ word=Fire Spin,f=180,originalFreq=180
+ word=Fire Tera Shard,f=160,originalFreq=160
+ word=Firium Z,f=160,originalFreq=160
+ word=First Impression,f=180,originalFreq=180
+ word=Fishing Rod,f=160,originalFreq=160
+ word=Fishious Rend,f=180,originalFreq=180
+ word=Fist Plate,f=160,originalFreq=160
+ word=Flaaffy,f=210,originalFreq=210
+ word=Flabébé,f=210,originalFreq=210
+ word=Flabébé Pollen,f=160,originalFreq=160
+ word=Flame Body,f=170,originalFreq=170
+ word=Flame Boost,f=170,originalFreq=170
+ word=Flame Burst,f=180,originalFreq=180
+ word=Flame Charge,f=180,originalFreq=180
+ word=Flame Mail,f=160,originalFreq=160
+ word=Flame Orb,f=160,originalFreq=160
+ word=Flame Plate,f=160,originalFreq=160
+ word=Flame Wheel,f=180,originalFreq=180
+ word=Flamigo,f=210,originalFreq=210
+ word=Flamigo Down,f=160,originalFreq=160
+ word=Flapple,f=210,originalFreq=210
+ word=Flare Blitz,f=180,originalFreq=180
+ word=Flare Boost,f=170,originalFreq=170
+ word=Flareon,f=210,originalFreq=210
+ word=Flash Cannon,f=180,originalFreq=180
+ word=Flash Fire,f=170,originalFreq=170
+ word=Fletchinder,f=210,originalFreq=210
+ word=Fletchling,f=210,originalFreq=210
+ word=Fletchling Feather,f=160,originalFreq=160
+ word=Fleur Cannon,f=180,originalFreq=180
+ word=Flip Turn,f=180,originalFreq=180
+ word=Flittle,f=210,originalFreq=210
+ word=Flittle Down,f=160,originalFreq=160
+ word=Float Stone,f=160,originalFreq=160
+ word=Floaty Fall,f=180,originalFreq=180
+ word=Floatzel,f=210,originalFreq=210
+ word=Floette,f=210,originalFreq=210
+ word=Floettite,f=160,originalFreq=160
+ word=Floragato,f=210,originalFreq=210
+ word=Floral Healing,f=180,originalFreq=180
+ word=Florges,f=210,originalFreq=210
+ word=Flower Gift,f=170,originalFreq=170
+ word=Flower Pattern Cup,f=160,originalFreq=160
+ word=Flower Shield,f=180,originalFreq=180
+ word=Flower Sweet,f=160,originalFreq=160
+ word=Flower Trick,f=180,originalFreq=180
+ word=Flower Veil,f=170,originalFreq=170
+ word=Fluffy Tail,f=160,originalFreq=160
+ word=Flutter Mane,f=210,originalFreq=210
+ word=Flygon,f=210,originalFreq=210
+ word=Flying Gem,f=160,originalFreq=160
+ word=Flying Memory,f=160,originalFreq=160
+ word=Flying Press,f=180,originalFreq=180
+ word=Flying Tera Shard,f=160,originalFreq=160
+ word=Flyinium Z,f=160,originalFreq=160
+ word=Focus Band,f=160,originalFreq=160
+ word=Focus Blast,f=180,originalFreq=180
+ word=Focus Energy,f=180,originalFreq=180
+ word=Focus Punch,f=180,originalFreq=180
+ word=Focus Sash,f=160,originalFreq=160
+ word=Follow Me,f=180,originalFreq=180
+ word=Fomantis,f=210,originalFreq=210
+ word=Fomantis Leaf,f=160,originalFreq=160
+ word=Foongus,f=210,originalFreq=210
+ word=Foongus Spores,f=160,originalFreq=160
+ word=Forage Bag,f=160,originalFreq=160
+ word=Force Palm,f=180,originalFreq=180
+ word=Forest’s Curse,f=180,originalFreq=180
+ word=Forretress,f=210,originalFreq=210
+ word=Fossilized Bird,f=160,originalFreq=160
+ word=Fossilized Dino,f=160,originalFreq=160
+ word=Fossilized Drake,f=160,originalFreq=160
+ word=Fossilized Fish,f=160,originalFreq=160
+ word=Foul Play,f=180,originalFreq=180
+ word=Fraxure,f=210,originalFreq=210
+ word=Freeze Shock,f=180,originalFreq=180
+ word=Freeze-Dry,f=180,originalFreq=180
+ word=Freezing Glare,f=180,originalFreq=180
+ word=Freezy Frost,f=180,originalFreq=180
+ word=Frenzy Plant,f=180,originalFreq=180
+ word=Fresh Cream,f=160,originalFreq=160
+ word=Fresh-Start Mochi,f=160,originalFreq=160
+ word=Fried Fillet,f=160,originalFreq=160
+ word=Fried Food,f=160,originalFreq=160
+ word=Friend Ball,f=160,originalFreq=160
+ word=Friend Guard,f=170,originalFreq=170
+ word=Frigibax,f=210,originalFreq=210
+ word=Frigibax Scales,f=160,originalFreq=160
+ word=Frillish,f=210,originalFreq=210
+ word=Froakie,f=210,originalFreq=210
+ word=Frogadier,f=210,originalFreq=210
+ word=Froslass,f=210,originalFreq=210
+ word=Froslassite,f=160,originalFreq=160
+ word=Frosmoth,f=210,originalFreq=210
+ word=Frost Breath,f=180,originalFreq=180
+ word=Fruit Bunch,f=160,originalFreq=160
+ word=Fuecoco,f=210,originalFreq=210
+ word=Full Heal,f=160,originalFreq=160
+ word=Full Incense,f=160,originalFreq=160
+ word=Full Metal Body,f=170,originalFreq=170
+ word=Full Restore,f=160,originalFreq=160
+ word=Fur Coat,f=170,originalFreq=170
+ word=Furfrou,f=210,originalFreq=210
+ word=Furret,f=210,originalFreq=210
+ word=Fury Attack,f=180,originalFreq=180
+ word=Fury Cutter,f=180,originalFreq=180
+ word=Fury Swipes,f=180,originalFreq=180
+ word=Fusion Bolt,f=180,originalFreq=180
+ word=Fusion Flare,f=180,originalFreq=180
+ word=Future Sight,f=180,originalFreq=180
+ word=Gabite,f=210,originalFreq=210
+ word=Galactic Key,f=160,originalFreq=160
+ word=Galar,f=150,originalFreq=150
+ word=Galarian,f=150,originalFreq=150
+ word=Galarica Cuff,f=160,originalFreq=160
+ word=Galarica Twig,f=160,originalFreq=160
+ word=Galarica Wreath,f=160,originalFreq=160
+ word=Gale Wings,f=170,originalFreq=170
+ word=Gallade,f=210,originalFreq=210
+ word=Galladite,f=160,originalFreq=160
+ word=Galvantula,f=210,originalFreq=210
+ word=Ganlon Berry,f=160,originalFreq=160
+ word=Garbodor,f=210,originalFreq=210
+ word=Garchomp,f=210,originalFreq=210
+ word=Garchompite,f=160,originalFreq=160
+ word=Garchompite Z,f=160,originalFreq=160
+ word=Gardevoir,f=210,originalFreq=210
+ word=Gardevoirite,f=160,originalFreq=160
+ word=Garganacl,f=210,originalFreq=210
+ word=Gastly,f=210,originalFreq=210
+ word=Gastly Candy,f=160,originalFreq=160
+ word=Gastly Gas,f=160,originalFreq=160
+ word=Gastro Acid,f=180,originalFreq=180
+ word=Gastrodon,f=210,originalFreq=210
+ word=GB Sounds,f=160,originalFreq=160
+ word=Gear Grind,f=180,originalFreq=180
+ word=Gear Up,f=180,originalFreq=180
+ word=Genesect,f=210,originalFreq=210
+ word=Genesis Supernova,f=180,originalFreq=180
+ word=Gengar,f=210,originalFreq=210
+ word=Gengarite,f=160,originalFreq=160
+ word=Genius Feather,f=160,originalFreq=160
+ word=Genius Mochi,f=160,originalFreq=160
+ word=Gentle Mint,f=160,originalFreq=160
+ word=Geodude,f=210,originalFreq=210
+ word=Geodude Candy,f=160,originalFreq=160
+ word=Geodude Fragment,f=160,originalFreq=160
+ word=Geomancy,f=180,originalFreq=180
+ word=Gholdengo,f=210,originalFreq=210
+ word=Ghost Gem,f=160,originalFreq=160
+ word=Ghost Memory,f=160,originalFreq=160
+ word=Ghost Tera Shard,f=160,originalFreq=160
+ word=Ghostium Z,f=160,originalFreq=160
+ word=Gible,f=210,originalFreq=210
+ word=Gible Scales,f=160,originalFreq=160
+ word=Giga Drain,f=180,originalFreq=180
+ word=Giga Impact,f=180,originalFreq=180
+ word=Gigalith,f=210,originalFreq=210
+ word=Gigantamax,f=150,originalFreq=150
+ word=Gigantamix,f=160,originalFreq=160
+ word=Gigaton Ball,f=160,originalFreq=160
+ word=Gigaton Hammer,f=180,originalFreq=180
+ word=Gigavolt Havoc,f=180,originalFreq=180
+ word=Gimmighoul,f=210,originalFreq=210
+ word=Gimmighoul Coin,f=160,originalFreq=160
+ word=Girafarig,f=210,originalFreq=210
+ word=Girafarig Fur,f=160,originalFreq=160
+ word=Giratina,f=210,originalFreq=210
+ word=Glaceon,f=210,originalFreq=210
+ word=Glacial Lance,f=180,originalFreq=180
+ word=Glaive Rush,f=180,originalFreq=180
+ word=Glalie,f=210,originalFreq=210
+ word=Glalitite,f=160,originalFreq=160
+ word=Glameow,f=210,originalFreq=210
+ word=Glastrier,f=210,originalFreq=210
+ word=Gligar,f=210,originalFreq=210
+ word=Gligar Fang,f=160,originalFreq=160
+ word=Glimmering Charm,f=160,originalFreq=160
+ word=Glimmet,f=210,originalFreq=210
+ word=Glimmet Crystal,f=160,originalFreq=160
+ word=Glimmora,f=210,originalFreq=210
+ word=Glimmoranite,f=160,originalFreq=160
+ word=Gliscor,f=210,originalFreq=210
+ word=Glitter Mail,f=160,originalFreq=160
+ word=Glitzy Glow,f=180,originalFreq=180
+ word=Gloom,f=210,originalFreq=210
+ word=Go-Goggles,f=160,originalFreq=160
+ word=god stone,f=160,originalFreq=160
+ word=Gogoat,f=210,originalFreq=210
+ word=Golbat,f=210,originalFreq=210
+ word=Gold Bottle,f=160,originalFreq=160
+ word=Gold Bottle Cap,f=160,originalFreq=160
+ word=Gold Cup,f=160,originalFreq=160
+ word=Gold Leaf,f=160,originalFreq=160
+ word=Gold Pick,f=160,originalFreq=160
+ word=Gold Teeth,f=160,originalFreq=160
+ word=Goldeen,f=210,originalFreq=210
+ word=Goldeen Candy,f=160,originalFreq=160
+ word=Golden Nanab Berry,f=160,originalFreq=160
+ word=Golden Pinap Berry,f=160,originalFreq=160
+ word=Golden Razz Berry,f=160,originalFreq=160
+ word=Golduck,f=210,originalFreq=210
+ word=Golem,f=210,originalFreq=210
+ word=Golett,f=210,originalFreq=210
+ word=Golisopite,f=160,originalFreq=160
+ word=Golisopod,f=210,originalFreq=210
+ word=Golurk,f=210,originalFreq=210
+ word=Golurkite,f=160,originalFreq=160
+ word=Good as Gold,f=170,originalFreq=170
+ word=Good Rod,f=160,originalFreq=160
+ word=Goodra,f=210,originalFreq=210
+ word=Gooey Mulch,f=160,originalFreq=160
+ word=Goomy,f=210,originalFreq=210
+ word=Goomy Goo,f=160,originalFreq=160
+ word=Gorebyss,f=210,originalFreq=210
+ word=Gorilla Tactics,f=170,originalFreq=170
+ word=Gossifleur,f=210,originalFreq=210
+ word=Gothita,f=210,originalFreq=210
+ word=Gothita Eyelash,f=160,originalFreq=160
+ word=Gothitelle,f=210,originalFreq=210
+ word=Gothorita,f=210,originalFreq=210
+ word=Gotta catch 'em all,f=150,originalFreq=150
+ word=Gouging Fire,f=210,originalFreq=210
+ word=Gourgeist,f=210,originalFreq=210
+ word=Gracidea,f=160,originalFreq=160
+ word=Grafaiai,f=210,originalFreq=210
+ word=Gram 1,f=160,originalFreq=160
+ word=Gram 2,f=160,originalFreq=160
+ word=Gram 3,f=160,originalFreq=160
+ word=Granbull,f=210,originalFreq=210
+ word=Grapploct,f=210,originalFreq=210
+ word=Grass Cloak,f=170,originalFreq=170
+ word=Grass Gem,f=160,originalFreq=160
+ word=Grass Knot,f=180,originalFreq=180
+ word=Grass Mail,f=160,originalFreq=160
+ word=Grass Memory,f=160,originalFreq=160
+ word=Grass Pelt,f=170,originalFreq=170
+ word=Grass Pledge,f=180,originalFreq=180
+ word=Grass Tera Shard,f=160,originalFreq=160
+ word=Grass Whistle,f=180,originalFreq=180
+ word=Grassium Z,f=160,originalFreq=160
+ word=Grassy Glide,f=180,originalFreq=180
+ word=Grassy Seed,f=160,originalFreq=160
+ word=Grassy Surge,f=170,originalFreq=170
+ word=Grassy Terrain,f=180,originalFreq=180
+ word=Grav Apple,f=180,originalFreq=180
+ word=Graveler,f=210,originalFreq=210
+ word=Great Ball,f=160,originalFreq=160
+ word=Great Tusk,f=210,originalFreq=210
+ word=Greavard,f=210,originalFreq=210
+ word=Greavard Wax,f=160,originalFreq=160
+ word=Greedent,f=210,originalFreq=210
+ word=Green Apricorn,f=160,originalFreq=160
+ word=Green Bell Pepper,f=160,originalFreq=160
+ word=Green Dish,f=160,originalFreq=160
+ word=Green Petal,f=160,originalFreq=160
+ word=Green Poké Ball Pick,f=160,originalFreq=160
+ word=Green Scarf,f=160,originalFreq=160
+ word=Green Shard,f=160,originalFreq=160
+ word=Greet Mail,f=160,originalFreq=160
+ word=Greninja,f=210,originalFreq=210
+ word=Greninjite,f=160,originalFreq=160
+ word=Grepa Berry,f=160,originalFreq=160
+ word=Grim Neigh,f=170,originalFreq=170
+ word=Grimer,f=210,originalFreq=210
+ word=Grimer Candy,f=160,originalFreq=160
+ word=Grimer Toxin,f=160,originalFreq=160
+ word=Grimmsnarl,f=210,originalFreq=210
+ word=Grip Claw,f=160,originalFreq=160
+ word=Griseous Core,f=160,originalFreq=160
+ word=Griseous Orb,f=160,originalFreq=160
+ word=Grookey,f=210,originalFreq=210
+ word=Grotle,f=210,originalFreq=210
+ word=Groudon,f=210,originalFreq=210
+ word=Ground Gem,f=160,originalFreq=160
+ word=Ground Memory,f=160,originalFreq=160
+ word=Ground Tera Shard,f=160,originalFreq=160
+ word=Groundium Z,f=160,originalFreq=160
+ word=Grovyle,f=210,originalFreq=210
+ word=Growlithe,f=210,originalFreq=210
+ word=Growlithe Candy,f=160,originalFreq=160
+ word=Growlithe Fur,f=160,originalFreq=160
+ word=Growth Mulch,f=160,originalFreq=160
+ word=Grubbin,f=210,originalFreq=210
+ word=Grubbin Thread,f=160,originalFreq=160
+ word=Grubby Hanky,f=160,originalFreq=160
+ word=Grumpig,f=210,originalFreq=210
+ word=Guard Dog,f=170,originalFreq=170
+ word=Guard Spec.,f=160,originalFreq=160
+ word=Guard Split,f=180,originalFreq=180
+ word=Guard Swap,f=180,originalFreq=180
+ word=Guardian of Alola,f=180,originalFreq=180
+ word=Gulp Missile,f=170,originalFreq=170
+ word=Gulpin,f=210,originalFreq=210
+ word=Gulpin Mucus,f=160,originalFreq=160
+ word=Gumshoos,f=210,originalFreq=210
+ word=Gunk Shot,f=180,originalFreq=180
+ word=Gurdurr,f=210,originalFreq=210
+ word=Guzzlord,f=210,originalFreq=210
+ word=Gyarados,f=210,originalFreq=210
+ word=Gyaradosite,f=160,originalFreq=160
+ word=Gym Leader,f=150,originalFreq=150
+ word=Gyro Ball,f=180,originalFreq=180
+ word=Haban Berry,f=160,originalFreq=160
+ word=Hadron Engine,f=170,originalFreq=170
+ word=Hakamo-o,f=210,originalFreq=210
+ word=Hammer Arm,f=180,originalFreq=180
+ word=Happiny,f=210,originalFreq=210
+ word=Happiny Dust,f=160,originalFreq=160
+ word=Happy Hour,f=180,originalFreq=180
+ word=Harbor Mail,f=160,originalFreq=160
+ word=Hard Press,f=180,originalFreq=180
+ word=Hard Stone,f=160,originalFreq=160
+ word=Hariyama,f=210,originalFreq=210
+ word=Hasty Mint,f=160,originalFreq=160
+ word=Hatenna,f=210,originalFreq=210
+ word=Hatenna Dust,f=160,originalFreq=160
+ word=Hatterene,f=210,originalFreq=210
+ word=Hattrem,f=210,originalFreq=210
+ word=Haunter,f=210,originalFreq=210
+ word=Hawlucha,f=210,originalFreq=210
+ word=Hawlucha Down,f=160,originalFreq=160
+ word=Hawluchanite,f=160,originalFreq=160
+ word=Haxorus,f=210,originalFreq=210
+ word=Head Charge,f=180,originalFreq=180
+ word=Head Smash,f=180,originalFreq=180
+ word=Headlong Rush,f=180,originalFreq=180
+ word=Heal Ball,f=160,originalFreq=160
+ word=Heal Bell,f=180,originalFreq=180
+ word=Heal Block,f=180,originalFreq=180
+ word=Heal Order,f=180,originalFreq=180
+ word=Heal Powder,f=160,originalFreq=160
+ word=Heal Pulse,f=180,originalFreq=180
+ word=Healing Wish,f=180,originalFreq=180
+ word=Health Candy,f=160,originalFreq=160
+ word=Health Candy L,f=160,originalFreq=160
+ word=Health Candy XL,f=160,originalFreq=160
+ word=Health Feather,f=160,originalFreq=160
+ word=Health Mochi,f=160,originalFreq=160
+ word=Heart Mail,f=160,originalFreq=160
+ word=Heart Scale,f=160,originalFreq=160
+ word=Heart Stamp,f=180,originalFreq=180
+ word=Heart Swap,f=180,originalFreq=180
+ word=Hearthflame Mask,f=160,originalFreq=160
+ word=Heat Crash,f=180,originalFreq=180
+ word=Heat Rock,f=160,originalFreq=160
+ word=Heatmor,f=210,originalFreq=210
+ word=Heatran,f=210,originalFreq=210
+ word=Heatranite,f=160,originalFreq=160
+ word=Heavy Ball,f=160,originalFreq=160
+ word=Heavy Metal,f=170,originalFreq=170
+ word=Heavy Slam,f=180,originalFreq=180
+ word=Heavy-Duty Boots,f=160,originalFreq=160
+ word=Held Item,f=150,originalFreq=150
+ word=Heliolisk,f=210,originalFreq=210
+ word=Helioptile,f=210,originalFreq=210
+ word=Helix Fossil,f=160,originalFreq=160
+ word=Helping Hand,f=180,originalFreq=180
+ word=Heracronite,f=160,originalFreq=160
+ word=Heracross,f=210,originalFreq=210
+ word=Heracross Claw,f=160,originalFreq=160
+ word=Herbed Sausage,f=160,originalFreq=160
+ word=Herdier,f=210,originalFreq=210
+ word=Heroic Sword Pick,f=160,originalFreq=160
+ word=Hi-tech Earbuds,f=160,originalFreq=160
+ word=Hidden Power,f=180,originalFreq=180
+ word=High Horsepower,f=180,originalFreq=180
+ word=High Jump Kick,f=180,originalFreq=180
+ word=High-rise,f=170,originalFreq=170
+ word=Hippopotas,f=210,originalFreq=210
+ word=Hippopotas Sand,f=160,originalFreq=160
+ word=Hippowdon,f=210,originalFreq=210
+ word=Hitmonchan,f=210,originalFreq=210
+ word=Hitmonchan Candy,f=160,originalFreq=160
+ word=Hitmonlee,f=210,originalFreq=210
+ word=Hitmonlee Candy,f=160,originalFreq=160
+ word=Hitmontop,f=210,originalFreq=210
+ word=HM,f=150,originalFreq=150
+ word=HM01,f=160,originalFreq=160
+ word=HM02,f=160,originalFreq=160
+ word=HM03,f=160,originalFreq=160
+ word=HM04,f=160,originalFreq=160
+ word=HM05,f=160,originalFreq=160
+ word=HM06,f=160,originalFreq=160
+ word=HM07,f=160,originalFreq=160
+ word=HM08,f=160,originalFreq=160
+ word=Ho-Oh,f=210,originalFreq=210
+ word=Hoenn,f=150,originalFreq=150
+ word=Hold Hands,f=180,originalFreq=180
+ word=Holo Caster,f=160,originalFreq=160
+ word=Honchkrow,f=210,originalFreq=210
+ word=Hondew Berry,f=160,originalFreq=160
+ word=Hone Claws,f=180,originalFreq=180
+ word=Honedge,f=210,originalFreq=210
+ word=Honey Gather,f=170,originalFreq=170
+ word=Honor of Kalos,f=160,originalFreq=160
+ word=Hoopa,f=210,originalFreq=210
+ word=Hoothoot,f=210,originalFreq=210
+ word=Hoothoot Feather,f=160,originalFreq=160
+ word=Hoppip,f=210,originalFreq=210
+ word=Hoppip Leaf,f=160,originalFreq=160
+ word=Horn Attack,f=180,originalFreq=180
+ word=Horn Drill,f=180,originalFreq=180
+ word=Horn Leech,f=180,originalFreq=180
+ word=Horsea,f=210,originalFreq=210
+ word=Horsea Candy,f=160,originalFreq=160
+ word=Houndoom,f=210,originalFreq=210
+ word=Houndoominite,f=160,originalFreq=160
+ word=Houndour,f=210,originalFreq=210
+ word=Houndour Fang,f=160,originalFreq=160
+ word=Houndstone,f=210,originalFreq=210
+ word=HP Up,f=160,originalFreq=160
+ word=Huge Power,f=170,originalFreq=170
+ word=Hunger Switch,f=170,originalFreq=170
+ word=Huntail,f=210,originalFreq=210
+ word=Hydrapple,f=210,originalFreq=210
+ word=Hydreigon,f=210,originalFreq=210
+ word=Hydro Cannon,f=180,originalFreq=180
+ word=Hydro Pump,f=180,originalFreq=180
+ word=Hydro Steam,f=180,originalFreq=180
+ word=Hydro Vortex,f=180,originalFreq=180
+ word=Hyper Beam,f=180,originalFreq=180
+ word=Hyper Cutter,f=170,originalFreq=170
+ word=Hyper Drill,f=180,originalFreq=180
+ word=Hyper Fang,f=180,originalFreq=180
+ word=Hyper Potion,f=160,originalFreq=160
+ word=Hyper Voice,f=180,originalFreq=180
+ word=Hyperspace Fury,f=180,originalFreq=180
+ word=Hyperspace Hole,f=180,originalFreq=180
+ word=Hypno,f=210,originalFreq=210
+ word=Iapapa Berry,f=160,originalFreq=160
+ word=Ice Ball,f=180,originalFreq=180
+ word=Ice Beam,f=180,originalFreq=180
+ word=Ice Body,f=170,originalFreq=170
+ word=Ice Burn,f=180,originalFreq=180
+ word=Ice Face,f=170,originalFreq=170
+ word=Ice Fang,f=180,originalFreq=180
+ word=Ice Gem,f=160,originalFreq=160
+ word=Ice Hammer,f=180,originalFreq=180
+ word=Ice Heal,f=160,originalFreq=160
+ word=Ice Memory,f=160,originalFreq=160
+ word=Ice Punch,f=180,originalFreq=180
+ word=Ice Scales,f=170,originalFreq=170
+ word=Ice Shard,f=180,originalFreq=180
+ word=Ice Spinner,f=180,originalFreq=180
+ word=Ice Stone,f=160,originalFreq=160
+ word=Ice Tera Shard,f=160,originalFreq=160
+ word=Iceroot Carrot,f=160,originalFreq=160
+ word=Icicle Crash,f=180,originalFreq=180
+ word=Icicle Plate,f=160,originalFreq=160
+ word=Icicle Spear,f=180,originalFreq=180
+ word=Icium Z,f=160,originalFreq=160
+ word=Icy Rock,f=160,originalFreq=160
+ word=Icy Wind,f=180,originalFreq=180
+ word=Igglybuff,f=210,originalFreq=210
+ word=Igglybuff Fluff,f=160,originalFreq=160
+ word=Ilima Normalium Z,f=160,originalFreq=160
+ word=Illumise,f=210,originalFreq=210
+ word=Illumise Fluid,f=160,originalFreq=160
+ word=Impidimp,f=210,originalFreq=210
+ word=Impidimp Hair,f=160,originalFreq=160
+ word=Impish Mint,f=160,originalFreq=160
+ word=Incineroar,f=210,originalFreq=210
+ word=Incinium Z,f=160,originalFreq=160
+ word=Indeedee,f=210,originalFreq=210
+ word=Indeedee Fur,f=160,originalFreq=160
+ word=Infernal Parade,f=180,originalFreq=180
+ word=Infernape,f=210,originalFreq=210
+ word=Inferno Overdrive,f=180,originalFreq=180
+ word=Inkay,f=210,originalFreq=210
+ word=Innards Out,f=170,originalFreq=170
+ word=Inner Focus,f=170,originalFreq=170
+ word=Inquiry Mail,f=160,originalFreq=160
+ word=Insect Plate,f=160,originalFreq=160
+ word=Instant Noodles,f=160,originalFreq=160
+ word=Inteleon,f=210,originalFreq=210
+ word=Intrepid Sword,f=170,originalFreq=170
+ word=Intriguing Stone,f=160,originalFreq=160
+ word=Ion Deluge,f=180,originalFreq=180
+ word=Iron Ball,f=160,originalFreq=160
+ word=Iron Barbs,f=170,originalFreq=170
+ word=Iron Boulder,f=210,originalFreq=210
+ word=Iron Bundle,f=210,originalFreq=210
+ word=Iron Crown,f=210,originalFreq=210
+ word=Iron Defense,f=180,originalFreq=180
+ word=Iron Fist,f=170,originalFreq=170
+ word=Iron Hands,f=210,originalFreq=210
+ word=Iron Jugulis,f=210,originalFreq=210
+ word=Iron Leaves,f=210,originalFreq=210
+ word=Iron Moth,f=210,originalFreq=210
+ word=Iron Plate,f=160,originalFreq=160
+ word=Iron Tail,f=180,originalFreq=180
+ word=Iron Thorns,f=210,originalFreq=210
+ word=Iron Treads,f=210,originalFreq=210
+ word=Iron Valiant,f=210,originalFreq=210
+ word=Item Drop,f=160,originalFreq=160
+ word=Item Urge,f=160,originalFreq=160
+ word=IV,f=150,originalFreq=150
+ word=Ivy Cudgel,f=180,originalFreq=180
+ word=Ivysaur,f=210,originalFreq=210
+ word=Jaboca Berry,f=160,originalFreq=160
+ word=Jade Orb,f=160,originalFreq=160
+ word=Jagged Edge,f=170,originalFreq=170
+ word=Jangmo-o,f=210,originalFreq=210
+ word=Jangmo-o Scales,f=160,originalFreq=160
+ word=Jaw Fossil,f=160,originalFreq=160
+ word=Jaw Lock,f=180,originalFreq=180
+ word=Jellicent,f=210,originalFreq=210
+ word=Jet Ball,f=160,originalFreq=160
+ word=Jet Punch,f=180,originalFreq=180
+ word=Jigglypuff,f=210,originalFreq=210
+ word=Jigglypuff Candy,f=160,originalFreq=160
+ word=Jirachi,f=210,originalFreq=210
+ word=Johto,f=150,originalFreq=150
+ word=Jolly Mint,f=160,originalFreq=160
+ word=Jolteon,f=210,originalFreq=210
+ word=Joltik,f=210,originalFreq=210
+ word=Jump Kick,f=180,originalFreq=180
+ word=Jumpluff,f=210,originalFreq=210
+ word=Jungle Healing,f=180,originalFreq=180
+ word=Jynx,f=210,originalFreq=210
+ word=Jynx Candy,f=160,originalFreq=160
+ word=Kabuto,f=210,originalFreq=210
+ word=Kabuto Candy,f=160,originalFreq=160
+ word=Kabutops,f=210,originalFreq=210
+ word=Kadabra,f=210,originalFreq=210
+ word=Kakuna,f=210,originalFreq=210
+ word=Kalos,f=150,originalFreq=150
+ word=Kangaskhan,f=210,originalFreq=210
+ word=Kangaskhan Candy,f=160,originalFreq=160
+ word=Kangaskhanite,f=160,originalFreq=160
+ word=Kanto,f=150,originalFreq=150
+ word=Karate Chop,f=180,originalFreq=180
+ word=Karrablast,f=210,originalFreq=210
+ word=Kartana,f=210,originalFreq=210
+ word=Kasib Berry,f=160,originalFreq=160
+ word=Kebia Berry,f=160,originalFreq=160
+ word=Kecleon,f=210,originalFreq=210
+ word=Kee Berry,f=160,originalFreq=160
+ word=Keen Eye,f=170,originalFreq=170
+ word=Keldeo,f=210,originalFreq=210
+ word=Kelpsy Berry,f=160,originalFreq=160
+ word=Key to Room 1,f=160,originalFreq=160
+ word=Key to Room 2,f=160,originalFreq=160
+ word=Key to Room 4,f=160,originalFreq=160
+ word=Key to Room 6,f=160,originalFreq=160
+ word=Kilowattrel,f=210,originalFreq=210
+ word=Kinesis,f=180,originalFreq=180
+ word=Kingambit,f=210,originalFreq=210
+ word=Kingdra,f=210,originalFreq=210
+ word=Kingler,f=210,originalFreq=210
+ word=King’s Rock,f=160,originalFreq=160
+ word=King’s Shield,f=180,originalFreq=180
+ word=Kirlia,f=210,originalFreq=210
+ word=Klang,f=210,originalFreq=210
+ word=Klawf,f=210,originalFreq=210
+ word=Klawf Claw,f=160,originalFreq=160
+ word=Klawf Stick,f=160,originalFreq=160
+ word=Kleavor,f=210,originalFreq=210
+ word=Klefki,f=210,originalFreq=210
+ word=Klefki Key,f=160,originalFreq=160
+ word=Klink,f=210,originalFreq=210
+ word=Klinklang,f=210,originalFreq=210
+ word=Koffing,f=210,originalFreq=210
+ word=Koffing Candy,f=160,originalFreq=160
+ word=Koffing Gas,f=160,originalFreq=160
+ word=Kofu’s Wallet,f=160,originalFreq=160
+ word=Komala,f=210,originalFreq=210
+ word=Komala Claw,f=160,originalFreq=160
+ word=Kommo-o,f=210,originalFreq=210
+ word=Kommonium Z,f=160,originalFreq=160
+ word=Koraidon,f=210,originalFreq=210
+ word=Koraidon’s Poké Ball,f=160,originalFreq=160
+ word=Kowtow Cleave,f=180,originalFreq=180
+ word=Krabby,f=210,originalFreq=210
+ word=Krabby Candy,f=160,originalFreq=160
+ word=Kricketot,f=210,originalFreq=210
+ word=Kricketot Shell,f=160,originalFreq=160
+ word=Kricketune,f=210,originalFreq=210
+ word=Krokorok,f=210,originalFreq=210
+ word=Krookodile,f=210,originalFreq=210
+ word=Kubfu,f=210,originalFreq=210
+ word=Kyogre,f=210,originalFreq=210
+ word=Kyurem,f=210,originalFreq=210
+ word=Lagging Tail,f=160,originalFreq=160
+ word=Lairon,f=210,originalFreq=210
+ word=Lampent,f=210,originalFreq=210
+ word=Landorus,f=210,originalFreq=210
+ word=Land’s Wrath,f=180,originalFreq=180
+ word=Lansat Berry,f=160,originalFreq=160
+ word=Lanturn,f=210,originalFreq=210
+ word=Lapras,f=210,originalFreq=210
+ word=Lapras Candy,f=160,originalFreq=160
+ word=Large Leek,f=160,originalFreq=160
+ word=Larvesta,f=210,originalFreq=210
+ word=Larvesta Fuzz,f=160,originalFreq=160
+ word=Larvitar,f=210,originalFreq=210
+ word=Larvitar Claw,f=160,originalFreq=160
+ word=Laser Focus,f=180,originalFreq=180
+ word=Lash Out,f=180,originalFreq=180
+ word=Last Bastion,f=170,originalFreq=170
+ word=Last Resort,f=180,originalFreq=180
+ word=Last Respects,f=180,originalFreq=180
+ word=Latias,f=210,originalFreq=210
+ word=Latiasite,f=160,originalFreq=160
+ word=Latios,f=210,originalFreq=210
+ word=Latiosite,f=160,originalFreq=160
+ word=Lava Cookie,f=160,originalFreq=160
+ word=Lava Plume,f=180,originalFreq=180
+ word=Lax Incense,f=160,originalFreq=160
+ word=Lax Mint,f=160,originalFreq=160
+ word=Leaden Ball,f=160,originalFreq=160
+ word=Leader’s Crest,f=160,originalFreq=160
+ word=Leaf Blade,f=180,originalFreq=180
+ word=Leaf Guard,f=170,originalFreq=170
+ word=Leaf Letter,f=160,originalFreq=160
+ word=Leaf Stone,f=160,originalFreq=160
+ word=Leaf Storm,f=180,originalFreq=180
+ word=Leaf Tornado,f=180,originalFreq=180
+ word=Leafeon,f=210,originalFreq=210
+ word=Leafy Tablecloth,f=160,originalFreq=160
+ word=Leavanny,f=210,originalFreq=210
+ word=Lechonk,f=210,originalFreq=210
+ word=Lechonk Hair,f=160,originalFreq=160
+ word=Ledian,f=210,originalFreq=210
+ word=Ledyba,f=210,originalFreq=210
+ word=Leech Life,f=180,originalFreq=180
+ word=Leech Seed,f=180,originalFreq=180
+ word=Left Poké Ball,f=160,originalFreq=160
+ word=Legend Plate,f=160,originalFreq=160
+ word=Legendary Clue 1,f=160,originalFreq=160
+ word=Legendary Clue 2,f=160,originalFreq=160
+ word=Legendary Clue 3,f=160,originalFreq=160
+ word=Legendary Clue?,f=160,originalFreq=160
+ word=Lens Case,f=160,originalFreq=160
+ word=Leppa Berry,f=160,originalFreq=160
+ word=Let’s Snuggle Forever,f=180,originalFreq=180
+ word=Level Ball,f=160,originalFreq=160
+ word=Libero,f=170,originalFreq=170
+ word=Liberty Pass,f=160,originalFreq=160
+ word=Lickilicky,f=210,originalFreq=210
+ word=Lickitung,f=210,originalFreq=210
+ word=Lickitung Candy,f=160,originalFreq=160
+ word=Liechi Berry,f=160,originalFreq=160
+ word=Liepard,f=210,originalFreq=210
+ word=Life Dew,f=180,originalFreq=180
+ word=Life Force,f=170,originalFreq=170
+ word=Life Orb,f=160,originalFreq=160
+ word=Lift Key,f=160,originalFreq=160
+ word=Light Ball,f=160,originalFreq=160
+ word=Light Clay,f=160,originalFreq=160
+ word=Light Metal,f=170,originalFreq=170
+ word=Light of Ruin,f=180,originalFreq=180
+ word=Light Screen,f=180,originalFreq=180
+ word=Light Stone,f=160,originalFreq=160
+ word=Light That Burns the Sky,f=180,originalFreq=180
+ word=Lightning Rod,f=170,originalFreq=170
+ word=Like Mail,f=160,originalFreq=160
+ word=Lilac Tablecloth,f=160,originalFreq=160
+ word=Lileep,f=210,originalFreq=210
+ word=Lilligant,f=210,originalFreq=210
+ word=Lillipup,f=210,originalFreq=210
+ word=Lingering Aroma,f=170,originalFreq=170
+ word=Linking Cord,f=160,originalFreq=160
+ word=Linoone,f=210,originalFreq=210
+ word=Liquid Ooze,f=170,originalFreq=170
+ word=Liquid Voice,f=170,originalFreq=170
+ word=Litleo,f=210,originalFreq=210
+ word=Litleo Tuft,f=160,originalFreq=160
+ word=Litten,f=210,originalFreq=210
+ word=Litwick,f=210,originalFreq=210
+ word=Litwick Soot,f=160,originalFreq=160
+ word=Loaded Dice,f=160,originalFreq=160
+ word=Lock Capsule,f=160,originalFreq=160
+ word=Lock-On,f=180,originalFreq=180
+ word=Lokix,f=210,originalFreq=210
+ word=Lombre,f=210,originalFreq=210
+ word=Lone Earring,f=160,originalFreq=160
+ word=Lonely Mint,f=160,originalFreq=160
+ word=Long Reach,f=170,originalFreq=170
+ word=Looker Ticket,f=160,originalFreq=160
+ word=Loot Sack,f=160,originalFreq=160
+ word=Lopunnite,f=160,originalFreq=160
+ word=Lopunny,f=210,originalFreq=210
+ word=Lost Item,f=160,originalFreq=160
+ word=Lotad,f=210,originalFreq=210
+ word=Lotad Leaf,f=160,originalFreq=160
+ word=Loudred,f=210,originalFreq=210
+ word=Love Ball,f=160,originalFreq=160
+ word=Love Sweet,f=160,originalFreq=160
+ word=Lovely Kiss,f=180,originalFreq=180
+ word=Low Kick,f=180,originalFreq=180
+ word=Low Sweep,f=180,originalFreq=180
+ word=Lucario,f=210,originalFreq=210
+ word=Lucarionite,f=160,originalFreq=160
+ word=Lucarionite Z,f=160,originalFreq=160
+ word=Luck Incense,f=160,originalFreq=160
+ word=Lucky Chant,f=180,originalFreq=180
+ word=Lucky Egg,f=160,originalFreq=160
+ word=Lucky Punch,f=160,originalFreq=160
+ word=Ludicolo,f=210,originalFreq=210
+ word=Lugia,f=210,originalFreq=210
+ word=Lum Berry,f=160,originalFreq=160
+ word=Lumina Crash,f=180,originalFreq=180
+ word=Lumineon,f=210,originalFreq=210
+ word=Luminous Moss,f=160,originalFreq=160
+ word=Lumiose Galette,f=160,originalFreq=160
+ word=Lunala,f=210,originalFreq=210
+ word=Lunalium Z,f=160,originalFreq=160
+ word=Lunar Blessing,f=180,originalFreq=180
+ word=Lunar Dance,f=180,originalFreq=180
+ word=Lunar Wing,f=160,originalFreq=160
+ word=Lunatone,f=210,originalFreq=210
+ word=Lunchbox,f=170,originalFreq=170
+ word=Lurantis,f=210,originalFreq=210
+ word=Lure Ball,f=160,originalFreq=160
+ word=Luster Purge,f=180,originalFreq=180
+ word=Lustrous Globe,f=160,originalFreq=160
+ word=Lustrous Orb,f=160,originalFreq=160
+ word=Luvdisc,f=210,originalFreq=210
+ word=Luvdisc Scales,f=160,originalFreq=160
+ word=Luxio,f=210,originalFreq=210
+ word=Luxray,f=210,originalFreq=210
+ word=Luxury Ball,f=160,originalFreq=160
+ word=Lycanium Z,f=160,originalFreq=160
+ word=Lycanroc,f=210,originalFreq=210
+ word=Mabosstiff,f=210,originalFreq=210
+ word=Mach Bike,f=160,originalFreq=160
+ word=Mach Punch,f=180,originalFreq=180
+ word=Machamp,f=210,originalFreq=210
+ word=Machine Part,f=160,originalFreq=160
+ word=Macho Brace,f=160,originalFreq=160
+ word=Machoke,f=210,originalFreq=210
+ word=Machop,f=210,originalFreq=210
+ word=Machop Candy,f=160,originalFreq=160
+ word=Magby,f=210,originalFreq=210
+ word=Magcargo,f=210,originalFreq=210
+ word=Magearna,f=210,originalFreq=210
+ word=Magearnite,f=160,originalFreq=160
+ word=Magic Bounce,f=170,originalFreq=170
+ word=Magic Coat,f=180,originalFreq=180
+ word=Magic Guard,f=170,originalFreq=170
+ word=Magic Powder,f=180,originalFreq=180
+ word=Magic Room,f=180,originalFreq=180
+ word=Magical Heart Pick,f=160,originalFreq=160
+ word=Magical Leaf,f=180,originalFreq=180
+ word=Magical Star Pick,f=160,originalFreq=160
+ word=Magical Torque,f=180,originalFreq=180
+ word=Magikarp,f=210,originalFreq=210
+ word=Magikarp Candy,f=160,originalFreq=160
+ word=Magikarp Scales,f=160,originalFreq=160
+ word=Magma Armor,f=170,originalFreq=170
+ word=Magma Emblem,f=160,originalFreq=160
+ word=Magma Stone,f=160,originalFreq=160
+ word=Magma Storm,f=180,originalFreq=180
+ word=Magma Suit,f=160,originalFreq=160
+ word=Magmar,f=210,originalFreq=210
+ word=Magmar Candy,f=160,originalFreq=160
+ word=Magmarizer,f=160,originalFreq=160
+ word=Magmortar,f=210,originalFreq=210
+ word=Magnemite,f=210,originalFreq=210
+ word=Magnemite Candy,f=160,originalFreq=160
+ word=Magnemite Screw,f=160,originalFreq=160
+ word=Magnet Bomb,f=180,originalFreq=180
+ word=Magnet Pull,f=170,originalFreq=170
+ word=Magnet Rise,f=180,originalFreq=180
+ word=Magnetic Flux,f=180,originalFreq=180
+ word=Magneton,f=210,originalFreq=210
+ word=Magnezone,f=210,originalFreq=210
+ word=Mago Berry,f=160,originalFreq=160
+ word=Magost Berry,f=160,originalFreq=160
+ word=Make It Rain,f=180,originalFreq=180
+ word=Makeup Bag,f=160,originalFreq=160
+ word=Makuhita,f=210,originalFreq=210
+ word=Makuhita Sweat,f=160,originalFreq=160
+ word=Malamar,f=210,originalFreq=210
+ word=Malamarite,f=160,originalFreq=160
+ word=Malicious Armor,f=160,originalFreq=160
+ word=Malicious Moonsault,f=180,originalFreq=180
+ word=Malignant Chain,f=180,originalFreq=180
+ word=Mamoswine,f=210,originalFreq=210
+ word=Manaphy,f=210,originalFreq=210
+ word=Mandibuzz,f=210,originalFreq=210
+ word=Manectite,f=160,originalFreq=160
+ word=Manectric,f=210,originalFreq=210
+ word=Mankey,f=210,originalFreq=210
+ word=Mankey Candy,f=160,originalFreq=160
+ word=Mankey Fur,f=160,originalFreq=160
+ word=Mantine,f=210,originalFreq=210
+ word=Mantyke,f=210,originalFreq=210
+ word=Maractus,f=210,originalFreq=210
+ word=Maranga Berry,f=160,originalFreq=160
+ word=Mareanie,f=210,originalFreq=210
+ word=Mareanie Spike,f=160,originalFreq=160
+ word=Mareep,f=210,originalFreq=210
+ word=Mareep Wool,f=160,originalFreq=160
+ word=Marill,f=210,originalFreq=210
+ word=Marill Ball,f=160,originalFreq=160
+ word=Mark Charm,f=160,originalFreq=160
+ word=Marowak,f=210,originalFreq=210
+ word=Marshadium Z,f=160,originalFreq=160
+ word=Marshadow,f=210,originalFreq=210
+ word=Marshtomp,f=210,originalFreq=210
+ word=Marvel Scale,f=170,originalFreq=170
+ word=Maschiff,f=210,originalFreq=210
+ word=Maschiff Fang,f=160,originalFreq=160
+ word=Masquerain,f=210,originalFreq=210
+ word=Master Ball,f=160,originalFreq=160
+ word=Masterpiece Teacup,f=160,originalFreq=160
+ word=Mat Block,f=180,originalFreq=180
+ word=Matcha Gotcha,f=180,originalFreq=180
+ word=Maushold,f=210,originalFreq=210
+ word=Mawile,f=210,originalFreq=210
+ word=Mawilite,f=160,originalFreq=160
+ word=Max Airstream,f=180,originalFreq=180
+ word=Max Darkness,f=180,originalFreq=180
+ word=Max Elixir,f=160,originalFreq=160
+ word=Max Ether,f=160,originalFreq=160
+ word=Max Flare,f=180,originalFreq=180
+ word=Max Flutterby,f=180,originalFreq=180
+ word=Max Geyser,f=180,originalFreq=180
+ word=Max Guard,f=180,originalFreq=180
+ word=Max Hailstorm,f=180,originalFreq=180
+ word=Max Honey,f=160,originalFreq=160
+ word=Max Knuckle,f=180,originalFreq=180
+ word=Max Lair,f=150,originalFreq=150
+ word=Max Lightning,f=180,originalFreq=180
+ word=Max Lure,f=160,originalFreq=160
+ word=Max Mindstorm,f=180,originalFreq=180
+ word=Max Move,f=150,originalFreq=150
+ word=Max Mushrooms,f=160,originalFreq=160
+ word=Max Ooze,f=180,originalFreq=180
+ word=Max Overgrowth,f=180,originalFreq=180
+ word=Max Phantasm,f=180,originalFreq=180
+ word=Max Potion,f=160,originalFreq=160
+ word=Max Quake,f=180,originalFreq=180
+ word=Max Repel,f=160,originalFreq=160
+ word=Max Revive,f=160,originalFreq=160
+ word=Max Rockfall,f=180,originalFreq=180
+ word=Max Starfall,f=180,originalFreq=180
+ word=Max Steelspike,f=180,originalFreq=180
+ word=Max Strike,f=180,originalFreq=180
+ word=Max Wyrmwind,f=180,originalFreq=180
+ word=Me First,f=180,originalFreq=180
+ word=Meadow Plate,f=160,originalFreq=160
+ word=Mean Look,f=180,originalFreq=180
+ word=Mech Mail,f=160,originalFreq=160
+ word=Medal Box,f=160,originalFreq=160
+ word=Medicham,f=210,originalFreq=210
+ word=Medichamite,f=160,originalFreq=160
+ word=Medicine Pocket,f=160,originalFreq=160
+ word=Meditite,f=210,originalFreq=210
+ word=Meditite Sweat,f=160,originalFreq=160
+ word=Mega Anchor,f=160,originalFreq=160
+ word=Mega Anklet,f=160,originalFreq=160
+ word=Mega Bracelet,f=160,originalFreq=160
+ word=Mega Charm,f=160,originalFreq=160
+ word=Mega Cuff,f=160,originalFreq=160
+ word=Mega Drain,f=180,originalFreq=180
+ word=Mega Glasses,f=160,originalFreq=160
+ word=Mega Glove,f=160,originalFreq=160
+ word=Mega Kick,f=180,originalFreq=180
+ word=Mega Launcher,f=170,originalFreq=170
+ word=Mega Pendant,f=160,originalFreq=160
+ word=Mega Punch,f=180,originalFreq=180
+ word=Mega Ring,f=160,originalFreq=160
+ word=Mega Sol,f=170,originalFreq=170
+ word=Mega Stickpin,f=160,originalFreq=160
+ word=Mega Tiara,f=160,originalFreq=160
+ word=Megahorn,f=180,originalFreq=180
+ word=Meganium,f=210,originalFreq=210
+ word=Meganiumite,f=160,originalFreq=160
+ word=Melmetal,f=210,originalFreq=210
+ word=Meloetta,f=210,originalFreq=210
+ word=Meltan,f=210,originalFreq=210
+ word=Meltan Candy,f=160,originalFreq=160
+ word=Member Card,f=160,originalFreq=160
+ word=Menacing Moonraze Maelstrom,f=180,originalFreq=180
+ word=Mental Herb,f=160,originalFreq=160
+ word=Meowscarada,f=210,originalFreq=210
+ word=Meowstic,f=210,originalFreq=210
+ word=Meowsticite,f=160,originalFreq=160
+ word=Meowth,f=210,originalFreq=210
+ word=Meowth Candy,f=160,originalFreq=160
+ word=Meowth Fur,f=160,originalFreq=160
+ word=Mesprit,f=210,originalFreq=210
+ word=Metagross,f=210,originalFreq=210
+ word=Metagrossite,f=160,originalFreq=160
+ word=Metal Alloy,f=160,originalFreq=160
+ word=Metal Burst,f=180,originalFreq=180
+ word=Metal Claw,f=180,originalFreq=180
+ word=Metal Coat,f=160,originalFreq=160
+ word=Metal Powder,f=160,originalFreq=160
+ word=Metal Sound,f=180,originalFreq=180
+ word=Metang,f=210,originalFreq=210
+ word=Metapod,f=210,originalFreq=210
+ word=Meteor Assault,f=180,originalFreq=180
+ word=Meteor Beam,f=180,originalFreq=180
+ word=Meteor Mash,f=180,originalFreq=180
+ word=Meteorite Shard,f=160,originalFreq=160
+ word=Mew,f=210,originalFreq=210
+ word=Mew Candy,f=160,originalFreq=160
+ word=Mewnium Z,f=160,originalFreq=160
+ word=Mewtwo,f=210,originalFreq=210
+ word=Mewtwo Candy,f=160,originalFreq=160
+ word=Mewtwonite X,f=160,originalFreq=160
+ word=Mewtwonite Y,f=160,originalFreq=160
+ word=Micle Berry,f=160,originalFreq=160
+ word=Mienfoo,f=210,originalFreq=210
+ word=Mienfoo Claw,f=160,originalFreq=160
+ word=Mienshao,f=210,originalFreq=210
+ word=Mightiest Mark,f=150,originalFreq=150
+ word=Mighty Candy,f=160,originalFreq=160
+ word=Mighty Candy L,f=160,originalFreq=160
+ word=Mighty Candy XL,f=160,originalFreq=160
+ word=Mighty Cleave,f=180,originalFreq=180
+ word=Mightyena,f=210,originalFreq=210
+ word=Milcery,f=210,originalFreq=210
+ word=Mild Mint,f=160,originalFreq=160
+ word=Milk Drink,f=180,originalFreq=180
+ word=Milotic,f=210,originalFreq=210
+ word=Miltank,f=210,originalFreq=210
+ word=Mime Jr.,f=210,originalFreq=210
+ word=Mimikium Z,f=160,originalFreq=160
+ word=Mimikyu,f=210,originalFreq=210
+ word=Mimikyu Scrap,f=160,originalFreq=160
+ word=Minccino,f=210,originalFreq=210
+ word=Mind Blown,f=180,originalFreq=180
+ word=Mind Plate,f=160,originalFreq=160
+ word=Mind Reader,f=180,originalFreq=180
+ word=Mind’s Eye,f=170,originalFreq=170
+ word=Minior,f=210,originalFreq=210
+ word=Mint Tablecloth,f=160,originalFreq=160
+ word=Minun,f=210,originalFreq=210
+ word=Miracle Eye,f=180,originalFreq=180
+ word=Miracle Seed,f=160,originalFreq=160
+ word=Miraidon,f=210,originalFreq=210
+ word=Miraidon’s Poké Ball,f=160,originalFreq=160
+ word=Mirror Armor,f=170,originalFreq=170
+ word=Mirror Coat,f=180,originalFreq=180
+ word=Mirror Herb,f=160,originalFreq=160
+ word=Mirror Move,f=180,originalFreq=180
+ word=Mirror Shot,f=180,originalFreq=180
+ word=Misdreavus,f=210,originalFreq=210
+ word=Misdreavus Tears,f=160,originalFreq=160
+ word=Mismagius,f=210,originalFreq=210
+ word=Mist Ball,f=180,originalFreq=180
+ word=Misty Explosion,f=180,originalFreq=180
+ word=Misty Seed,f=160,originalFreq=160
+ word=Misty Surge,f=170,originalFreq=170
+ word=Misty Terrain,f=180,originalFreq=180
+ word=Mixed Mushrooms,f=160,originalFreq=160
+ word=Modest Mint,f=160,originalFreq=160
+ word=Mold Breaker,f=170,originalFreq=170
+ word=Moltres,f=210,originalFreq=210
+ word=Moltres Candy,f=160,originalFreq=160
+ word=Monferno,f=210,originalFreq=210
+ word=Monstrous Tablecloth,f=160,originalFreq=160
+ word=Mood Maker,f=170,originalFreq=170
+ word=Moomoo Cheese,f=160,originalFreq=160
+ word=Moomoo Milk,f=160,originalFreq=160
+ word=Moon Ball,f=160,originalFreq=160
+ word=Moon Flute,f=160,originalFreq=160
+ word=Moonblast,f=180,originalFreq=180
+ word=Moongeist Beam,f=180,originalFreq=180
+ word=Morelull,f=210,originalFreq=210
+ word=Morgrem,f=210,originalFreq=210
+ word=Morning Sun,f=180,originalFreq=180
+ word=Morpeko,f=210,originalFreq=210
+ word=Morpeko Snack,f=160,originalFreq=160
+ word=Mortal Spin,f=180,originalFreq=180
+ word=Mosaic Mail,f=160,originalFreq=160
+ word=Mothim,f=210,originalFreq=210
+ word=Motor Drive,f=170,originalFreq=170
+ word=Mountain Gale,f=180,originalFreq=180
+ word=Mr. Mime,f=210,originalFreq=210
+ word=Mr. Mime Candy,f=160,originalFreq=160
+ word=Mr. Rime,f=210,originalFreq=210
+ word=Mud Bomb,f=180,originalFreq=180
+ word=Mud Shot,f=180,originalFreq=180
+ word=Mud Sport,f=180,originalFreq=180
+ word=Mud-Slap,f=180,originalFreq=180
+ word=Mudbray,f=210,originalFreq=210
+ word=Mudbray Mud,f=160,originalFreq=160
+ word=Muddy Water,f=180,originalFreq=180
+ word=Mudkip,f=210,originalFreq=210
+ word=Mudsdale,f=210,originalFreq=210
+ word=Muk,f=210,originalFreq=210
+ word=Multi-Attack,f=180,originalFreq=180
+ word=Multiscale,f=170,originalFreq=170
+ word=Multitype,f=170,originalFreq=170
+ word=Munchlax,f=210,originalFreq=210
+ word=Munchlax Fang,f=160,originalFreq=160
+ word=Munkidori,f=210,originalFreq=210
+ word=Munna,f=210,originalFreq=210
+ word=Murkrow,f=210,originalFreq=210
+ word=Murkrow Bauble,f=160,originalFreq=160
+ word=Muscle Band,f=160,originalFreq=160
+ word=Muscle Feather,f=160,originalFreq=160
+ word=Muscle Mochi,f=160,originalFreq=160
+ word=Musharna,f=210,originalFreq=210
+ word=Mycelium Might,f=170,originalFreq=170
+ word=Mystery Egg,f=160,originalFreq=160
+ word=Mystery Gift,f=150,originalFreq=150
+ word=Mystic Water,f=160,originalFreq=160
+ word=Mystical Fire,f=180,originalFreq=180
+ word=Mystical Power,f=180,originalFreq=180
+ word=MysticTicket,f=160,originalFreq=160
+ word=N-Lunarizer,f=160,originalFreq=160
+ word=N-Solarizer,f=160,originalFreq=160
+ word=Nacli,f=210,originalFreq=210
+ word=Nacli Salt,f=160,originalFreq=160
+ word=Naclstack,f=210,originalFreq=210
+ word=Naganadel,f=210,originalFreq=210
+ word=Naive Mint,f=160,originalFreq=160
+ word=Nanab Berry,f=160,originalFreq=160
+ word=Nasty Plot,f=180,originalFreq=180
+ word=Natu,f=210,originalFreq=210
+ word=Natural Cure,f=170,originalFreq=170
+ word=Natural Gift,f=180,originalFreq=180
+ word=Nature Power,f=180,originalFreq=180
+ word=Nature’s Madness,f=180,originalFreq=180
+ word=Naughty Mint,f=160,originalFreq=160
+ word=Necrozma,f=210,originalFreq=210
+ word=Needle Arm,f=180,originalFreq=180
+ word=Neo Team Rocket,f=150,originalFreq=150
+ word=Nest Ball,f=160,originalFreq=160
+ word=Neuroforce,f=170,originalFreq=170
+ word=Neutralizing Gas,f=170,originalFreq=170
+ word=Never-Ending Nightmare,f=180,originalFreq=180
+ word=Never-Melt Ice,f=160,originalFreq=160
+ word=Nickit,f=210,originalFreq=210
+ word=Nidoking,f=210,originalFreq=210
+ word=Nidoqueen,f=210,originalFreq=210
+ word=Nidoran-F,f=210,originalFreq=210
+ word=Nidoran-M,f=210,originalFreq=210
+ word=Nidoran♀,f=210,originalFreq=210
+ word=Nidoran♀ Candy,f=160,originalFreq=160
+ word=Nidoran♂,f=210,originalFreq=210
+ word=Nidoran♂ Candy,f=160,originalFreq=160
+ word=Nidorina,f=210,originalFreq=210
+ word=Nidorino,f=210,originalFreq=210
+ word=Night Daze,f=180,originalFreq=180
+ word=Night Slash,f=180,originalFreq=180
+ word=Nihil Light,f=180,originalFreq=180
+ word=Nihilego,f=210,originalFreq=210
+ word=Nincada,f=210,originalFreq=210
+ word=Ninetales,f=210,originalFreq=210
+ word=Ninjask,f=210,originalFreq=210
+ word=No Guard,f=170,originalFreq=170
+ word=No Retreat,f=180,originalFreq=180
+ word=Noble Roar,f=180,originalFreq=180
+ word=Noctowl,f=210,originalFreq=210
+ word=Noibat,f=210,originalFreq=210
+ word=Noibat Fur,f=160,originalFreq=160
+ word=Noivern,f=210,originalFreq=210
+ word=Nomel Berry,f=160,originalFreq=160
+ word=Normal Gem,f=160,originalFreq=160
+ word=Normal Tera Shard,f=160,originalFreq=160
+ word=Normalium Z,f=160,originalFreq=160
+ word=Nosepass,f=210,originalFreq=210
+ word=Nosepass Fragment,f=160,originalFreq=160
+ word=Noxious Torque,f=180,originalFreq=180
+ word=Numel,f=210,originalFreq=210
+ word=Numel Lava,f=160,originalFreq=160
+ word=Nuzleaf,f=210,originalFreq=210
+ word=Nymble,f=210,originalFreq=210
+ word=Nymble Claw,f=160,originalFreq=160
+ word=Oak’s Letter,f=160,originalFreq=160
+ word=Oak’s Parcel,f=160,originalFreq=160
+ word=Oblivion Wing,f=180,originalFreq=180
+ word=Obstagoon,f=210,originalFreq=210
+ word=Occa Berry,f=160,originalFreq=160
+ word=Oceanic Operetta,f=180,originalFreq=180
+ word=Octazooka,f=180,originalFreq=180
+ word=Octillery,f=210,originalFreq=210
+ word=Octolock,f=180,originalFreq=180
+ word=Odd Incense,f=160,originalFreq=160
+ word=Odd Keystone,f=160,originalFreq=160
+ word=Oddish,f=210,originalFreq=210
+ word=Oddish Candy,f=160,originalFreq=160
+ word=Odor Sleuth,f=180,originalFreq=180
+ word=Ogerpon,f=210,originalFreq=210
+ word=Oinkologne,f=210,originalFreq=210
+ word=Okidogi,f=210,originalFreq=210
+ word=Old Amber,f=160,originalFreq=160
+ word=Old Charm,f=160,originalFreq=160
+ word=Old Gateau,f=160,originalFreq=160
+ word=Old Letter,f=160,originalFreq=160
+ word=Old Rod,f=160,originalFreq=160
+ word=Old Sea Map,f=160,originalFreq=160
+ word=Olive Oil,f=160,originalFreq=160
+ word=Omanyte,f=210,originalFreq=210
+ word=Omanyte Candy,f=160,originalFreq=160
+ word=Omastar,f=210,originalFreq=210
+ word=Ominous Wind,f=180,originalFreq=180
+ word=Onix,f=210,originalFreq=210
+ word=Onix Candy,f=160,originalFreq=160
+ word=Oran Berry,f=160,originalFreq=160
+ word=Orange Dish,f=160,originalFreq=160
+ word=Orange Islands,f=150,originalFreq=150
+ word=Orange Mail,f=160,originalFreq=160
+ word=Orange Petal,f=160,originalFreq=160
+ word=Oranguru,f=210,originalFreq=210
+ word=Oranguru Fur,f=160,originalFreq=160
+ word=Orbeetle,f=210,originalFreq=210
+ word=Order Up,f=180,originalFreq=180
+ word=Orichalcum Pulse,f=170,originalFreq=170
+ word=Oricorio,f=210,originalFreq=210
+ word=Oricorio Feather,f=160,originalFreq=160
+ word=Origin Ball,f=160,originalFreq=160
+ word=Origin Pulse,f=180,originalFreq=180
+ word=Orthworm,f=210,originalFreq=210
+ word=Orthworm Tarnish,f=160,originalFreq=160
+ word=Oshawott,f=210,originalFreq=210
+ word=Oval Charm,f=160,originalFreq=160
+ word=Oval Stone,f=160,originalFreq=160
+ word=Overqwil,f=210,originalFreq=210
+ word=Own Tempo,f=170,originalFreq=170
+ word=Pachirisu,f=210,originalFreq=210
+ word=Pachirisu Fur,f=160,originalFreq=160
+ word=Pack of Potatoes,f=160,originalFreq=160
+ word=Packaged Curry,f=160,originalFreq=160
+ word=Pain Split,f=180,originalFreq=180
+ word=Pair of Tickets,f=160,originalFreq=160
+ word=Pal Pad,f=160,originalFreq=160
+ word=Palafin,f=210,originalFreq=210
+ word=Paldea,f=150,originalFreq=150
+ word=Palkia,f=210,originalFreq=210
+ word=Palossand,f=210,originalFreq=210
+ word=Palpitoad,f=210,originalFreq=210
+ word=Pamtre Berry,f=160,originalFreq=160
+ word=Pancham,f=210,originalFreq=210
+ word=Pangoro,f=210,originalFreq=210
+ word=Panpour,f=210,originalFreq=210
+ word=Pansage,f=210,originalFreq=210
+ word=Pansear,f=210,originalFreq=210
+ word=Parabolic Charge,f=180,originalFreq=180
+ word=Paralyze Heal,f=160,originalFreq=160
+ word=Paras,f=210,originalFreq=210
+ word=Paras Candy,f=160,originalFreq=160
+ word=Parasect,f=210,originalFreq=210
+ word=Parasol Pick,f=160,originalFreq=160
+ word=Parental Bond,f=170,originalFreq=170
+ word=Park Ball,f=160,originalFreq=160
+ word=Parting Shot,f=180,originalFreq=180
+ word=Party Sparkler Pick,f=160,originalFreq=160
+ word=Pass Orb,f=160,originalFreq=160
+ word=Passho Berry,f=160,originalFreq=160
+ word=Passimian,f=210,originalFreq=210
+ word=Passimian Fur,f=160,originalFreq=160
+ word=Pastel Veil,f=170,originalFreq=170
+ word=Patrat,f=210,originalFreq=210
+ word=Pawmi,f=210,originalFreq=210
+ word=Pawmi Fur,f=160,originalFreq=160
+ word=Pawmo,f=210,originalFreq=210
+ word=Pawmot,f=210,originalFreq=210
+ word=Pawniard,f=210,originalFreq=210
+ word=Pawniard Blade,f=160,originalFreq=160
+ word=Payapa Berry,f=160,originalFreq=160
+ word=Peach Tablecloth,f=160,originalFreq=160
+ word=Peanut Butter,f=160,originalFreq=160
+ word=Pearl String,f=160,originalFreq=160
+ word=Peat Block,f=160,originalFreq=160
+ word=Pecha Berry,f=160,originalFreq=160
+ word=Pecharunt,f=210,originalFreq=210
+ word=Pelipper,f=210,originalFreq=210
+ word=Perish Body,f=170,originalFreq=170
+ word=Perish Song,f=180,originalFreq=180
+ word=Perrserker,f=210,originalFreq=210
+ word=Persian,f=210,originalFreq=210
+ word=Persim Berry,f=160,originalFreq=160
+ word=Petal Blizzard,f=180,originalFreq=180
+ word=Petal Dance,f=180,originalFreq=180
+ word=Petaya Berry,f=160,originalFreq=160
+ word=Petilil,f=210,originalFreq=210
+ word=Petilil Leaf,f=160,originalFreq=160
+ word=Pewter Crunchies,f=160,originalFreq=160
+ word=Phanpy,f=210,originalFreq=210
+ word=Phanpy Nail,f=160,originalFreq=160
+ word=Phantom Force,f=180,originalFreq=180
+ word=Phantump,f=210,originalFreq=210
+ word=Phantump Twig,f=160,originalFreq=160
+ word=Pheromosa,f=210,originalFreq=210
+ word=Phione,f=210,originalFreq=210
+ word=Photo Album,f=160,originalFreq=160
+ word=Photon Geyser,f=180,originalFreq=180
+ word=Pichu,f=210,originalFreq=210
+ word=Pichu Fur,f=160,originalFreq=160
+ word=Picnic Set,f=160,originalFreq=160
+ word=Pidgeot,f=210,originalFreq=210
+ word=Pidgeotite,f=160,originalFreq=160
+ word=Pidgeotto,f=210,originalFreq=210
+ word=Pidgey,f=210,originalFreq=210
+ word=Pidgey Candy,f=160,originalFreq=160
+ word=Pidove,f=210,originalFreq=210
+ word=Piercing Drill,f=170,originalFreq=170
+ word=Pignite,f=210,originalFreq=210
+ word=Pika Papow,f=180,originalFreq=180
+ word=Pika-Pika Pick,f=160,originalFreq=160
+ word=Pikachu,f=210,originalFreq=210
+ word=Pikachu Candy,f=160,originalFreq=160
+ word=Pikachu Cup,f=160,originalFreq=160
+ word=Pikanium Z,f=160,originalFreq=160
+ word=Pikashunium Z,f=160,originalFreq=160
+ word=Pikipek,f=210,originalFreq=210
+ word=Piloswine,f=210,originalFreq=210
+ word=Pin Missile,f=180,originalFreq=180
+ word=Pinap Berry,f=160,originalFreq=160
+ word=Pincurchin,f=210,originalFreq=210
+ word=Pincurchin Spines,f=160,originalFreq=160
+ word=Pineco,f=210,originalFreq=210
+ word=Pineco Husk,f=160,originalFreq=160
+ word=Pink Apricorn,f=160,originalFreq=160
+ word=Pink Bottle,f=160,originalFreq=160
+ word=Pink Cup,f=160,originalFreq=160
+ word=Pink Nectar,f=160,originalFreq=160
+ word=Pink Petal,f=160,originalFreq=160
+ word=Pink Scarf,f=160,originalFreq=160
+ word=Pink Tablecloth,f=160,originalFreq=160
+ word=Pinsir,f=210,originalFreq=210
+ word=Pinsir Candy,f=160,originalFreq=160
+ word=Pinsirite,f=160,originalFreq=160
+ word=Piplup,f=210,originalFreq=210
+ word=Pixie Plate,f=160,originalFreq=160
+ word=Pixilate,f=170,originalFreq=170
+ word=Plaid Tablecloth (B),f=160,originalFreq=160
+ word=Plaid Tablecloth (R),f=160,originalFreq=160
+ word=Plaid Tablecloth (Y),f=160,originalFreq=160
+ word=Plasma Card,f=160,originalFreq=160
+ word=Plasma Fists,f=180,originalFreq=180
+ word=Play Nice,f=180,originalFreq=180
+ word=Play Rough,f=180,originalFreq=180
+ word=Plume Fossil,f=160,originalFreq=160
+ word=Plusle,f=210,originalFreq=210
+ word=Pocket Monster,f=150,originalFreq=150
+ word=Poffin Case,f=160,originalFreq=160
+ word=Point Card,f=160,originalFreq=160
+ word=Poipole,f=210,originalFreq=210
+ word=Poison Barb,f=160,originalFreq=160
+ word=Poison Fang,f=180,originalFreq=180
+ word=Poison Gas,f=180,originalFreq=180
+ word=Poison Gem,f=160,originalFreq=160
+ word=Poison Heal,f=170,originalFreq=170
+ word=Poison Jab,f=180,originalFreq=180
+ word=Poison Memory,f=160,originalFreq=160
+ word=Poison Point,f=170,originalFreq=170
+ word=Poison Powder,f=180,originalFreq=180
+ word=Poison Puppeteer,f=170,originalFreq=170
+ word=Poison Sting,f=180,originalFreq=180
+ word=Poison Tail,f=180,originalFreq=180
+ word=Poison Tera Shard,f=160,originalFreq=160
+ word=Poison Touch,f=170,originalFreq=170
+ word=Poisonium Z,f=160,originalFreq=160
+ word=Poke Ball,f=150,originalFreq=150
+ word=Pokeball,f=150,originalFreq=150
+ word=Pokedex,f=150,originalFreq=150
+ word=Poké Ball,f=160,originalFreq=160
+ word=Poké Doll,f=160,originalFreq=160
+ word=Poké Flute,f=160,originalFreq=160
+ word=Poké Radar,f=160,originalFreq=160
+ word=Poké Toy,f=160,originalFreq=160
+ word=Pokéathalon,f=150,originalFreq=150
+ word=Pokéblock Case,f=160,originalFreq=160
+ word=Pokéblock Kit,f=160,originalFreq=160
+ word=Pokédex,f=150,originalFreq=150
+ word=Pokémon Box Link,f=160,originalFreq=160
+ word=PokéRap,f=150,originalFreq=150
+ word=Pokéstar,f=150,originalFreq=150
+ word=Polished Mud Ball,f=160,originalFreq=160
+ word=Politoed,f=210,originalFreq=210
+ word=Poliwag,f=210,originalFreq=210
+ word=Poliwag Candy,f=160,originalFreq=160
+ word=Poliwag Slime,f=160,originalFreq=160
+ word=Poliwhirl,f=210,originalFreq=210
+ word=Poliwrath,f=210,originalFreq=210
+ word=Polka-Dot Bottle,f=160,originalFreq=160
+ word=Polka-Dot Cup,f=160,originalFreq=160
+ word=Polka-Dot Tablecloth,f=160,originalFreq=160
+ word=Pollen Puff,f=180,originalFreq=180
+ word=Poltchageist,f=210,originalFreq=210
+ word=Poltchageist Powder,f=160,originalFreq=160
+ word=Polteageist,f=210,originalFreq=210
+ word=Pomeg Berry,f=160,originalFreq=160
+ word=Ponyta,f=210,originalFreq=210
+ word=Ponyta Candy,f=160,originalFreq=160
+ word=Poochyena,f=210,originalFreq=210
+ word=Poochyena Fang,f=160,originalFreq=160
+ word=Popplio,f=210,originalFreq=210
+ word=Population Bomb,f=180,originalFreq=180
+ word=Porygon,f=210,originalFreq=210
+ word=Porygon Candy,f=160,originalFreq=160
+ word=Porygon-Z,f=210,originalFreq=210
+ word=Porygon2,f=210,originalFreq=210
+ word=Potato Salad,f=160,originalFreq=160
+ word=Potato Tortilla,f=160,originalFreq=160
+ word=Powder Jar,f=160,originalFreq=160
+ word=Powder Snow,f=180,originalFreq=180
+ word=Power Anklet,f=160,originalFreq=160
+ word=Power Band,f=160,originalFreq=160
+ word=Power Belt,f=160,originalFreq=160
+ word=Power Bracer,f=160,originalFreq=160
+ word=Power Construct,f=170,originalFreq=170
+ word=Power Gem,f=180,originalFreq=180
+ word=Power Herb,f=160,originalFreq=160
+ word=Power Lens,f=160,originalFreq=160
+ word=Power Nap,f=170,originalFreq=170
+ word=Power of Alchemy,f=170,originalFreq=170
+ word=Power Plant Pass,f=160,originalFreq=160
+ word=Power Shift,f=180,originalFreq=180
+ word=Power Split,f=180,originalFreq=180
+ word=Power Spot,f=170,originalFreq=170
+ word=Power Swap,f=180,originalFreq=180
+ word=Power Trick,f=180,originalFreq=180
+ word=Power Trip,f=180,originalFreq=180
+ word=Power Weight,f=160,originalFreq=160
+ word=Power Whip,f=180,originalFreq=180
+ word=Power-Up Pocket,f=160,originalFreq=160
+ word=Power-Up Punch,f=180,originalFreq=180
+ word=PP Max,f=160,originalFreq=160
+ word=PP Up,f=160,originalFreq=160
+ word=Precipice Blades,f=180,originalFreq=180
+ word=Precooked Burger,f=160,originalFreq=160
+ word=Premier Ball,f=160,originalFreq=160
+ word=Pretty Feather,f=160,originalFreq=160
+ word=Primarina,f=210,originalFreq=210
+ word=Primarium Z,f=160,originalFreq=160
+ word=Primeape,f=210,originalFreq=210
+ word=Primordial Sea,f=170,originalFreq=170
+ word=Prinplup,f=210,originalFreq=210
+ word=Prism Armor,f=170,originalFreq=170
+ word=Prism Scale,f=160,originalFreq=160
+ word=Prismatic Laser,f=180,originalFreq=180
+ word=Prison Bottle,f=160,originalFreq=160
+ word=Probopass,f=210,originalFreq=210
+ word=Professor’s Mask,f=160,originalFreq=160
+ word=Prof’s Letter,f=160,originalFreq=160
+ word=Prop Case,f=160,originalFreq=160
+ word=Propeller Tail,f=170,originalFreq=170
+ word=Protective Pads,f=160,originalFreq=160
+ word=Protosynthesis,f=170,originalFreq=170
+ word=Psybeam,f=180,originalFreq=180
+ word=Psyblade,f=180,originalFreq=180
+ word=Psych Up,f=180,originalFreq=180
+ word=Psychic Fangs,f=180,originalFreq=180
+ word=Psychic Gem,f=160,originalFreq=160
+ word=Psychic Memory,f=160,originalFreq=160
+ word=Psychic Noise,f=180,originalFreq=180
+ word=Psychic Seed,f=160,originalFreq=160
+ word=Psychic Surge,f=170,originalFreq=170
+ word=Psychic Tera Shard,f=160,originalFreq=160
+ word=Psychic Terrain,f=180,originalFreq=180
+ word=Psychium Z,f=160,originalFreq=160
+ word=Psycho Boost,f=180,originalFreq=180
+ word=Psycho Cut,f=180,originalFreq=180
+ word=Psycho Shift,f=180,originalFreq=180
+ word=Psyduck,f=210,originalFreq=210
+ word=Psyduck Candy,f=160,originalFreq=160
+ word=Psyduck Down,f=160,originalFreq=160
+ word=Psyshield Bash,f=180,originalFreq=180
+ word=Psyshock,f=180,originalFreq=180
+ word=Psystrike,f=180,originalFreq=180
+ word=Psywave,f=180,originalFreq=180
+ word=Pulverizing Pancake,f=180,originalFreq=180
+ word=Pumpkaboo,f=210,originalFreq=210
+ word=Punching Glove,f=160,originalFreq=160
+ word=Pungent Root,f=160,originalFreq=160
+ word=Punk Rock,f=170,originalFreq=170
+ word=Pupitar,f=210,originalFreq=210
+ word=Pure Incense,f=160,originalFreq=160
+ word=Pure Power,f=170,originalFreq=170
+ word=Purifying Salt,f=170,originalFreq=170
+ word=Purple Nectar,f=160,originalFreq=160
+ word=Purple Petal,f=160,originalFreq=160
+ word=Purrloin,f=210,originalFreq=210
+ word=Purugly,f=210,originalFreq=210
+ word=Pyro Ball,f=180,originalFreq=180
+ word=Pyroar,f=210,originalFreq=210
+ word=Pyroarite,f=160,originalFreq=160
+ word=Pyukumuku,f=210,originalFreq=210
+ word=Quagsire,f=210,originalFreq=210
+ word=Qualot Berry,f=160,originalFreq=160
+ word=Quaquaval,f=210,originalFreq=210
+ word=Quark Drive,f=170,originalFreq=170
+ word=Quaxly,f=210,originalFreq=210
+ word=Quaxwell,f=210,originalFreq=210
+ word=Queenly Majesty,f=170,originalFreq=170
+ word=Quick Attack,f=180,originalFreq=180
+ word=Quick Ball,f=160,originalFreq=160
+ word=Quick Candy,f=160,originalFreq=160
+ word=Quick Candy L,f=160,originalFreq=160
+ word=Quick Candy XL,f=160,originalFreq=160
+ word=Quick Claw,f=160,originalFreq=160
+ word=Quick Feet,f=170,originalFreq=170
+ word=Quick Guard,f=180,originalFreq=180
+ word=Quick Powder,f=160,originalFreq=160
+ word=Quiet Mint,f=160,originalFreq=160
+ word=Quilava,f=210,originalFreq=210
+ word=Quilladin,f=210,originalFreq=210
+ word=Quiver Dance,f=180,originalFreq=180
+ word=Qwilfish,f=210,originalFreq=210
+ word=Qwilfish Spines,f=160,originalFreq=160
+ word=Raboot,f=210,originalFreq=210
+ word=Rabsca,f=210,originalFreq=210
+ word=Rabuta Berry,f=160,originalFreq=160
+ word=Radiant Petal,f=160,originalFreq=160
+ word=Rage Candy Bar,f=160,originalFreq=160
+ word=Rage Fist,f=180,originalFreq=180
+ word=Rage Powder,f=180,originalFreq=180
+ word=Raging Bolt,f=210,originalFreq=210
+ word=Raging Bull,f=180,originalFreq=180
+ word=Raging Fury,f=180,originalFreq=180
+ word=Raichu,f=210,originalFreq=210
+ word=Raichunite X,f=160,originalFreq=160
+ word=Raichunite Y,f=160,originalFreq=160
+ word=Raikou,f=210,originalFreq=210
+ word=Rain Dance,f=180,originalFreq=180
+ word=Rain Dish,f=170,originalFreq=170
+ word=Rainbow Flower,f=160,originalFreq=160
+ word=Rainbow Pass,f=160,originalFreq=160
+ word=Rainbow Wing,f=160,originalFreq=160
+ word=Ralts,f=210,originalFreq=210
+ word=Ralts Dust,f=160,originalFreq=160
+ word=Rampardos,f=210,originalFreq=210
+ word=Rapid Spin,f=180,originalFreq=180
+ word=Rapidash,f=210,originalFreq=210
+ word=Rare Bone,f=160,originalFreq=160
+ word=Rare Candy,f=160,originalFreq=160
+ word=Rash Mint,f=160,originalFreq=160
+ word=Raticate,f=210,originalFreq=210
+ word=Rattata,f=210,originalFreq=210
+ word=Rattata Candy,f=160,originalFreq=160
+ word=Rawst Berry,f=160,originalFreq=160
+ word=Rayquaza,f=210,originalFreq=210
+ word=Razor Claw,f=160,originalFreq=160
+ word=Razor Fang,f=160,originalFreq=160
+ word=Razor Leaf,f=180,originalFreq=180
+ word=Razor Shell,f=180,originalFreq=180
+ word=Razor Wind,f=180,originalFreq=180
+ word=Razz Berry,f=160,originalFreq=160
+ word=Reaper Cloth,f=160,originalFreq=160
+ word=Red Apricorn,f=160,originalFreq=160
+ word=Red Bell Pepper,f=160,originalFreq=160
+ word=Red Card,f=160,originalFreq=160
+ word=Red Chain,f=160,originalFreq=160
+ word=Red Flute,f=160,originalFreq=160
+ word=Red Nectar,f=160,originalFreq=160
+ word=Red Onion,f=160,originalFreq=160
+ word=Red Orb,f=160,originalFreq=160
+ word=Red Petal,f=160,originalFreq=160
+ word=Red Poké Ball Pick,f=160,originalFreq=160
+ word=Red Scale,f=160,originalFreq=160
+ word=Red Scarf,f=160,originalFreq=160
+ word=Red Shard,f=160,originalFreq=160
+ word=Red-Flag Pick,f=160,originalFreq=160
+ word=Reflect Type,f=180,originalFreq=180
+ word=Regice,f=210,originalFreq=210
+ word=Regidrago,f=210,originalFreq=210
+ word=Regieleki,f=210,originalFreq=210
+ word=Regigigas,f=210,originalFreq=210
+ word=Regirock,f=210,originalFreq=210
+ word=Registeel,f=210,originalFreq=210
+ word=Reins of Unity,f=160,originalFreq=160
+ word=Relaxed Mint,f=160,originalFreq=160
+ word=Relic Band,f=160,originalFreq=160
+ word=Relic Copper,f=160,originalFreq=160
+ word=Relic Crown,f=160,originalFreq=160
+ word=Relic Gold,f=160,originalFreq=160
+ word=Relic Silver,f=160,originalFreq=160
+ word=Relic Song,f=180,originalFreq=180
+ word=Relic Statue,f=160,originalFreq=160
+ word=Relic Vase,f=160,originalFreq=160
+ word=Relicanth,f=210,originalFreq=210
+ word=Rellor,f=210,originalFreq=210
+ word=Rellor Mud,f=160,originalFreq=160
+ word=Remoraid,f=210,originalFreq=210
+ word=Repeat Ball,f=160,originalFreq=160
+ word=Reply Mail,f=160,originalFreq=160
+ word=Reset Urge,f=160,originalFreq=160
+ word=Reshiram,f=210,originalFreq=210
+ word=Resist Feather,f=160,originalFreq=160
+ word=Resist Mochi,f=160,originalFreq=160
+ word=Retro Mail,f=160,originalFreq=160
+ word=Reuniclus,f=210,originalFreq=210
+ word=Revavroom,f=210,originalFreq=210
+ word=Reveal Glass,f=160,originalFreq=160
+ word=Revelation Dance,f=180,originalFreq=180
+ word=Revival Blessing,f=180,originalFreq=180
+ word=Revival Herb,f=160,originalFreq=160
+ word=Rhydon,f=210,originalFreq=210
+ word=Rhyhorn,f=210,originalFreq=210
+ word=Rhyhorn Candy,f=160,originalFreq=160
+ word=Rhyperior,f=210,originalFreq=210
+ word=Ribbon Sweet,f=160,originalFreq=160
+ word=Ribombee,f=210,originalFreq=210
+ word=Rich Mulch,f=160,originalFreq=160
+ word=Ride Pager,f=160,originalFreq=160
+ word=Rillaboom,f=210,originalFreq=210
+ word=Rindo Berry,f=160,originalFreq=160
+ word=Ring Target,f=160,originalFreq=160
+ word=Riolu,f=210,originalFreq=210
+ word=Riolu Fur,f=160,originalFreq=160
+ word=Rising Voltage,f=180,originalFreq=180
+ word=RKS System,f=170,originalFreq=170
+ word=Rm. 1 Key,f=160,originalFreq=160
+ word=Rm. 2 Key,f=160,originalFreq=160
+ word=Rm. 4 Key,f=160,originalFreq=160
+ word=Rm. 6 Key,f=160,originalFreq=160
+ word=Roar of Time,f=180,originalFreq=180
+ word=Roaring Moon,f=210,originalFreq=210
+ word=Rock Blast,f=180,originalFreq=180
+ word=Rock Climb,f=180,originalFreq=180
+ word=Rock Gem,f=160,originalFreq=160
+ word=Rock Head,f=170,originalFreq=170
+ word=Rock Incense,f=160,originalFreq=160
+ word=Rock Memory,f=160,originalFreq=160
+ word=Rock Polish,f=180,originalFreq=180
+ word=Rock Slide,f=180,originalFreq=180
+ word=Rock Smash,f=180,originalFreq=180
+ word=Rock Tera Shard,f=160,originalFreq=160
+ word=Rock Throw,f=180,originalFreq=180
+ word=Rock Tomb,f=180,originalFreq=180
+ word=Rock Wrecker,f=180,originalFreq=180
+ word=Rocket Grunt,f=150,originalFreq=150
+ word=Rockium Z,f=160,originalFreq=160
+ word=Rockruff,f=210,originalFreq=210
+ word=Rockruff Rock,f=160,originalFreq=160
+ word=Rocky Helmet,f=160,originalFreq=160
+ word=Rocky Payload,f=170,originalFreq=170
+ word=Roggenrola,f=210,originalFreq=210
+ word=Roller Skates,f=160,originalFreq=160
+ word=Rolling Kick,f=180,originalFreq=180
+ word=Rolycoly,f=210,originalFreq=210
+ word=Rolycoly Coal,f=160,originalFreq=160
+ word=Rookidee,f=210,originalFreq=210
+ word=Rookidee Feather,f=160,originalFreq=160
+ word=Room Service,f=160,originalFreq=160
+ word=Root Fossil,f=160,originalFreq=160
+ word=Rose Incense,f=160,originalFreq=160
+ word=Roseli Berry,f=160,originalFreq=160
+ word=Roselia,f=210,originalFreq=210
+ word=Roserade,f=210,originalFreq=210
+ word=Roto Bargain,f=160,originalFreq=160
+ word=Roto Boost,f=160,originalFreq=160
+ word=Roto Catch,f=160,originalFreq=160
+ word=Roto Encounter,f=160,originalFreq=160
+ word=Roto Exp. Points,f=160,originalFreq=160
+ word=Roto Friendship,f=160,originalFreq=160
+ word=Roto Hatch,f=160,originalFreq=160
+ word=Roto HP Restore,f=160,originalFreq=160
+ word=Roto PP Restore,f=160,originalFreq=160
+ word=Roto Prize Money,f=160,originalFreq=160
+ word=Roto Stealth,f=160,originalFreq=160
+ word=Roto-Stick,f=160,originalFreq=160
+ word=Rotom,f=210,originalFreq=210
+ word=Rotom Bike,f=160,originalFreq=160
+ word=Rotom Catalog,f=160,originalFreq=160
+ word=Rotom Phone,f=160,originalFreq=160
+ word=Rotom Sparks,f=160,originalFreq=160
+ word=Rough Skin,f=170,originalFreq=170
+ word=Rowap Berry,f=160,originalFreq=160
+ word=Rowlet,f=210,originalFreq=210
+ word=RSVP Mail,f=160,originalFreq=160
+ word=Rufflet,f=210,originalFreq=210
+ word=Rufflet Feather,f=160,originalFreq=160
+ word=Ruins of Abundance,f=150,originalFreq=150
+ word=Ruins of Conflict,f=150,originalFreq=150
+ word=Runerigus,f=210,originalFreq=210
+ word=Rusted Shield,f=160,originalFreq=160
+ word=Rusted Sword,f=160,originalFreq=160
+ word=S.S. Ticket,f=160,originalFreq=160
+ word=Sablenite,f=160,originalFreq=160
+ word=Sableye,f=210,originalFreq=210
+ word=Sableye Gem,f=160,originalFreq=160
+ word=Sacred Ash,f=160,originalFreq=160
+ word=Sacred Fire,f=180,originalFreq=180
+ word=Sacred Sword,f=180,originalFreq=180
+ word=Safari Ball,f=160,originalFreq=160
+ word=Safety Goggles,f=160,originalFreq=160
+ word=Sail Fossil,f=160,originalFreq=160
+ word=Salac Berry,f=160,originalFreq=160
+ word=Salad Mix,f=160,originalFreq=160
+ word=Salamence,f=210,originalFreq=210
+ word=Salamencite,f=160,originalFreq=160
+ word=Salandit,f=210,originalFreq=210
+ word=Salandit Gas,f=160,originalFreq=160
+ word=Salazzle,f=210,originalFreq=210
+ word=Salt Cure,f=180,originalFreq=180
+ word=Salty Herba Mystica,f=160,originalFreq=160
+ word=Samurott,f=210,originalFreq=210
+ word=Sand Attack,f=180,originalFreq=180
+ word=Sand Force,f=170,originalFreq=170
+ word=Sand Rush,f=170,originalFreq=170
+ word=Sand Spit,f=170,originalFreq=170
+ word=Sand Stream,f=170,originalFreq=170
+ word=Sand Tomb,f=180,originalFreq=180
+ word=Sand Veil,f=170,originalFreq=170
+ word=Sandaconda,f=210,originalFreq=210
+ word=Sandile,f=210,originalFreq=210
+ word=Sandile Claw,f=160,originalFreq=160
+ word=Sandsear Storm,f=180,originalFreq=180
+ word=Sandshrew,f=210,originalFreq=210
+ word=Sandshrew Candy,f=160,originalFreq=160
+ word=Sandshrew Claw,f=160,originalFreq=160
+ word=Sandslash,f=210,originalFreq=210
+ word=Sandy Shocks,f=210,originalFreq=210
+ word=Sandygast,f=210,originalFreq=210
+ word=Sandygast Sand,f=160,originalFreq=160
+ word=Sap Sipper,f=170,originalFreq=170
+ word=Sappy Seed,f=180,originalFreq=180
+ word=Sassy Mint,f=160,originalFreq=160
+ word=Satoshi,f=150,originalFreq=150
+ word=Savage Spin-Out,f=180,originalFreq=180
+ word=Sawk,f=210,originalFreq=210
+ word=Sawsbuck,f=210,originalFreq=210
+ word=Scale Shot,f=180,originalFreq=180
+ word=Scarlet Book,f=160,originalFreq=160
+ word=Scary Face,f=180,originalFreq=180
+ word=Scatterbug,f=210,originalFreq=210
+ word=Scatterbug Powder,f=160,originalFreq=160
+ word=Sceptile,f=210,originalFreq=210
+ word=Sceptilite,f=160,originalFreq=160
+ word=Scizor,f=210,originalFreq=210
+ word=Scizorite,f=160,originalFreq=160
+ word=Scolipede,f=210,originalFreq=210
+ word=Scolipite,f=160,originalFreq=160
+ word=Scope Lens,f=160,originalFreq=160
+ word=Scorbunny,f=210,originalFreq=210
+ word=Scorching Sands,f=180,originalFreq=180
+ word=Scovillain,f=210,originalFreq=210
+ word=Scovillainite,f=160,originalFreq=160
+ word=Scraftinite,f=160,originalFreq=160
+ word=Scrafty,f=210,originalFreq=210
+ word=Scraggy,f=210,originalFreq=210
+ word=Scream Tail,f=210,originalFreq=210
+ word=Screen Cleaner,f=170,originalFreq=170
+ word=Scroll of Darkness,f=160,originalFreq=160
+ word=Scroll of Waters,f=160,originalFreq=160
+ word=Scyther,f=210,originalFreq=210
+ word=Scyther Candy,f=160,originalFreq=160
+ word=Scyther Claw,f=160,originalFreq=160
+ word=Sea Incense,f=160,originalFreq=160
+ word=Seadra,f=210,originalFreq=210
+ word=Seaking,f=210,originalFreq=210
+ word=Seal Bag,f=160,originalFreq=160
+ word=Seal Case,f=160,originalFreq=160
+ word=Sealeo,f=210,originalFreq=210
+ word=Searing Shot,f=180,originalFreq=180
+ word=Searing Sunraze Smash,f=180,originalFreq=180
+ word=Secret Key,f=160,originalFreq=160
+ word=Secret Potion,f=160,originalFreq=160
+ word=Secret Power,f=180,originalFreq=180
+ word=Secret Sword,f=180,originalFreq=180
+ word=Seed Bomb,f=180,originalFreq=180
+ word=Seed Flare,f=180,originalFreq=180
+ word=Seed Sower,f=170,originalFreq=170
+ word=Seedot,f=210,originalFreq=210
+ word=Seedot Stem,f=160,originalFreq=160
+ word=Seel,f=210,originalFreq=210
+ word=Seel Candy,f=160,originalFreq=160
+ word=Seismic Toss,f=180,originalFreq=180
+ word=Seismitoad,f=210,originalFreq=210
+ word=Self-Destruct,f=180,originalFreq=180
+ word=Sentret,f=210,originalFreq=210
+ word=Sentret Fur,f=160,originalFreq=160
+ word=Serene Grace,f=170,originalFreq=170
+ word=Serious Mint,f=160,originalFreq=160
+ word=Serperior,f=210,originalFreq=210
+ word=Servine,f=210,originalFreq=210
+ word=Sevii Islands,f=150,originalFreq=150
+ word=Seviper,f=210,originalFreq=210
+ word=Seviper Fang,f=160,originalFreq=160
+ word=Sewaddle,f=210,originalFreq=210
+ word=Sewaddle Leaf,f=160,originalFreq=160
+ word=Shaderoot Carrot,f=160,originalFreq=160
+ word=Shadow Ball,f=180,originalFreq=180
+ word=Shadow Blast,f=180,originalFreq=180
+ word=Shadow Blitz,f=180,originalFreq=180
+ word=Shadow Bolt,f=180,originalFreq=180
+ word=Shadow Bone,f=180,originalFreq=180
+ word=Shadow Break,f=180,originalFreq=180
+ word=Shadow Chill,f=180,originalFreq=180
+ word=Shadow Claw,f=180,originalFreq=180
+ word=Shadow Dash,f=170,originalFreq=170
+ word=Shadow Down,f=180,originalFreq=180
+ word=Shadow End,f=180,originalFreq=180
+ word=Shadow Fire,f=180,originalFreq=180
+ word=Shadow Force,f=180,originalFreq=180
+ word=Shadow Half,f=180,originalFreq=180
+ word=Shadow Hold,f=180,originalFreq=180
+ word=Shadow Mail,f=160,originalFreq=160
+ word=Shadow Mist,f=180,originalFreq=180
+ word=Shadow Panic,f=180,originalFreq=180
+ word=Shadow Punch,f=180,originalFreq=180
+ word=Shadow Rave,f=180,originalFreq=180
+ word=Shadow Rush,f=180,originalFreq=180
+ word=Shadow Shed,f=180,originalFreq=180
+ word=Shadow Shield,f=170,originalFreq=170
+ word=Shadow Sky,f=180,originalFreq=180
+ word=Shadow Sneak,f=180,originalFreq=180
+ word=Shadow Storm,f=180,originalFreq=180
+ word=Shadow Tag,f=170,originalFreq=170
+ word=Shadow Wave,f=180,originalFreq=180
+ word=Shalour Sable,f=160,originalFreq=160
+ word=Sharp Beak,f=160,originalFreq=160
+ word=Sharpedo,f=210,originalFreq=210
+ word=Sharpedonite,f=160,originalFreq=160
+ word=Shattered Psyche,f=180,originalFreq=180
+ word=Shaymin,f=210,originalFreq=210
+ word=Shed Shell,f=160,originalFreq=160
+ word=Shed Skin,f=170,originalFreq=170
+ word=Shed Tail,f=180,originalFreq=180
+ word=Shedinja,f=210,originalFreq=210
+ word=Sheer Cold,f=180,originalFreq=180
+ word=Sheer Force,f=170,originalFreq=170
+ word=Shelgon,f=210,originalFreq=210
+ word=Shell Armor,f=170,originalFreq=170
+ word=Shell Bell,f=160,originalFreq=160
+ word=Shell Side Arm,f=180,originalFreq=180
+ word=Shell Smash,f=180,originalFreq=180
+ word=Shell Trap,f=180,originalFreq=180
+ word=Shellder,f=210,originalFreq=210
+ word=Shellder Candy,f=160,originalFreq=160
+ word=Shellder Pearl,f=160,originalFreq=160
+ word=Shellos,f=210,originalFreq=210
+ word=Shellos Mucus,f=160,originalFreq=160
+ word=Shelmet,f=210,originalFreq=210
+ word=Shield Dust,f=170,originalFreq=170
+ word=Shieldon,f=210,originalFreq=210
+ word=Shields Down,f=170,originalFreq=170
+ word=Shift Gear,f=180,originalFreq=180
+ word=Shiftry,f=210,originalFreq=210
+ word=Shiinotic,f=210,originalFreq=210
+ word=Shinx,f=210,originalFreq=210
+ word=Shinx Fang,f=160,originalFreq=160
+ word=Shiny Charm,f=160,originalFreq=160
+ word=Shiny Lock,f=150,originalFreq=150
+ word=Shiny Stone,f=160,originalFreq=160
+ word=Shoal Salt,f=160,originalFreq=160
+ word=Shoal Shell,f=160,originalFreq=160
+ word=Shock Drive,f=160,originalFreq=160
+ word=Shore Up,f=180,originalFreq=180
+ word=Shroodle,f=210,originalFreq=210
+ word=Shroodle Ink,f=160,originalFreq=160
+ word=Shroomish,f=210,originalFreq=210
+ word=Shroomish Spores,f=160,originalFreq=160
+ word=Shuca Berry,f=160,originalFreq=160
+ word=Shuckle,f=210,originalFreq=210
+ word=Shuppet,f=210,originalFreq=210
+ word=Shuppet Scrap,f=160,originalFreq=160
+ word=Sigilyph,f=210,originalFreq=210
+ word=Signal Beam,f=180,originalFreq=180
+ word=Silcoon,f=210,originalFreq=210
+ word=Silicobra,f=210,originalFreq=210
+ word=Silicobra Sand,f=160,originalFreq=160
+ word=Silk Scarf,f=160,originalFreq=160
+ word=Silk Trap,f=180,originalFreq=180
+ word=Silph Co,f=150,originalFreq=150
+ word=Silph Scope,f=160,originalFreq=160
+ word=Silvally,f=210,originalFreq=210
+ word=Silver Bottle,f=160,originalFreq=160
+ word=Silver Cup,f=160,originalFreq=160
+ word=Silver Leaf,f=160,originalFreq=160
+ word=Silver Nanab Berry,f=160,originalFreq=160
+ word=Silver Pick,f=160,originalFreq=160
+ word=Silver Pinap Berry,f=160,originalFreq=160
+ word=Silver Powder,f=160,originalFreq=160
+ word=Silver Razz Berry,f=160,originalFreq=160
+ word=Silver Wind,f=180,originalFreq=180
+ word=Silver Wing,f=160,originalFreq=160
+ word=Simipour,f=210,originalFreq=210
+ word=Simisage,f=210,originalFreq=210
+ word=Simisear,f=210,originalFreq=210
+ word=Simple Beam,f=180,originalFreq=180
+ word=Sinistcha,f=210,originalFreq=210
+ word=Sinistea,f=210,originalFreq=210
+ word=Sinistea Chip,f=160,originalFreq=160
+ word=Sinister Arrow Raid,f=180,originalFreq=180
+ word=Sinnoh,f=150,originalFreq=150
+ word=Sirfetch’d,f=210,originalFreq=210
+ word=Sitrus Berry,f=160,originalFreq=160
+ word=Sizzlipede,f=210,originalFreq=210
+ word=Sizzly Slide,f=180,originalFreq=180
+ word=Skarmorite,f=160,originalFreq=160
+ word=Skarmory,f=210,originalFreq=210
+ word=Skeledirge,f=210,originalFreq=210
+ word=Skiddo,f=210,originalFreq=210
+ word=Skiddo Leaf,f=160,originalFreq=160
+ word=Skill Link,f=170,originalFreq=170
+ word=Skill Swap,f=180,originalFreq=180
+ word=Skiploom,f=210,originalFreq=210
+ word=Skitter Smack,f=180,originalFreq=180
+ word=Skitty,f=210,originalFreq=210
+ word=Skorupi,f=210,originalFreq=210
+ word=Skrelp,f=210,originalFreq=210
+ word=Skrelp Kelp,f=160,originalFreq=160
+ word=Skull Bash,f=180,originalFreq=180
+ word=Skull Fossil,f=160,originalFreq=160
+ word=Skuntank,f=210,originalFreq=210
+ word=Skwovet,f=210,originalFreq=210
+ word=Skwovet Fur,f=160,originalFreq=160
+ word=Sky Attack,f=180,originalFreq=180
+ word=Sky Drop,f=180,originalFreq=180
+ word=Sky Plate,f=160,originalFreq=160
+ word=Sky Uppercut,f=180,originalFreq=180
+ word=Slack Off,f=180,originalFreq=180
+ word=Slaking,f=210,originalFreq=210
+ word=Slakoth,f=210,originalFreq=210
+ word=Slakoth Fur,f=160,originalFreq=160
+ word=Sleep Powder,f=180,originalFreq=180
+ word=Sleep Talk,f=180,originalFreq=180
+ word=Sliggoo,f=210,originalFreq=210
+ word=Slither Wing,f=210,originalFreq=210
+ word=Slow Start,f=170,originalFreq=170
+ word=Slowbro,f=210,originalFreq=210
+ word=Slowbronite,f=160,originalFreq=160
+ word=Slowking,f=210,originalFreq=210
+ word=Slowpoke,f=210,originalFreq=210
+ word=Slowpoke Candy,f=160,originalFreq=160
+ word=Slowpoke Claw,f=160,originalFreq=160
+ word=Slowpoke Cup,f=160,originalFreq=160
+ word=Slowpoke Tail,f=160,originalFreq=160
+ word=Sludge Bomb,f=180,originalFreq=180
+ word=Sludge Wave,f=180,originalFreq=180
+ word=Slugma,f=210,originalFreq=210
+ word=Slugma Lava,f=160,originalFreq=160
+ word=Slurpuff,f=210,originalFreq=210
+ word=Slush Rush,f=170,originalFreq=170
+ word=Smack Down,f=180,originalFreq=180
+ word=Small Bouquet,f=160,originalFreq=160
+ word=Smart Candy,f=160,originalFreq=160
+ word=Smart Candy L,f=160,originalFreq=160
+ word=Smart Candy XL,f=160,originalFreq=160
+ word=Smart Strike,f=180,originalFreq=180
+ word=Smeargle,f=210,originalFreq=210
+ word=Smelling Salts,f=180,originalFreq=180
+ word=Smiling Vee Pick,f=160,originalFreq=160
+ word=Smoke Ball,f=160,originalFreq=160
+ word=Smoke-Poke Tail,f=160,originalFreq=160
+ word=Smoked Fillet,f=160,originalFreq=160
+ word=Smoliv,f=210,originalFreq=210
+ word=Smoliv Oil,f=160,originalFreq=160
+ word=Smoochum,f=210,originalFreq=210
+ word=Smooth Rock,f=160,originalFreq=160
+ word=Snap Trap,f=180,originalFreq=180
+ word=Sneasel,f=210,originalFreq=210
+ word=Sneasel Claw,f=160,originalFreq=160
+ word=Sneasler,f=210,originalFreq=210
+ word=Snipe Shot,f=180,originalFreq=180
+ word=Snivy,f=210,originalFreq=210
+ word=Snom,f=210,originalFreq=210
+ word=Snom Thread,f=160,originalFreq=160
+ word=Snorlax,f=210,originalFreq=210
+ word=Snorlax Candy,f=160,originalFreq=160
+ word=Snorlium Z,f=160,originalFreq=160
+ word=Snorunt,f=210,originalFreq=210
+ word=Snorunt Fur,f=160,originalFreq=160
+ word=Snover,f=210,originalFreq=210
+ word=Snover Berries,f=160,originalFreq=160
+ word=Snow Cloak,f=170,originalFreq=170
+ word=Snow Mail,f=160,originalFreq=160
+ word=Snow Warning,f=170,originalFreq=170
+ word=Snowscape,f=180,originalFreq=180
+ word=Snubbull,f=210,originalFreq=210
+ word=Sobble,f=210,originalFreq=210
+ word=Soda Pop,f=160,originalFreq=160
+ word=Soft Sand,f=160,originalFreq=160
+ word=Soft-Boiled,f=180,originalFreq=180
+ word=Solar Beam,f=180,originalFreq=180
+ word=Solar Blade,f=180,originalFreq=180
+ word=Solar Power,f=170,originalFreq=170
+ word=Solgaleo,f=210,originalFreq=210
+ word=Solganium Z,f=160,originalFreq=160
+ word=Solid Rock,f=170,originalFreq=170
+ word=Solosis,f=210,originalFreq=210
+ word=Solrock,f=210,originalFreq=210
+ word=Sonia’s Book,f=160,originalFreq=160
+ word=Sonic Boom,f=180,originalFreq=180
+ word=Soot Sack,f=160,originalFreq=160
+ word=Soothe Bell,f=160,originalFreq=160
+ word=Soul Dew,f=160,originalFreq=160
+ word=Soul-Heart,f=170,originalFreq=170
+ word=Soul-Stealing 7-Star Strike,f=180,originalFreq=180
+ word=Sour Herba Mystica,f=160,originalFreq=160
+ word=Space Mail,f=160,originalFreq=160
+ word=Spacial Rend,f=180,originalFreq=180
+ word=Sparkling Aria,f=180,originalFreq=180
+ word=Sparkling Stone,f=160,originalFreq=160
+ word=Sparkly Swirl,f=180,originalFreq=180
+ word=Spearow,f=210,originalFreq=210
+ word=Spearow Candy,f=160,originalFreq=160
+ word=Special Order,f=170,originalFreq=170
+ word=Spectral Thief,f=180,originalFreq=180
+ word=Spectrier,f=210,originalFreq=210
+ word=Speed Boost,f=170,originalFreq=170
+ word=Speed Swap,f=180,originalFreq=180
+ word=Spell Tag,f=160,originalFreq=160
+ word=Spelon Berry,f=160,originalFreq=160
+ word=Spewpa,f=210,originalFreq=210
+ word=Spheal,f=210,originalFreq=210
+ word=Spice Mix,f=160,originalFreq=160
+ word=Spicy Extract,f=180,originalFreq=180
+ word=Spicy Herba Mystica,f=160,originalFreq=160
+ word=Spicy Spray,f=170,originalFreq=170
+ word=Spidops,f=210,originalFreq=210
+ word=Spike Cannon,f=180,originalFreq=180
+ word=Spiky Shield,f=180,originalFreq=180
+ word=Spinarak,f=210,originalFreq=210
+ word=Spinarak Thread,f=160,originalFreq=160
+ word=Spinda,f=210,originalFreq=210
+ word=Spirit Break,f=180,originalFreq=180
+ word=Spirit Shackle,f=180,originalFreq=180
+ word=Spiritomb,f=210,originalFreq=210
+ word=Spiritomb Fragment,f=160,originalFreq=160
+ word=Spit Up,f=180,originalFreq=180
+ word=Splash Plate,f=160,originalFreq=160
+ word=Splintered Stormshards,f=180,originalFreq=180
+ word=Splishy Splash,f=180,originalFreq=180
+ word=Spoink,f=210,originalFreq=210
+ word=Spoink Pearl,f=160,originalFreq=160
+ word=Spooky Plate,f=160,originalFreq=160
+ word=Spooky Tablecloth,f=160,originalFreq=160
+ word=Sport Ball,f=160,originalFreq=160
+ word=Sprayduck,f=160,originalFreq=160
+ word=Sprigatito,f=210,originalFreq=210
+ word=Springtide Storm,f=180,originalFreq=180
+ word=Sprinklotad,f=160,originalFreq=160
+ word=Spritzee,f=210,originalFreq=210
+ word=Squawkabilly,f=210,originalFreq=210
+ word=Squawkabilly Feather,f=160,originalFreq=160
+ word=Squirt Bottle,f=160,originalFreq=160
+ word=Squirtle,f=210,originalFreq=210
+ word=Squirtle Candy,f=160,originalFreq=160
+ word=Stable Mulch,f=160,originalFreq=160
+ word=Stakataka,f=210,originalFreq=210
+ word=Stance Change,f=170,originalFreq=170
+ word=Stantler,f=210,originalFreq=210
+ word=Stantler Hair,f=160,originalFreq=160
+ word=Star Piece,f=160,originalFreq=160
+ word=Star Sweet,f=160,originalFreq=160
+ word=Staraptite,f=160,originalFreq=160
+ word=Staraptor,f=210,originalFreq=210
+ word=Staravia,f=210,originalFreq=210
+ word=Starf Berry,f=160,originalFreq=160
+ word=Starly,f=210,originalFreq=210
+ word=Starly Feather,f=160,originalFreq=160
+ word=Starmie,f=210,originalFreq=210
+ word=Starminite,f=160,originalFreq=160
+ word=Staryu,f=210,originalFreq=210
+ word=Staryu Candy,f=160,originalFreq=160
+ word=Stealth Rock,f=180,originalFreq=180
+ word=Steam Engine,f=170,originalFreq=170
+ word=Steam Eruption,f=180,originalFreq=180
+ word=Steel Beam,f=180,originalFreq=180
+ word=Steel Bottle (B),f=160,originalFreq=160
+ word=Steel Bottle (R),f=160,originalFreq=160
+ word=Steel Bottle (Y),f=160,originalFreq=160
+ word=Steel Gem,f=160,originalFreq=160
+ word=Steel Mail,f=160,originalFreq=160
+ word=Steel Memory,f=160,originalFreq=160
+ word=Steel Roller,f=180,originalFreq=180
+ word=Steel Tera Shard,f=160,originalFreq=160
+ word=Steel Wing,f=180,originalFreq=180
+ word=Steelium Z,f=160,originalFreq=160
+ word=Steelix,f=210,originalFreq=210
+ word=Steelixite,f=160,originalFreq=160
+ word=Steely Spirit,f=170,originalFreq=170
+ word=Steenee,f=210,originalFreq=210
+ word=Sticky Barb,f=160,originalFreq=160
+ word=Sticky Hold,f=170,originalFreq=170
+ word=Sticky Web,f=180,originalFreq=180
+ word=Stoked Sparksurfer,f=180,originalFreq=180
+ word=Stomping Tantrum,f=180,originalFreq=180
+ word=Stone Axe,f=180,originalFreq=180
+ word=Stone Edge,f=180,originalFreq=180
+ word=Stone Plate,f=160,originalFreq=160
+ word=Stonjourner,f=210,originalFreq=210
+ word=Stonjourner Stone,f=160,originalFreq=160
+ word=Storage Key,f=160,originalFreq=160
+ word=Stored Power,f=180,originalFreq=180
+ word=Storm Drain,f=170,originalFreq=170
+ word=Storm Throw,f=180,originalFreq=180
+ word=Stoutland,f=210,originalFreq=210
+ word=Strange Ball,f=160,originalFreq=160
+ word=Strange Souvenir,f=160,originalFreq=160
+ word=Strange Steam,f=180,originalFreq=180
+ word=Strawberry Sweet,f=160,originalFreq=160
+ word=Strength Sap,f=180,originalFreq=180
+ word=Stretchy Spring,f=160,originalFreq=160
+ word=String Shot,f=180,originalFreq=180
+ word=Striped Bottle,f=160,originalFreq=160
+ word=Striped Cup,f=160,originalFreq=160
+ word=Striped Tablecloth,f=160,originalFreq=160
+ word=Strong Jaw,f=170,originalFreq=170
+ word=Struggle Bug,f=180,originalFreq=180
+ word=Stuff Cheeks,f=180,originalFreq=180
+ word=Stufful,f=210,originalFreq=210
+ word=Stun Spore,f=180,originalFreq=180
+ word=Stunfisk,f=210,originalFreq=210
+ word=Stunky,f=210,originalFreq=210
+ word=Stunky Fur,f=160,originalFreq=160
+ word=Style Card,f=160,originalFreq=160
+ word=Subzero Slammer,f=180,originalFreq=180
+ word=Sucker Punch,f=180,originalFreq=180
+ word=Suction Cups,f=170,originalFreq=170
+ word=Sudowoodo,f=210,originalFreq=210
+ word=Suicune,f=210,originalFreq=210
+ word=Suite Key,f=160,originalFreq=160
+ word=Sun Flute,f=160,originalFreq=160
+ word=Sunflora,f=210,originalFreq=210
+ word=Sunkern,f=210,originalFreq=210
+ word=Sunkern Leaf,f=160,originalFreq=160
+ word=Sunny Day,f=180,originalFreq=180
+ word=Sunrise Flower Pick,f=160,originalFreq=160
+ word=Sunset Flower Pick,f=160,originalFreq=160
+ word=Sunsteel Strike,f=180,originalFreq=180
+ word=Super Fang,f=180,originalFreq=180
+ word=Super Luck,f=170,originalFreq=170
+ word=Super Lure,f=160,originalFreq=160
+ word=Super Potion,f=160,originalFreq=160
+ word=Super Repel,f=160,originalFreq=160
+ word=Super Rod,f=160,originalFreq=160
+ word=Supercell Slam,f=180,originalFreq=180
+ word=Supersonic Skystrike,f=180,originalFreq=180
+ word=Supersweet Syrup,f=170,originalFreq=170
+ word=Supreme Overlord,f=170,originalFreq=170
+ word=Surge Badge,f=160,originalFreq=160
+ word=Surge Surfer,f=170,originalFreq=170
+ word=Surging Strikes,f=180,originalFreq=180
+ word=Surprise Mulch,f=160,originalFreq=160
+ word=Surskit,f=210,originalFreq=210
+ word=Surskit Syrup,f=160,originalFreq=160
+ word=Swablu,f=210,originalFreq=210
+ word=Swablu Fluff,f=160,originalFreq=160
+ word=Swadloon,f=210,originalFreq=210
+ word=Swalot,f=210,originalFreq=210
+ word=Swampert,f=210,originalFreq=210
+ word=Swampertite,f=160,originalFreq=160
+ word=Swanna,f=210,originalFreq=210
+ word=Sweet Apple,f=160,originalFreq=160
+ word=Sweet Herba Mystica,f=160,originalFreq=160
+ word=Sweet Kiss,f=180,originalFreq=180
+ word=Sweet Scent,f=180,originalFreq=180
+ word=Sweet Veil,f=170,originalFreq=170
+ word=Swellow,f=210,originalFreq=210
+ word=Swift Feather,f=160,originalFreq=160
+ word=Swift Mochi,f=160,originalFreq=160
+ word=Swift Swim,f=170,originalFreq=170
+ word=Swinub,f=210,originalFreq=210
+ word=Swinub Hair,f=160,originalFreq=160
+ word=Swirlix,f=210,originalFreq=210
+ word=Swoobat,f=210,originalFreq=210
+ word=Sword of Ruin,f=170,originalFreq=170
+ word=Swords Dance,f=180,originalFreq=180
+ word=Sylveon,f=210,originalFreq=210
+ word=Synchronoise,f=180,originalFreq=180
+ word=Syrup Bomb,f=180,originalFreq=180
+ word=Syrupy Apple,f=160,originalFreq=160
+ word=Tablets of Ruin,f=170,originalFreq=170
+ word=Tachyon Cutter,f=180,originalFreq=180
+ word=Tadbulb,f=210,originalFreq=210
+ word=Tadbulb Mucus,f=160,originalFreq=160
+ word=Tail Glow,f=180,originalFreq=180
+ word=Tail Slap,f=180,originalFreq=180
+ word=Tail Whip,f=180,originalFreq=180
+ word=Taillow,f=210,originalFreq=210
+ word=Take Heart,f=180,originalFreq=180
+ word=Talonflame,f=210,originalFreq=210
+ word=Tamato Berry,f=160,originalFreq=160
+ word=Tandemaus,f=210,originalFreq=210
+ word=Tandemaus Fur,f=160,originalFreq=160
+ word=Tanga Berry,f=160,originalFreq=160
+ word=Tangela,f=210,originalFreq=210
+ word=Tangela Candy,f=160,originalFreq=160
+ word=Tangled Feet,f=170,originalFreq=170
+ word=Tangling Hair,f=170,originalFreq=170
+ word=Tangrowth,f=210,originalFreq=210
+ word=Tapu Bulu,f=210,originalFreq=210
+ word=Tapu Fini,f=210,originalFreq=210
+ word=Tapu Koko,f=210,originalFreq=210
+ word=Tapu Lele,f=210,originalFreq=210
+ word=Tapunium Z,f=160,originalFreq=160
+ word=Tar Shot,f=180,originalFreq=180
+ word=Tarountula,f=210,originalFreq=210
+ word=Tarountula Thread,f=160,originalFreq=160
+ word=Tart Apple,f=160,originalFreq=160
+ word=Tatsugiri,f=210,originalFreq=210
+ word=Tatsugiri Scales,f=160,originalFreq=160
+ word=Tatsugirinite,f=160,originalFreq=160
+ word=Tauros,f=210,originalFreq=210
+ word=Tauros Candy,f=160,originalFreq=160
+ word=Tauros Hair,f=160,originalFreq=160
+ word=Teachy TV,f=160,originalFreq=160
+ word=Teal Mask,f=160,originalFreq=160
+ word=Teal Style Card,f=160,originalFreq=160
+ word=Team Aqua,f=150,originalFreq=150
+ word=Team Flare,f=150,originalFreq=150
+ word=Team Galactic,f=150,originalFreq=150
+ word=Team Magma,f=150,originalFreq=150
+ word=Team Plasma,f=150,originalFreq=150
+ word=Team Rocket,f=150,originalFreq=150
+ word=Team Star,f=150,originalFreq=150
+ word=Team Yell,f=150,originalFreq=150
+ word=Tearful Look,f=180,originalFreq=180
+ word=Technical Record,f=150,originalFreq=150
+ word=Techno Blast,f=180,originalFreq=180
+ word=Tectonic Rage,f=180,originalFreq=180
+ word=Teddiursa,f=210,originalFreq=210
+ word=Teddiursa Claw,f=160,originalFreq=160
+ word=Teeter Dance,f=180,originalFreq=180
+ word=Temper Flare,f=180,originalFreq=180
+ word=Tentacool,f=210,originalFreq=210
+ word=Tentacool Candy,f=160,originalFreq=160
+ word=Tentacruel,f=210,originalFreq=210
+ word=Tepig,f=210,originalFreq=210
+ word=Tera,f=150,originalFreq=150
+ word=Tera Blast,f=180,originalFreq=180
+ word=Tera Orb,f=160,originalFreq=160
+ word=Tera Raid,f=150,originalFreq=150
+ word=Tera Raid Den,f=150,originalFreq=150
+ word=Tera Shard,f=150,originalFreq=150
+ word=Tera Shell,f=170,originalFreq=170
+ word=Tera Shift,f=170,originalFreq=170
+ word=Tera Starstorm,f=180,originalFreq=180
+ word=Teraform Zero,f=170,originalFreq=170
+ word=Terapagos,f=210,originalFreq=210
+ word=Terastallize,f=150,originalFreq=150
+ word=Teravolt,f=170,originalFreq=170
+ word=Terrain Extender,f=160,originalFreq=160
+ word=Terrain Pulse,f=180,originalFreq=180
+ word=Terrakion,f=210,originalFreq=210
+ word=Thanks Mail,f=160,originalFreq=160
+ word=Thermal Exchange,f=170,originalFreq=170
+ word=Thick Club,f=160,originalFreq=160
+ word=Thick Fat,f=170,originalFreq=170
+ word=Thievul,f=210,originalFreq=210
+ word=Thousand Arrows,f=180,originalFreq=180
+ word=Thousand Waves,f=180,originalFreq=180
+ word=Throat Chop,f=180,originalFreq=180
+ word=Throat Spray,f=160,originalFreq=160
+ word=Throh,f=210,originalFreq=210
+ word=Thunder Cage,f=180,originalFreq=180
+ word=Thunder Fang,f=180,originalFreq=180
+ word=Thunder Punch,f=180,originalFreq=180
+ word=Thunder Shock,f=180,originalFreq=180
+ word=Thunder Wave,f=180,originalFreq=180
+ word=Thunderous Kick,f=180,originalFreq=180
+ word=Thundurus,f=210,originalFreq=210
+ word=Thwackey,f=210,originalFreq=210
+ word=Tidal Bell,f=160,originalFreq=160
+ word=Tidy Up,f=180,originalFreq=180
+ word=Timburr,f=210,originalFreq=210
+ word=Timburr Sweat,f=160,originalFreq=160
+ word=Timer Ball,f=160,originalFreq=160
+ word=Timid Mint,f=160,originalFreq=160
+ word=Tin of Beans,f=160,originalFreq=160
+ word=Ting-Lu,f=210,originalFreq=210
+ word=Tinkatink,f=210,originalFreq=210
+ word=Tinkatink Hair,f=160,originalFreq=160
+ word=Tinkaton,f=210,originalFreq=210
+ word=Tinkatuff,f=210,originalFreq=210
+ word=Tinted Lens,f=170,originalFreq=170
+ word=Tiny Bamboo Shoot,f=160,originalFreq=160
+ word=Tiny Mushroom,f=160,originalFreq=160
+ word=Tirtouga,f=210,originalFreq=210
+ word=TM Case,f=160,originalFreq=160
+ word=TM00,f=160,originalFreq=160
+ word=TM01,f=160,originalFreq=160
+ word=TM02,f=160,originalFreq=160
+ word=TM03,f=160,originalFreq=160
+ word=TM04,f=160,originalFreq=160
+ word=TM05,f=160,originalFreq=160
+ word=TM06,f=160,originalFreq=160
+ word=TM07,f=160,originalFreq=160
+ word=TM08,f=160,originalFreq=160
+ word=TM09,f=160,originalFreq=160
+ word=TM10,f=160,originalFreq=160
+ word=TM100,f=160,originalFreq=160
+ word=TM101,f=160,originalFreq=160
+ word=TM102,f=160,originalFreq=160
+ word=TM103,f=160,originalFreq=160
+ word=TM104,f=160,originalFreq=160
+ word=TM105,f=160,originalFreq=160
+ word=TM106,f=160,originalFreq=160
+ word=TM107,f=160,originalFreq=160
+ word=TM108,f=160,originalFreq=160
+ word=TM109,f=160,originalFreq=160
+ word=TM11,f=160,originalFreq=160
+ word=TM110,f=160,originalFreq=160
+ word=TM111,f=160,originalFreq=160
+ word=TM112,f=160,originalFreq=160
+ word=TM113,f=160,originalFreq=160
+ word=TM114,f=160,originalFreq=160
+ word=TM115,f=160,originalFreq=160
+ word=TM116,f=160,originalFreq=160
+ word=TM117,f=160,originalFreq=160
+ word=TM118,f=160,originalFreq=160
+ word=TM119,f=160,originalFreq=160
+ word=TM12,f=160,originalFreq=160
+ word=TM120,f=160,originalFreq=160
+ word=TM121,f=160,originalFreq=160
+ word=TM122,f=160,originalFreq=160
+ word=TM123,f=160,originalFreq=160
+ word=TM124,f=160,originalFreq=160
+ word=TM125,f=160,originalFreq=160
+ word=TM126,f=160,originalFreq=160
+ word=TM127,f=160,originalFreq=160
+ word=TM128,f=160,originalFreq=160
+ word=TM129,f=160,originalFreq=160
+ word=TM13,f=160,originalFreq=160
+ word=TM130,f=160,originalFreq=160
+ word=TM131,f=160,originalFreq=160
+ word=TM132,f=160,originalFreq=160
+ word=TM133,f=160,originalFreq=160
+ word=TM134,f=160,originalFreq=160
+ word=TM135,f=160,originalFreq=160
+ word=TM136,f=160,originalFreq=160
+ word=TM137,f=160,originalFreq=160
+ word=TM138,f=160,originalFreq=160
+ word=TM139,f=160,originalFreq=160
+ word=TM14,f=160,originalFreq=160
+ word=TM140,f=160,originalFreq=160
+ word=TM141,f=160,originalFreq=160
+ word=TM142,f=160,originalFreq=160
+ word=TM143,f=160,originalFreq=160
+ word=TM144,f=160,originalFreq=160
+ word=TM145,f=160,originalFreq=160
+ word=TM146,f=160,originalFreq=160
+ word=TM147,f=160,originalFreq=160
+ word=TM148,f=160,originalFreq=160
+ word=TM149,f=160,originalFreq=160
+ word=TM15,f=160,originalFreq=160
+ word=TM150,f=160,originalFreq=160
+ word=TM151,f=160,originalFreq=160
+ word=TM152,f=160,originalFreq=160
+ word=TM153,f=160,originalFreq=160
+ word=TM154,f=160,originalFreq=160
+ word=TM155,f=160,originalFreq=160
+ word=TM156,f=160,originalFreq=160
+ word=TM157,f=160,originalFreq=160
+ word=TM158,f=160,originalFreq=160
+ word=TM159,f=160,originalFreq=160
+ word=TM16,f=160,originalFreq=160
+ word=TM160,f=160,originalFreq=160
+ word=TM161,f=160,originalFreq=160
+ word=TM162,f=160,originalFreq=160
+ word=TM163,f=160,originalFreq=160
+ word=TM164,f=160,originalFreq=160
+ word=TM165,f=160,originalFreq=160
+ word=TM166,f=160,originalFreq=160
+ word=TM167,f=160,originalFreq=160
+ word=TM168,f=160,originalFreq=160
+ word=TM169,f=160,originalFreq=160
+ word=TM17,f=160,originalFreq=160
+ word=TM170,f=160,originalFreq=160
+ word=TM171,f=160,originalFreq=160
+ word=TM172,f=160,originalFreq=160
+ word=TM173,f=160,originalFreq=160
+ word=TM174,f=160,originalFreq=160
+ word=TM175,f=160,originalFreq=160
+ word=TM176,f=160,originalFreq=160
+ word=TM177,f=160,originalFreq=160
+ word=TM178,f=160,originalFreq=160
+ word=TM179,f=160,originalFreq=160
+ word=TM18,f=160,originalFreq=160
+ word=TM180,f=160,originalFreq=160
+ word=TM181,f=160,originalFreq=160
+ word=TM182,f=160,originalFreq=160
+ word=TM183,f=160,originalFreq=160
+ word=TM184,f=160,originalFreq=160
+ word=TM185,f=160,originalFreq=160
+ word=TM186,f=160,originalFreq=160
+ word=TM187,f=160,originalFreq=160
+ word=TM188,f=160,originalFreq=160
+ word=TM189,f=160,originalFreq=160
+ word=TM19,f=160,originalFreq=160
+ word=TM190,f=160,originalFreq=160
+ word=TM191,f=160,originalFreq=160
+ word=TM192,f=160,originalFreq=160
+ word=TM193,f=160,originalFreq=160
+ word=TM194,f=160,originalFreq=160
+ word=TM195,f=160,originalFreq=160
+ word=TM196,f=160,originalFreq=160
+ word=TM197,f=160,originalFreq=160
+ word=TM198,f=160,originalFreq=160
+ word=TM199,f=160,originalFreq=160
+ word=TM20,f=160,originalFreq=160
+ word=TM200,f=160,originalFreq=160
+ word=TM201,f=160,originalFreq=160
+ word=TM202,f=160,originalFreq=160
+ word=TM203,f=160,originalFreq=160
+ word=TM204,f=160,originalFreq=160
+ word=TM205,f=160,originalFreq=160
+ word=TM206,f=160,originalFreq=160
+ word=TM207,f=160,originalFreq=160
+ word=TM208,f=160,originalFreq=160
+ word=TM209,f=160,originalFreq=160
+ word=TM21,f=160,originalFreq=160
+ word=TM210,f=160,originalFreq=160
+ word=TM211,f=160,originalFreq=160
+ word=TM212,f=160,originalFreq=160
+ word=TM213,f=160,originalFreq=160
+ word=TM214,f=160,originalFreq=160
+ word=TM215,f=160,originalFreq=160
+ word=TM216,f=160,originalFreq=160
+ word=TM217,f=160,originalFreq=160
+ word=TM218,f=160,originalFreq=160
+ word=TM219,f=160,originalFreq=160
+ word=TM22,f=160,originalFreq=160
+ word=TM220,f=160,originalFreq=160
+ word=TM221,f=160,originalFreq=160
+ word=TM222,f=160,originalFreq=160
+ word=TM223,f=160,originalFreq=160
+ word=TM224,f=160,originalFreq=160
+ word=TM225,f=160,originalFreq=160
+ word=TM226,f=160,originalFreq=160
+ word=TM227,f=160,originalFreq=160
+ word=TM228,f=160,originalFreq=160
+ word=TM229,f=160,originalFreq=160
+ word=TM23,f=160,originalFreq=160
+ word=TM24,f=160,originalFreq=160
+ word=TM25,f=160,originalFreq=160
+ word=TM26,f=160,originalFreq=160
+ word=TM27,f=160,originalFreq=160
+ word=TM28,f=160,originalFreq=160
+ word=TM29,f=160,originalFreq=160
+ word=TM30,f=160,originalFreq=160
+ word=TM31,f=160,originalFreq=160
+ word=TM32,f=160,originalFreq=160
+ word=TM33,f=160,originalFreq=160
+ word=TM34,f=160,originalFreq=160
+ word=TM35,f=160,originalFreq=160
+ word=TM36,f=160,originalFreq=160
+ word=TM37,f=160,originalFreq=160
+ word=TM38,f=160,originalFreq=160
+ word=TM39,f=160,originalFreq=160
+ word=TM40,f=160,originalFreq=160
+ word=TM41,f=160,originalFreq=160
+ word=TM42,f=160,originalFreq=160
+ word=TM43,f=160,originalFreq=160
+ word=TM44,f=160,originalFreq=160
+ word=TM45,f=160,originalFreq=160
+ word=TM46,f=160,originalFreq=160
+ word=TM47,f=160,originalFreq=160
+ word=TM48,f=160,originalFreq=160
+ word=TM49,f=160,originalFreq=160
+ word=TM50,f=160,originalFreq=160
+ word=TM51,f=160,originalFreq=160
+ word=TM52,f=160,originalFreq=160
+ word=TM53,f=160,originalFreq=160
+ word=TM54,f=160,originalFreq=160
+ word=TM55,f=160,originalFreq=160
+ word=TM56,f=160,originalFreq=160
+ word=TM57,f=160,originalFreq=160
+ word=TM58,f=160,originalFreq=160
+ word=TM59,f=160,originalFreq=160
+ word=TM60,f=160,originalFreq=160
+ word=TM61,f=160,originalFreq=160
+ word=TM62,f=160,originalFreq=160
+ word=TM63,f=160,originalFreq=160
+ word=TM64,f=160,originalFreq=160
+ word=TM65,f=160,originalFreq=160
+ word=TM66,f=160,originalFreq=160
+ word=TM67,f=160,originalFreq=160
+ word=TM68,f=160,originalFreq=160
+ word=TM69,f=160,originalFreq=160
+ word=TM70,f=160,originalFreq=160
+ word=TM71,f=160,originalFreq=160
+ word=TM72,f=160,originalFreq=160
+ word=TM73,f=160,originalFreq=160
+ word=TM74,f=160,originalFreq=160
+ word=TM75,f=160,originalFreq=160
+ word=TM76,f=160,originalFreq=160
+ word=TM77,f=160,originalFreq=160
+ word=TM78,f=160,originalFreq=160
+ word=TM79,f=160,originalFreq=160
+ word=TM80,f=160,originalFreq=160
+ word=TM81,f=160,originalFreq=160
+ word=TM82,f=160,originalFreq=160
+ word=TM83,f=160,originalFreq=160
+ word=TM84,f=160,originalFreq=160
+ word=TM85,f=160,originalFreq=160
+ word=TM86,f=160,originalFreq=160
+ word=TM87,f=160,originalFreq=160
+ word=TM88,f=160,originalFreq=160
+ word=TM89,f=160,originalFreq=160
+ word=TM90,f=160,originalFreq=160
+ word=TM91,f=160,originalFreq=160
+ word=TM92,f=160,originalFreq=160
+ word=TM93,f=160,originalFreq=160
+ word=TM94,f=160,originalFreq=160
+ word=TM95,f=160,originalFreq=160
+ word=TM96,f=160,originalFreq=160
+ word=TM97,f=160,originalFreq=160
+ word=TM98,f=160,originalFreq=160
+ word=TM99,f=160,originalFreq=160
+ word=TMV Pass,f=160,originalFreq=160
+ word=Toedscool,f=210,originalFreq=210
+ word=Toedscool Flaps,f=160,originalFreq=160
+ word=Toedscruel,f=210,originalFreq=210
+ word=Togedemaru,f=210,originalFreq=210
+ word=Togekiss,f=210,originalFreq=210
+ word=Togepi,f=210,originalFreq=210
+ word=Togetic,f=210,originalFreq=210
+ word=Torch Song,f=180,originalFreq=180
+ word=Torchic,f=210,originalFreq=210
+ word=Torkoal,f=210,originalFreq=210
+ word=Torkoal Coal,f=160,originalFreq=160
+ word=Tornadus,f=210,originalFreq=210
+ word=Torracat,f=210,originalFreq=210
+ word=Torterra,f=210,originalFreq=210
+ word=Totodile,f=210,originalFreq=210
+ word=Toucannon,f=210,originalFreq=210
+ word=Tough Candy,f=160,originalFreq=160
+ word=Tough Candy L,f=160,originalFreq=160
+ word=Tough Candy XL,f=160,originalFreq=160
+ word=Tough Claws,f=170,originalFreq=170
+ word=Town Map,f=160,originalFreq=160
+ word=Toxapex,f=210,originalFreq=210
+ word=Toxel,f=210,originalFreq=210
+ word=Toxel Sparks,f=160,originalFreq=160
+ word=Toxic Boost,f=170,originalFreq=170
+ word=Toxic Chain,f=170,originalFreq=170
+ word=Toxic Debris,f=170,originalFreq=170
+ word=Toxic Orb,f=160,originalFreq=160
+ word=Toxic Plate,f=160,originalFreq=160
+ word=Toxic Spikes,f=180,originalFreq=180
+ word=Toxic Thread,f=180,originalFreq=180
+ word=Toxicroak,f=210,originalFreq=210
+ word=Toxtricity,f=210,originalFreq=210
+ word=TR,f=150,originalFreq=150
+ word=TR00,f=160,originalFreq=160
+ word=TR01,f=160,originalFreq=160
+ word=TR02,f=160,originalFreq=160
+ word=TR03,f=160,originalFreq=160
+ word=TR04,f=160,originalFreq=160
+ word=TR05,f=160,originalFreq=160
+ word=TR06,f=160,originalFreq=160
+ word=TR07,f=160,originalFreq=160
+ word=TR08,f=160,originalFreq=160
+ word=TR09,f=160,originalFreq=160
+ word=TR10,f=160,originalFreq=160
+ word=TR11,f=160,originalFreq=160
+ word=TR12,f=160,originalFreq=160
+ word=TR13,f=160,originalFreq=160
+ word=TR14,f=160,originalFreq=160
+ word=TR15,f=160,originalFreq=160
+ word=TR16,f=160,originalFreq=160
+ word=TR17,f=160,originalFreq=160
+ word=TR18,f=160,originalFreq=160
+ word=TR19,f=160,originalFreq=160
+ word=TR20,f=160,originalFreq=160
+ word=TR21,f=160,originalFreq=160
+ word=TR22,f=160,originalFreq=160
+ word=TR23,f=160,originalFreq=160
+ word=TR24,f=160,originalFreq=160
+ word=TR25,f=160,originalFreq=160
+ word=TR26,f=160,originalFreq=160
+ word=TR27,f=160,originalFreq=160
+ word=TR28,f=160,originalFreq=160
+ word=TR29,f=160,originalFreq=160
+ word=TR30,f=160,originalFreq=160
+ word=TR31,f=160,originalFreq=160
+ word=TR32,f=160,originalFreq=160
+ word=TR33,f=160,originalFreq=160
+ word=TR34,f=160,originalFreq=160
+ word=TR35,f=160,originalFreq=160
+ word=TR36,f=160,originalFreq=160
+ word=TR37,f=160,originalFreq=160
+ word=TR38,f=160,originalFreq=160
+ word=TR39,f=160,originalFreq=160
+ word=TR40,f=160,originalFreq=160
+ word=TR41,f=160,originalFreq=160
+ word=TR42,f=160,originalFreq=160
+ word=TR43,f=160,originalFreq=160
+ word=TR44,f=160,originalFreq=160
+ word=TR45,f=160,originalFreq=160
+ word=TR46,f=160,originalFreq=160
+ word=TR47,f=160,originalFreq=160
+ word=TR48,f=160,originalFreq=160
+ word=TR49,f=160,originalFreq=160
+ word=TR50,f=160,originalFreq=160
+ word=TR51,f=160,originalFreq=160
+ word=TR52,f=160,originalFreq=160
+ word=TR53,f=160,originalFreq=160
+ word=TR54,f=160,originalFreq=160
+ word=TR55,f=160,originalFreq=160
+ word=TR56,f=160,originalFreq=160
+ word=TR57,f=160,originalFreq=160
+ word=TR58,f=160,originalFreq=160
+ word=TR59,f=160,originalFreq=160
+ word=TR60,f=160,originalFreq=160
+ word=TR61,f=160,originalFreq=160
+ word=TR62,f=160,originalFreq=160
+ word=TR63,f=160,originalFreq=160
+ word=TR64,f=160,originalFreq=160
+ word=TR65,f=160,originalFreq=160
+ word=TR66,f=160,originalFreq=160
+ word=TR67,f=160,originalFreq=160
+ word=TR68,f=160,originalFreq=160
+ word=TR69,f=160,originalFreq=160
+ word=TR70,f=160,originalFreq=160
+ word=TR71,f=160,originalFreq=160
+ word=TR72,f=160,originalFreq=160
+ word=TR73,f=160,originalFreq=160
+ word=TR74,f=160,originalFreq=160
+ word=TR75,f=160,originalFreq=160
+ word=TR76,f=160,originalFreq=160
+ word=TR77,f=160,originalFreq=160
+ word=TR78,f=160,originalFreq=160
+ word=TR79,f=160,originalFreq=160
+ word=TR80,f=160,originalFreq=160
+ word=TR81,f=160,originalFreq=160
+ word=TR82,f=160,originalFreq=160
+ word=TR83,f=160,originalFreq=160
+ word=TR84,f=160,originalFreq=160
+ word=TR85,f=160,originalFreq=160
+ word=TR86,f=160,originalFreq=160
+ word=TR87,f=160,originalFreq=160
+ word=TR88,f=160,originalFreq=160
+ word=TR89,f=160,originalFreq=160
+ word=TR90,f=160,originalFreq=160
+ word=TR91,f=160,originalFreq=160
+ word=TR92,f=160,originalFreq=160
+ word=TR93,f=160,originalFreq=160
+ word=TR94,f=160,originalFreq=160
+ word=TR95,f=160,originalFreq=160
+ word=TR96,f=160,originalFreq=160
+ word=TR97,f=160,originalFreq=160
+ word=TR98,f=160,originalFreq=160
+ word=TR99,f=160,originalFreq=160
+ word=Tranquill,f=210,originalFreq=210
+ word=Trapinch,f=210,originalFreq=210
+ word=Travel Trunk,f=160,originalFreq=160
+ word=Treecko,f=210,originalFreq=210
+ word=Trevenant,f=210,originalFreq=210
+ word=Tri Attack,f=180,originalFreq=180
+ word=Tri-Pass,f=160,originalFreq=160
+ word=Trick Room,f=180,originalFreq=180
+ word=Trick-or-Treat,f=180,originalFreq=180
+ word=Triple Arrows,f=180,originalFreq=180
+ word=Triple Axel,f=180,originalFreq=180
+ word=Triple Dive,f=180,originalFreq=180
+ word=Triple Kick,f=180,originalFreq=180
+ word=Trop Kick,f=180,originalFreq=180
+ word=Tropic Mail,f=160,originalFreq=160
+ word=Tropical Shell,f=160,originalFreq=160
+ word=Tropius,f=210,originalFreq=210
+ word=Tropius Leaf,f=160,originalFreq=160
+ word=Trubbish,f=210,originalFreq=210
+ word=Trumbeak,f=210,originalFreq=210
+ word=Trump Card,f=180,originalFreq=180
+ word=Tsareena,f=210,originalFreq=210
+ word=Tunnel Mail,f=160,originalFreq=160
+ word=Turboblaze,f=170,originalFreq=170
+ word=Turtonator,f=210,originalFreq=210
+ word=Turtwig,f=210,originalFreq=210
+ word=Twin Beam,f=180,originalFreq=180
+ word=Twineedle,f=180,originalFreq=180
+ word=Twinkle Tackle,f=180,originalFreq=180
+ word=Twisted Spoon,f=160,originalFreq=160
+ word=Tympole,f=210,originalFreq=210
+ word=Tynamo,f=210,originalFreq=210
+ word=Tynamo Slime,f=160,originalFreq=160
+ word=Type: Null,f=210,originalFreq=210
+ word=Typhlosion,f=210,originalFreq=210
+ word=Tyranitar,f=210,originalFreq=210
+ word=Tyranitarite,f=160,originalFreq=160
+ word=Tyrantrum,f=210,originalFreq=210
+ word=Tyrogue,f=210,originalFreq=210
+ word=Tyrunt,f=210,originalFreq=210
+ word=U-turn,f=180,originalFreq=180
+ word=Ultra Ball,f=160,originalFreq=160
+ word=Ultranecrozium Z,f=160,originalFreq=160
+ word=Umbreon,f=210,originalFreq=210
+ word=Unfezant,f=210,originalFreq=210
+ word=Union Circle,f=150,originalFreq=150
+ word=Unova,f=150,originalFreq=150
+ word=Unown,f=210,originalFreq=210
+ word=Unown Report,f=160,originalFreq=160
+ word=Unremarkable Teacup,f=160,originalFreq=160
+ word=Unseen Fist,f=170,originalFreq=170
+ word=Upper Hand,f=180,originalFreq=180
+ word=Ursaluna,f=210,originalFreq=210
+ word=Ursaring,f=210,originalFreq=210
+ word=Urshifu,f=210,originalFreq=210
+ word=Utility Umbrella,f=160,originalFreq=160
+ word=Uxie,f=210,originalFreq=210
+ word=V-create,f=180,originalFreq=180
+ word=Vacuum Wave,f=180,originalFreq=180
+ word=Vanillish,f=210,originalFreq=210
+ word=Vanillite,f=210,originalFreq=210
+ word=Vanilluxe,f=210,originalFreq=210
+ word=Vaporeon,f=210,originalFreq=210
+ word=Varoom,f=210,originalFreq=210
+ word=Varoom Fume,f=160,originalFreq=160
+ word=Vee-Vee Pick,f=160,originalFreq=160
+ word=Veevee Volley,f=180,originalFreq=180
+ word=Veluza,f=210,originalFreq=210
+ word=Veluza Fillet,f=160,originalFreq=160
+ word=Venipede,f=210,originalFreq=210
+ word=Venom Drench,f=180,originalFreq=180
+ word=Venomoth,f=210,originalFreq=210
+ word=Venonat,f=210,originalFreq=210
+ word=Venonat Candy,f=160,originalFreq=160
+ word=Venonat Fang,f=160,originalFreq=160
+ word=Venoshock,f=180,originalFreq=180
+ word=Venusaur,f=210,originalFreq=210
+ word=Venusaurite,f=160,originalFreq=160
+ word=Vespiquen,f=210,originalFreq=210
+ word=Vessel of Ruin,f=170,originalFreq=170
+ word=Vibrava,f=210,originalFreq=210
+ word=Victini,f=210,originalFreq=210
+ word=Victory Dance,f=180,originalFreq=180
+ word=Victory Star,f=170,originalFreq=170
+ word=Victreebel,f=210,originalFreq=210
+ word=Victreebelite,f=160,originalFreq=160
+ word=Vigoroth,f=210,originalFreq=210
+ word=Vikavolt,f=210,originalFreq=210
+ word=Vileplume,f=210,originalFreq=210
+ word=Vine Whip,f=180,originalFreq=180
+ word=Violet Book,f=160,originalFreq=160
+ word=Virizion,f=210,originalFreq=210
+ word=Vise Grip,f=180,originalFreq=180
+ word=Vital Spirit,f=170,originalFreq=170
+ word=Vital Throw,f=180,originalFreq=180
+ word=Vivillon,f=210,originalFreq=210
+ word=Volbeat,f=210,originalFreq=210
+ word=Volbeat Fluid,f=160,originalFreq=160
+ word=Volcanion,f=210,originalFreq=210
+ word=Volcarona,f=210,originalFreq=210
+ word=Volt Absorb,f=170,originalFreq=170
+ word=Volt Switch,f=180,originalFreq=180
+ word=Volt Tackle,f=180,originalFreq=180
+ word=Voltorb,f=210,originalFreq=210
+ word=Voltorb Candy,f=160,originalFreq=160
+ word=Voltorb Sparks,f=160,originalFreq=160
+ word=Vs. Recorder,f=160,originalFreq=160
+ word=Vs. Seeker,f=160,originalFreq=160
+ word=Vullaby,f=210,originalFreq=210
+ word=Vullaby Feather,f=160,originalFreq=160
+ word=Vulpix,f=210,originalFreq=210
+ word=Vulpix Candy,f=160,originalFreq=160
+ word=Vulpix Fur,f=160,originalFreq=160
+ word=Wacan Berry,f=160,originalFreq=160
+ word=Wailmer,f=210,originalFreq=210
+ word=Wailmer Pail,f=160,originalFreq=160
+ word=Wailord,f=210,originalFreq=210
+ word=Wake-Up Slap,f=180,originalFreq=180
+ word=Walking Wake,f=210,originalFreq=210
+ word=Walrein,f=210,originalFreq=210
+ word=Wandering Spirit,f=170,originalFreq=170
+ word=Warm Blanket,f=170,originalFreq=170
+ word=Wartortle,f=210,originalFreq=210
+ word=Watchog,f=210,originalFreq=210
+ word=Water Absorb,f=170,originalFreq=170
+ word=Water Bubble,f=170,originalFreq=170
+ word=Water Compaction,f=170,originalFreq=170
+ word=Water Gem,f=160,originalFreq=160
+ word=Water Gun,f=180,originalFreq=180
+ word=Water Memory,f=160,originalFreq=160
+ word=Water Pledge,f=180,originalFreq=180
+ word=Water Pulse,f=180,originalFreq=180
+ word=Water Shuriken,f=180,originalFreq=180
+ word=Water Sport,f=180,originalFreq=180
+ word=Water Stone,f=160,originalFreq=160
+ word=Water Tera Shard,f=160,originalFreq=160
+ word=Water Veil,f=170,originalFreq=170
+ word=Waterium Z,f=160,originalFreq=160
+ word=Watmel Berry,f=160,originalFreq=160
+ word=Wattrel,f=210,originalFreq=210
+ word=Wattrel Feather,f=160,originalFreq=160
+ word=Wave Crash,f=180,originalFreq=180
+ word=Wave Incense,f=160,originalFreq=160
+ word=Wave Mail,f=160,originalFreq=160
+ word=Wave Rider,f=170,originalFreq=170
+ word=Weak Armor,f=170,originalFreq=170
+ word=Weakness Policy,f=160,originalFreq=160
+ word=Weather Ball,f=180,originalFreq=180
+ word=Weavile,f=210,originalFreq=210
+ word=Weedle,f=210,originalFreq=210
+ word=Weedle Candy,f=160,originalFreq=160
+ word=Weepinbell,f=210,originalFreq=210
+ word=Weezing,f=210,originalFreq=210
+ word=Well-Baked Body,f=170,originalFreq=170
+ word=Wellspring Mask,f=160,originalFreq=160
+ word=Wepear Berry,f=160,originalFreq=160
+ word=Whimsical Tablecloth,f=160,originalFreq=160
+ word=Whimsicott,f=210,originalFreq=210
+ word=Whipped Cream,f=160,originalFreq=160
+ word=Whipped Dream,f=160,originalFreq=160
+ word=Whirlipede,f=210,originalFreq=210
+ word=Whiscash,f=210,originalFreq=210
+ word=Whismur,f=210,originalFreq=210
+ word=White Apricorn,f=160,originalFreq=160
+ word=White Dish,f=160,originalFreq=160
+ word=White Flute,f=160,originalFreq=160
+ word=White Herb,f=160,originalFreq=160
+ word=White Mane Hair,f=160,originalFreq=160
+ word=White Smoke,f=170,originalFreq=170
+ word=Wicked Blow,f=180,originalFreq=180
+ word=Wicked Torque,f=180,originalFreq=180
+ word=Wide Guard,f=180,originalFreq=180
+ word=Wide Lens,f=160,originalFreq=160
+ word=Wigglytuff,f=210,originalFreq=210
+ word=Wiglett,f=210,originalFreq=210
+ word=Wiglett Sand,f=160,originalFreq=160
+ word=Wiki Berry,f=160,originalFreq=160
+ word=Wild Charge,f=180,originalFreq=180
+ word=Wildbolt Storm,f=180,originalFreq=180
+ word=Will-O-Wisp,f=180,originalFreq=180
+ word=Wimp Out,f=170,originalFreq=170
+ word=Wimpod,f=210,originalFreq=210
+ word=Wind Power,f=170,originalFreq=170
+ word=Wind Rider,f=170,originalFreq=170
+ word=Wing Attack,f=180,originalFreq=180
+ word=Wing Ball,f=160,originalFreq=160
+ word=Wingull,f=210,originalFreq=210
+ word=Wingull Feather,f=160,originalFreq=160
+ word=Winking Pika Pick,f=160,originalFreq=160
+ word=Wise Glasses,f=160,originalFreq=160
+ word=Wishing Chip,f=160,originalFreq=160
+ word=Wishing Piece,f=160,originalFreq=160
+ word=Wishing Star,f=160,originalFreq=160
+ word=Wishiwashi,f=210,originalFreq=210
+ word=Wo-Chien,f=210,originalFreq=210
+ word=Wobbuffet,f=210,originalFreq=210
+ word=Wonder Guard,f=170,originalFreq=170
+ word=Wonder Room,f=180,originalFreq=180
+ word=Wonder Skin,f=170,originalFreq=170
+ word=Woobat,f=210,originalFreq=210
+ word=Wood Hammer,f=180,originalFreq=180
+ word=Wood Mail,f=160,originalFreq=160
+ word=Wooden Crown,f=160,originalFreq=160
+ word=Wooloo,f=210,originalFreq=210
+ word=Wooper,f=210,originalFreq=210
+ word=Wooper Slime,f=160,originalFreq=160
+ word=Works Key,f=160,originalFreq=160
+ word=Wormadam,f=210,originalFreq=210
+ word=Worry Seed,f=180,originalFreq=180
+ word=Wring Out,f=180,originalFreq=180
+ word=Wugtrio,f=210,originalFreq=210
+ word=Wurmple,f=210,originalFreq=210
+ word=Wynaut,f=210,originalFreq=210
+ word=Wyrdeer,f=210,originalFreq=210
+ word=X Accuracy,f=160,originalFreq=160
+ word=X Accuracy 2,f=160,originalFreq=160
+ word=X Accuracy 3,f=160,originalFreq=160
+ word=X Accuracy 6,f=160,originalFreq=160
+ word=X Attack,f=160,originalFreq=160
+ word=X Attack 2,f=160,originalFreq=160
+ word=X Attack 3,f=160,originalFreq=160
+ word=X Attack 6,f=160,originalFreq=160
+ word=X Defense,f=160,originalFreq=160
+ word=X Defense 2,f=160,originalFreq=160
+ word=X Defense 3,f=160,originalFreq=160
+ word=X Defense 6,f=160,originalFreq=160
+ word=X Sp. Atk,f=160,originalFreq=160
+ word=X Sp. Atk 2,f=160,originalFreq=160
+ word=X Sp. Atk 3,f=160,originalFreq=160
+ word=X Sp. Atk 6,f=160,originalFreq=160
+ word=X Sp. Def,f=160,originalFreq=160
+ word=X Sp. Def 2,f=160,originalFreq=160
+ word=X Sp. Def 3,f=160,originalFreq=160
+ word=X Sp. Def 6,f=160,originalFreq=160
+ word=X Speed,f=160,originalFreq=160
+ word=X Speed 2,f=160,originalFreq=160
+ word=X Speed 3,f=160,originalFreq=160
+ word=X Speed 6,f=160,originalFreq=160
+ word=X-Scissor,f=180,originalFreq=180
+ word=Xatu,f=210,originalFreq=210
+ word=Xerneas,f=210,originalFreq=210
+ word=Xtransceiver,f=160,originalFreq=160
+ word=Xurkitree,f=210,originalFreq=210
+ word=Yache Berry,f=160,originalFreq=160
+ word=Yamask,f=210,originalFreq=210
+ word=Yamper,f=210,originalFreq=210
+ word=Yanma,f=210,originalFreq=210
+ word=Yanma Spike,f=160,originalFreq=160
+ word=Yanmega,f=210,originalFreq=210
+ word=Yarn Ball,f=160,originalFreq=160
+ word=Yellow Apricorn,f=160,originalFreq=160
+ word=Yellow Bell Pepper,f=160,originalFreq=160
+ word=Yellow Bottle,f=160,originalFreq=160
+ word=Yellow Cup,f=160,originalFreq=160
+ word=Yellow Dish,f=160,originalFreq=160
+ word=Yellow Flute,f=160,originalFreq=160
+ word=Yellow Nectar,f=160,originalFreq=160
+ word=Yellow Petal,f=160,originalFreq=160
+ word=Yellow Scarf,f=160,originalFreq=160
+ word=Yellow Shard,f=160,originalFreq=160
+ word=Yellow Tablecloth,f=160,originalFreq=160
+ word=Yungoos,f=210,originalFreq=210
+ word=Yungoos Fur,f=160,originalFreq=160
+ word=Yveltal,f=210,originalFreq=210
+ word=Z Crystal,f=150,originalFreq=150
+ word=Z Power,f=150,originalFreq=150
+ word=Z-Move,f=150,originalFreq=150
+ word=Z-Power Ring,f=160,originalFreq=160
+ word=Z-Ring,f=160,originalFreq=160
+ word=Zacian,f=210,originalFreq=210
+ word=Zamazenta,f=210,originalFreq=210
+ word=Zangoose,f=210,originalFreq=210
+ word=Zangoose Claw,f=160,originalFreq=160
+ word=Zap Cannon,f=180,originalFreq=180
+ word=Zap Plate,f=160,originalFreq=160
+ word=Zapdos,f=210,originalFreq=210
+ word=Zapdos Candy,f=160,originalFreq=160
+ word=Zarude,f=210,originalFreq=210
+ word=Zebstrika,f=210,originalFreq=210
+ word=Zekrom,f=210,originalFreq=210
+ word=Zen Headbutt,f=180,originalFreq=180
+ word=Zen Mode,f=170,originalFreq=170
+ word=Zeraora,f=210,originalFreq=210
+ word=Zeraorite,f=160,originalFreq=160
+ word=Zero to Hero,f=170,originalFreq=170
+ word=Zigzagoon,f=210,originalFreq=210
+ word=Zing Zap,f=180,originalFreq=180
+ word=Zippy Zap,f=180,originalFreq=180
+ word=Zoom Lens,f=160,originalFreq=160
+ word=Zoroark,f=210,originalFreq=210
+ word=Zorua,f=210,originalFreq=210
+ word=Zorua Fur,f=160,originalFreq=160
+ word=Zubat,f=210,originalFreq=210
+ word=Zubat Candy,f=160,originalFreq=160
+ word=Zweilous,f=210,originalFreq=210
+ word=Zygarde,f=210,originalFreq=210
+ word=Zygarde Cube,f=160,originalFreq=160
+ word=Zygardite,f=160,originalFreq=160
