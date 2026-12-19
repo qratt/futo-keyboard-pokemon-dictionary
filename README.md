@@ -6,19 +6,39 @@ English spellings from [PokeAPI](https://pokeapi.co)) plus curated
 Pokémon-related vocabulary (moves, abilities, items, places, mechanics, and
 franchise terms) that is **not** already in public common word lists.
 
-The dictionary is distributed as a binary `.dict` file in the AOSP dictionary
-format (version 202) that FUTO Keyboard's resource importer accepts, together
-with the human-readable source word list (`.combined`) and the scripts used to
-build and verify it.
+## Install / load into FUTO Keyboard
+
+**Download:** [`pokemon_en.dict`](https://github.com/qratt/futo-keyboard-pokemon-dictionary/releases/download/v1/pokemon_en.dict)
+from the [v1 release](https://github.com/qratt/futo-keyboard-pokemon-dictionary/releases/tag/v1)
+(38 KB, AOSP binary format v202 — the only format FUTO's importer accepts).
+
+1. Install/enable FUTO Keyboard and add the language/keyboard you want the
+   dictionary for (see [limitation #2](#known-limitations-please-read) — prefer
+   a **secondary** English locale).
+2. Open FUTO Keyboard **Settings → Languages & Models → (your language) →
+   Dictionary → Import** (the resource importer; it accepts `.dict` files only
+   — the `.combined` text file will be rejected by design).
+3. Pick the downloaded `pokemon_en.dict`.
+4. Type a Pokémon name to test (e.g. `pikachu`, `charizard`, `mewtwo`).
+
+> The importer only accepts compiled `.dict` files; if you try to import the
+> `.combined` word list it will show FUTO's "this is a source wordlist" error.
+> That is expected — compile with `build_dict.py` (or use the shipped release
+> artifact).
 
 ## Contents
 
 | File | Description |
 |------|-------------|
-| `data/pokemon_en.dict` | **The dictionary to import.** AOSP binary format v202, ~38 KB, 3767 entries. |
+| `data/pokemon_en.dict` | **The dictionary to import.** AOSP binary format v202, ~38 KB, 3767 entries. Also attached to the [v1 release](https://github.com/qratt/futo-keyboard-pokemon-dictionary/releases/tag/v1). |
 | `data/pokemon_en.combined` | Source word list in AOSP "combined" text format (one `word=…,f=…` entry per line). |
 | `build_dict.py` | Fetches data from PokeAPI, curates it, emits the `.combined` file, compiles the `.dict`, and verifies it. |
 | `verify_dict.py` | Independent reader/validator for the binary format (shares no code with the encoder). |
+
+The dictionary is distributed as a binary `.dict` file in the AOSP dictionary
+format (version 202) that FUTO Keyboard's resource importer accepts, together
+with the human-readable source word list (`.combined`) and the scripts used to
+build and verify it.
 
 ## Coverage
 
@@ -75,21 +95,6 @@ vocabulary.
    their punctuation typed. Curly apostrophes (U+2019) match nothing, so all
    entries are normalized to the straight `'` — the same convention as the
    bundled en_US dictionary.
-
-## How to load it into FUTO Keyboard
-
-1. Install/enable FUTO Keyboard and add the language/keyboard you want the
-   dictionary for (see limitation #2 — prefer a secondary English locale).
-2. Open FUTO Keyboard **Settings → Languages & Models → (your language) →
-   Dictionary → Import** (the resource importer; it accepts `.dict` files only —
-   the `.combined` text file will be rejected by design).
-3. Pick `data/pokemon_en.dict`.
-4. Type a Pokémon name to test (e.g. `pikachu`, `charizard`, `mewtwo`).
-
-> The importer only accepts compiled `.dict` files; if you try to import the
-> `.combined` word list it will show FUTO's "this is a source wordlist" error.
-> That is expected — compile with `build_dict.py` (or use the shipped
-> `pokemon_en.dict`).
 
 ## Rebuilding
 
