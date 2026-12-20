@@ -12,19 +12,37 @@ franchise terms) that is **not** already in public common word lists.
 from the [v1 release](https://github.com/qratt/futo-keyboard-pokemon-dictionary/releases/tag/v1)
 (38 KB, AOSP binary format v202 — the only format FUTO's importer accepts).
 
-1. Install/enable FUTO Keyboard and add the language/keyboard you want the
-   dictionary for (see [limitation #2](#known-limitations-please-read) — prefer
-   a **secondary** English locale).
-2. Open FUTO Keyboard **Settings → Languages & Models → (your language) →
-   Dictionary → Import** (the resource importer; it accepts `.dict` files only
-   — the `.combined` text file will be rejected by design).
-3. Pick the downloaded `pokemon_en.dict`.
-4. Type a Pokémon name to test (e.g. `pikachu`, `charizard`, `mewtwo`).
+1. Install/enable FUTO Keyboard and make sure you have a **secondary language
+   slot** to park the dictionary in (see [limitation #2](#known-limitations-please-read)
+   — never your primary locale, or it replaces your normal dictionary). Any
+   distinct locale works: a second English (`en_GB`), or an obscure one you
+   don't type in (Esperanto `eo` — verified on-device 2026-12-20). To add one:
+   **Settings → Languages → *Add Language*** (bottom of the list) → search the
+   language → pick a layout (`qwerty`).
+2. Make the slot **active for prediction**: on the language's settings card,
+   enable the **multilingual typing** toggle (the same mechanism that lets one
+   language feed suggestions for another). Without this the dictionary exists
+   but won't merge into your keystrokes.
+3. **Settings → Languages → *Import dictionary or model*** (bottom of the list)
+   → pick the downloaded `pokemon_en.dict`. The importer accepts `.dict` files
+   only — the `.combined` text file is rejected by design.
+4. When asked **which language to assign it to**, pick the secondary slot from
+   step 1. The picker offers the languages matching the file's `en` header; if
+   yours isn't listed it still shows all active languages as a fallback.
+5. Type a Pokémon name to test (e.g. `pikachu`, `charizard`, `mewtwo`).
 
-> The importer only accepts compiled `.dict` files; if you try to import the
-> `.combined` word list it will show FUTO's "this is a source wordlist" error.
-> That is expected — compile with `build_dict.py` (or use the shipped release
-> artifact).
+Notes:
+
+- The file's internal `locale=en_US` header does **not** lock it to a slot —
+  the slot is the language you choose in step 4. The header only governs native
+  matching behavior (English-style proximity handling; FUTO checks the `en`
+  prefix, so `en_US`/`en`/`en_GB` behave the same here).
+- The assigned slot becomes a **Pokémon-only** main dictionary (a custom main
+  dict replaces the bundled one for its locale). That's fine for a dedicated
+  slot you don't type in; Pokémon words still merge into suggestions across all
+  your active languages via the multilingual bucket.
+- If you try to import the `.combined` word list you'll get FUTO's "this is a
+  source wordlist" error — expected; use the compiled `.dict` from the release.
 
 ## Contents
 
@@ -85,9 +103,17 @@ vocabulary.
 2. **Importing replaces the main dictionary for the target locale.** FUTO's
    `DictionaryFactory` uses a custom main dictionary *instead of* the bundled
    one when one is configured for a locale. To keep normal English suggestions,
-   import this file for a **secondary** locale (e.g. add a second English
-   keyboard/subtype with a different locale code) rather than overwriting your
-   primary `en_US`.
+   import this file for a **secondary** locale — any distinct language slot you
+   don't type in works (e.g. `en_GB`, or an obscure one like Esperanto `eo`;
+   verified on-device 2026-12-20 with Esperanto + qwerty). A second `en_US`
+   subtype does NOT help: dictionary slots are keyed by locale, so it collapses
+   into the same slot. The slot becomes a Pokémon-only dictionary that still
+   merges into suggestions across all your active languages (multilingual
+   bucket). The file itself is locale-agnostic — the slot is chosen at import
+   time, so the same `pokemon_en.dict` works for any slot.
+   The full problem statement and ranked alternatives (including a
+   bulk-additive route via the personal dictionary) are tracked in
+   [issue #1](https://github.com/qratt/futo-keyboard-pokemon-dictionary/issues/1).
 3. **Matching behavior:** FUTO's trie matcher folds case and accents (typing
    `flabebe` finds `Flabébé`) and treats ASCII `'` and `-` as omittable
    (typing `farfetchd` or `jangmoo` finds `Farfetch'd` / `Jangmo-o`). It does
@@ -119,8 +145,10 @@ exact harness setup.
   and byte-exact coverage of the body. **All 3767 words and frequencies
   round-trip exactly** against the `.combined` source.
 - All 1025 species names confirmed present.
-- Not verified on-device: actual suggestion behavior inside FUTO Keyboard on an
-  Android device (no Android device/emulator available in this environment).
+- **Verified on-device (2026-12-20):** loaded into FUTO Keyboard on a real
+  Android tablet in an obscure secondary-locale slot (Esperanto `eo` + qwerty);
+  typing `chariz` surfaced **charizard** in the suggestion strip, with the
+  bundled `en_US`/Estonian dictionaries untouched.
 
 ## Data & licensing
 
